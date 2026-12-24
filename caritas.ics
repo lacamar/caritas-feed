@@ -1,0 +1,1412 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//caritas-calendar//EN
+X-WR-CALNAME:Caritas calendar
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:20261022-hackathon-event-20261114@caritas-calendar
+DTSTAMP:20261022T000000Z
+DTSTART;VALUE=DATE:20261114
+DTEND;VALUE=DATE:20261115
+SUMMARY:Event: Hackathon
+DESCRIPTION:Nucleate is running a free one-day AI x Antibodies hackathon at
+  Oslo Cancer Cluster Innovation Park on Sat 14 Nov\, in English\, open to 
+ all backgrounds (no coding or biology needed\, solo entrants get matched i
+ nto teams)\, good for meeting biotech and drug-discovery people: https://l
+ uma.com/16qoctcz
+URL:https://luma.com/16qoctcz
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261022-kreftimmunologi-deadline-20261115@caritas-calendar
+DTSTAMP:20261022T000000Z
+DTSTART;VALUE=DATE:20261115
+DTEND;VALUE=DATE:20261116
+SUMMARY:Deadline: Kreftimmunologi
+DESCRIPTION:Oslo University Hospital is hiring a research engineer in cance
+ r immunology (antibodies\, mRNA vaccines)\, one-year 100% position\, in En
+ glish\, deadline 15 Nov: https://arbeidsplassen.nav.no/stillinger/stilling
+ /1f5cec30-71a2-4a2a-a1f0-8df71ddbad93
+URL:https://arbeidsplassen.nav.no/stillinger/stilling/1f5cec30-71a2-4a2a-a1
+ f0-8df71ddbad93
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261023-helseteknologi-event-20261104@caritas-calendar
+DTSTAMP:20261023T000000Z
+DTSTART;VALUE=DATE:20261104
+DTEND;VALUE=DATE:20261105
+SUMMARY:Event: Helseteknologi
+DESCRIPTION:Norway Health Tech's Health2B Open is a free afternoon meetup a
+ t Forskningsparken on how hospitals can use AI (Helse Sør-Øst and health
+ -tech suppliers)\, in Norwegian\, Wed 4 Nov 13–16: https://www.norwayhea
+ lthtech.com/events/health2b-open-how-can-hospitals-create-value-with-artif
+ icial-intelligence
+URL:https://www.norwayhealthtech.com/events/health2b-open-how-can-hospitals
+ -create-value-with-artificial-intelligence
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261023-postdoc-deadline-20261104@caritas-calendar
+DTSTAMP:20261023T000000Z
+DTSTART;VALUE=DATE:20261104
+DTEND;VALUE=DATE:20261105
+SUMMARY:Deadline: Postdoc
+DESCRIPTION:UiO is hiring a 3-year postdoc in tumour cell biology (micropro
+ teins in prostate cancer\, cell culture and PDX models)\, in English\, dea
+ dline Wed 4 Nov: https://arbeidsplassen.nav.no/stillinger/stilling/f5bba55
+ 8-4144-4a2a-839f-b722ae76c02f
+URL:https://arbeidsplassen.nav.no/stillinger/stilling/f5bba558-4144-4a2a-83
+ 9f-b722ae76c02f
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261025-livsvitenskap-deadline-20261102@caritas-calendar
+DTSTAMP:20261025T000000Z
+DTSTART;VALUE=DATE:20261102
+DTEND;VALUE=DATE:20261103
+SUMMARY:Deadline: Livsvitenskap
+DESCRIPTION:The Research Council of Norway (Forskningsrådet) is hiring a s
+ enior adviser in life sciences (assessing FRIPRO/SFF research grants)\, ma
+ ster's or PhD in biology/biomedicine/biotech plus research experience\, No
+ rwegian and English\, deadline Mon 2 Nov: https://arbeidsplassen.nav.no/st
+ illinger/stilling/1be131e3-2b6b-4e4f-b5f5-06de0a68c8bc
+URL:https://arbeidsplassen.nav.no/stillinger/stilling/1be131e3-2b6b-4e4f-b5
+ f5-06de0a68c8bc
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261025-organoider-deadline-20261115@caritas-calendar
+DTSTAMP:20261025T000000Z
+DTSTART;VALUE=DATE:20261115
+DTEND;VALUE=DATE:20261116
+SUMMARY:Deadline: Organoider
+DESCRIPTION:Oslo University Hospital is hiring a 3-year PhD fellow in paedi
+ atric research (liver organoids from stem cells\, neonatal cholestasis dru
+ g testing)\, open to master's in medicine\, biomedicine\, biotech or molec
+ ular biology\, in English\, deadline Sun 15 Nov: https://arbeidsplassen.na
+ v.no/stillinger/stilling/1db5cd5f-516e-4865-96b2-181808e1c7bc
+URL:https://arbeidsplassen.nav.no/stillinger/stilling/1db5cd5f-516e-4865-96
+ b2-181808e1c7bc
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261027-biomarker-event-20261110@caritas-calendar
+DTSTAMP:20261027T000000Z
+DTSTART;VALUE=DATE:20261110
+DTEND;VALUE=DATE:20261111
+SUMMARY:Event: Biomarker
+DESCRIPTION:Meso Scale Discovery is running a free half-day protein biomark
+ er roadshow (immunoassays\, translational research case studies) at Oslo S
+ cience Park on Tue 10 Nov 9–14\, register in advance: https://www2.mesos
+ cale.com/oslo-roadshow-2026
+URL:https://www2.mesoscale.com/oslo-roadshow-2026
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261027-demens-deadline-20261116@caritas-calendar
+DTSTAMP:20261027T000000Z
+DTSTART;VALUE=DATE:20261116
+DTEND;VALUE=DATE:20261117
+SUMMARY:Deadline: Demens
+DESCRIPTION:UiO's Centre for Precision Psychiatry is hiring a researcher in
+  AI and computational methods for dementia and Alzheimer's (imaging\, geno
+ mic and clinical data)\, 2.5 years\, master's or PhD\, in English\, deadli
+ ne Mon 16 Nov: https://arbeidsplassen.nav.no/stillinger/stilling/d60e4633-
+ a8e3-4dc1-a56a-c9f9fb8141dd
+URL:https://arbeidsplassen.nav.no/stillinger/stilling/d60e4633-a8e3-4dc1-a5
+ 6a-c9f9fb8141dd
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261027-hukommelse-deadline-20261103@caritas-calendar
+DTSTAMP:20261027T000000Z
+DTSTART;VALUE=DATE:20261103
+DTEND;VALUE=DATE:20261104
+SUMMARY:Deadline: Hukommelse
+DESCRIPTION:UiO (LCBC\, Dept of Psychology) has a 3-year PhD fellowship on 
+ brain ageing and memory using fMRI\, open to master's in psychology\, medi
+ cine or neuroscience\, in English\, deadline Tue 3 Nov: https://arbeidspla
+ ssen.nav.no/stillinger/stilling/d749ec5a-aa4d-4240-ab3f-c1916ec1f221
+URL:https://arbeidsplassen.nav.no/stillinger/stilling/d749ec5a-aa4d-4240-ab
+ 3f-c1916ec1f221
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261029-antibiotikaresistens-event-20261106@caritas-calendar
+DTSTAMP:20261029T000000Z
+DTSTART;VALUE=DATE:20261106
+DTEND;VALUE=DATE:20261107
+SUMMARY:Event: Antibiotikaresistens
+DESCRIPTION:UiO is hosting a free open symposium on antimicrobial resistanc
+ e and One Health (antibiotic access\, infection prevention\, microbiota tr
+ ansplantation\, policy) at Domus Bibliotheca\, Fri 6 Nov 10–15:30\, in E
+ nglish\, register in advance: https://www.uio.no/english/research/domus-bi
+ bliotheca/events/2026/antimicrobial-resistant-one-health
+URL:https://www.uio.no/english/research/domus-bibliotheca/events/2026/antim
+ icrobial-resistant-one-health
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261029-forskningssykepleier-deadline-20261111@caritas-calendar
+DTSTAMP:20261029T000000Z
+DTSTART;VALUE=DATE:20261111
+DTEND;VALUE=DATE:20261112
+SUMMARY:Deadline: Forskningssykepleier
+DESCRIPTION:Oslo University Hospital (Radiumhospitalet) is hiring a researc
+ h nurse for gynaecological cancer clinical trials (patient recruitment\, G
+ CP\, CRFs)\, 1-year full-time\, nursing background needed\, oncology and G
+ CP experience a plus\, in Norwegian\, deadline Wed 11 Nov: https://arbeids
+ plassen.nav.no/stillinger/stilling/ace53ad8-4212-4afd-9c9d-8152ea548b4a
+URL:https://arbeidsplassen.nav.no/stillinger/stilling/ace53ad8-4212-4afd-9c
+ 9d-8152ea548b4a
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261029-patologi-deadline-20261112@caritas-calendar
+DTSTAMP:20261029T000000Z
+DTSTART;VALUE=DATE:20261112
+DTEND;VALUE=DATE:20261113
+SUMMARY:Deadline: Patologi
+DESCRIPTION:Oslo University Hospital is hiring a researcher in deep learnin
+ g for pathology microscopy images (Python\, PyTorch)\, 1-year full-time wi
+ th possible extension\, master's in informatics\, physics or similar\, Nor
+ wegian or English\, deadline Thu 12 Nov: https://arbeidsplassen.nav.no/sti
+ llinger/stilling/fc073d64-034b-469f-94aa-6158c8306074
+URL:https://arbeidsplassen.nav.no/stillinger/stilling/fc073d64-034b-469f-94
+ aa-6158c8306074
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261031-giftinformasjon-deadline-20261115@caritas-calendar
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20261115
+DTEND;VALUE=DATE:20261116
+SUMMARY:Deadline: Giftinformasjon
+DESCRIPTION:FHI's Poison Information Centre (Giftinformasjonen) is hiring a
+ dvisers in clinical toxicology (24-hour advice line\, treatment guidelines
+ )\, permanent and 1-year posts\, medical or pharmacy degree\, shift work\,
+  in Norwegian\, deadline Sun 15 Nov: https://arbeidsplassen.nav.no/stillin
+ ger/stilling/67d46f38-343f-458a-b9d4-3972f0b70f5a
+URL:https://arbeidsplassen.nav.no/stillinger/stilling/67d46f38-343f-458a-b9
+ d4-3972f0b70f5a
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261031-rettspsykiatri-deadline-20261112@caritas-calendar
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20261112
+DTEND;VALUE=DATE:20261113
+SUMMARY:Deadline: Rettspsykiatri
+DESCRIPTION:Oslo University Hospital is hiring an adviser for its national 
+ coordinating unit for court-ordered compulsory mental health care (forensi
+ c psychiatry\, case handling\, registers\, health–justice liaison)\, per
+ manent full-time in Bærum\, bachelor's in health or social science\, in N
+ orwegian\, deadline Thu 12 Nov: https://arbeidsplassen.nav.no/stillinger/s
+ tilling/02d2ff2f-f1cc-4088-ab7a-3b6d6e790e67
+URL:https://arbeidsplassen.nav.no/stillinger/stilling/02d2ff2f-f1cc-4088-ab
+ 7a-3b6d6e790e67
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261101-jahre-event-20261105@caritas-calendar
+DTSTAMP:20261101T000000Z
+DTSTART;VALUE=DATE:20261105
+DTEND;VALUE=DATE:20261106
+SUMMARY:Event: Jahre
+DESCRIPTION:The Jahre Lectures 2026 are free public talks by this year's An
+ ders Jahre medical research prize winners on cancer treatment resistance\,
+  computational mapping of tumours\, and the brain circuits controlling mov
+ ement\, at Domus Bibliotheca in central Oslo\, Wed 5 Nov 10–12\, free bu
+ t register in advance: https://www.uio.no/english/research/domus-bibliothe
+ ca/events/2026/the-jahre-lectures.html
+URL:https://www.uio.no/english/research/domus-bibliotheca/events/2026/the-j
+ ahre-lectures.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261101-mikrobiom-deadline-20261117@caritas-calendar
+DTSTAMP:20261101T000000Z
+DTSTART;VALUE=DATE:20261117
+DTEND;VALUE=DATE:20261118
+SUMMARY:Deadline: Mikrobiom
+DESCRIPTION:UiO's Department of Pharmacy is hiring a 3-year PhD fellow on t
+ he gut microbiome in colorectal cancer and biomarkers for bowel-cancer scr
+ eening (metagenomic data analysis)\, open to a master's in biotechnology\,
+  microbiology\, bioinformatics\, pharmacy or molecular biology\, in Englis
+ h\, deadline 17 Nov: https://arbeidsplassen.nav.no/stillinger/stilling/37e
+ 5e92c-5858-4b5e-aa58-f5355a3dae00
+URL:https://arbeidsplassen.nav.no/stillinger/stilling/37e5e92c-5858-4b5e-aa
+ 58-f5355a3dae00
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261101-molekylmodellering-deadline-20261109@caritas-calendar
+DTSTAMP:20261101T000000Z
+DTSTART;VALUE=DATE:20261109
+DTEND;VALUE=DATE:20261110
+SUMMARY:Deadline: Molekylmodellering
+DESCRIPTION:UiO's Department of Pharmacy is hiring a 3-year PhD fellow in c
+ omputational medicinal chemistry (molecular modelling and dynamics of the 
+ opioid receptor for addiction research)\, open to a master's in pharmacy\,
+  computational or medicinal chemistry or bioinformatics\, in English\, dea
+ dline 9 Nov: https://arbeidsplassen.nav.no/stillinger/stilling/a037e1e9-59
+ 2e-41f1-91c6-748ec3cad9f4
+URL:https://arbeidsplassen.nav.no/stillinger/stilling/a037e1e9-592e-41f1-91
+ c6-748ec3cad9f4
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261103-forskningskoordinator-deadline-20261115@caritas-calendar
+DTSTAMP:20261103T000000Z
+DTSTART;VALUE=DATE:20261115
+DTEND;VALUE=DATE:20261116
+SUMMARY:Deadline: Forskningskoordinator
+DESCRIPTION:Diakonhjemmet sykehus (Majorstuen) is hiring a research coordin
+ ator for clinical trials (study start-up and running\, GCP\, multicentre R
+ CTs in rheumatology)\, 1-year full-time from Feb 2027\, bachelor's or high
+ er in a health field\, Norwegian and English\, deadline Sun 15 Nov: https:
+ //www.finn.no/job/ad/480097388
+URL:https://www.finn.no/job/ad/480097388
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261103-helseinnovasjon-event-20261118@caritas-calendar
+DTSTAMP:20261103T000000Z
+DTSTART;VALUE=DATE:20261118
+DTEND;VALUE=DATE:20261119
+SUMMARY:Event: Helseinnovasjon
+DESCRIPTION:Free open seminar on turning health research into innovation an
+ d companies (state secretaries\, Research Council\, Helse Sør-Øst\, four
+  spin-off examples) at Domus Bibliotheca in central Oslo\, Wed 18 Nov 9–
+ 13\, in Norwegian\, streamed too\, register in advance: https://www.uio.no
+ /forskning/scene-domus-bibliotheca/arrangementer/2026/forskning-til-innova
+ sjon-innen-helseomradet
+URL:https://www.uio.no/forskning/scene-domus-bibliotheca/arrangementer/2026
+ /forskning-til-innovasjon-innen-helseomradet
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261103-produktspesialist-deadline-20261117@caritas-calendar
+DTSTAMP:20261103T000000Z
+DTSTART;VALUE=DATE:20261117
+DTEND;VALUE=DATE:20261118
+SUMMARY:Deadline: Produktspesialist
+DESCRIPTION:Nerliens Meszansky (lab-equipment supplier\, Oslo) is hiring a 
+ product specialist in molecular biology and lab equipment\, permanent\, de
+ gree in molecular biology\, biotech or lab science\, no sales experience n
+ eeded\, Norwegian and English\, deadline Tue 17 Nov: https://www.finn.no/j
+ ob/ad/479881728
+URL:https://www.finn.no/job/ad/479881728
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261105-helseokosystem-event-20261112@caritas-calendar
+DTSTAMP:20261105T000000Z
+DTSTART;VALUE=DATE:20261112
+DTEND;VALUE=DATE:20261113
+SUMMARY:Event: Helseokosystem
+DESCRIPTION:Norway Health Tech is hosting an open morning meetup to meet th
+ e Norwegian health innovation ecosystem (hospitals\, health-tech companies
+ \, international delegates) at Oslo Science Park (Forskningsparken)\, Thu 
+ 12 Nov 9–10:30\, in English\, sign up in advance: https://www.norwayheal
+ thtech.com/events/ehin-post-conference-meet-the-health-ecosystem-at-oslo-s
+ cience-park
+URL:https://www.norwayhealthtech.com/events/ehin-post-conference-meet-the-h
+ ealth-ecosystem-at-oslo-science-park
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261105-legeutdanning-deadline-20261120@caritas-calendar
+DTSTAMP:20261105T000000Z
+DTSTART;VALUE=DATE:20261120
+DTEND;VALUE=DATE:20261121
+SUMMARY:Deadline: Legeutdanning
+DESCRIPTION:The Norwegian Medical Association (Legeforeningen) is hiring an
+  adviser on doctors' specialist training and education funds\, 10-month fu
+ ll-time temp from Jan 2027\, master's or medical degree preferred\, early-
+ career applicants welcome\, in Norwegian\, deadline Fri 20 Nov: https://ar
+ beidsplassen.nav.no/stillinger/stilling/447b70f8-1b61-4c93-91be-aa428e6497
+ 9e
+URL:https://arbeidsplassen.nav.no/stillinger/stilling/447b70f8-1b61-4c93-91
+ be-aa428e64979e
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261105-radiofarmasi-deadline-20261120@caritas-calendar
+DTSTAMP:20261105T000000Z
+DTSTART;VALUE=DATE:20261120
+DTEND;VALUE=DATE:20261121
+SUMMARY:Deadline: Radiofarmasi
+DESCRIPTION:Norsk Medisinsk Syklotronsenter (makes PET radiopharmaceuticals
+  at Rikshospitalet) is hiring a production specialist (GMP\, deviations/CA
+ PA\, SOPs\, validation)\, permanent full-time\, master's in chemistry\, ph
+ armacy\, biotech or similar (or bachelor's plus experience)\, Norwegian an
+ d English\, deadline Fri 20 Nov\, applications reviewed as they come in: h
+ ttps://arbeidsplassen.nav.no/stillinger/stilling/6921b608-4819-48ba-ab13-e
+ 1b04cea18d9
+URL:https://arbeidsplassen.nav.no/stillinger/stilling/6921b608-4819-48ba-ab
+ 13-e1b04cea18d9
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261107-kardiologi-deadline-20261205@caritas-calendar
+DTSTAMP:20261107T000000Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+SUMMARY:Deadline: Kardiologi
+DESCRIPTION:Oslo University Hospital has a 3-year PhD fellowship in cardiac
+  MRI (clinical study on hypertrophic cardiomyopathy: patient recruitment\,
+  MRI scans\, image and statistical analysis)\, open to a master's in physi
+ cs\, medical technology\, informatics or medicine\, Norwegian and English\
+ , deadline Sat 5 Dec: https://arbeidsplassen.nav.no/stillinger/stilling/b6
+ 4c8a84-1645-4fae-8af5-a56ba3d3f55d
+URL:https://arbeidsplassen.nav.no/stillinger/stilling/b64c8a84-1645-4fae-8a
+ f5-a56ba3d3f55d
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261107-multiomikk-deadline-20261125@caritas-calendar
+DTSTAMP:20261107T000000Z
+DTSTART;VALUE=DATE:20261125
+DTEND;VALUE=DATE:20261126
+SUMMARY:Deadline: Multiomikk
+DESCRIPTION:UiO's Centre for Precision Psychiatry has a 3-year PhD fellowsh
+ ip on blood biomarkers for Alzheimer's risk (metabolomics\, proteomics\, g
+ enetics\, brain MRI)\, open to a master's in molecular biology\, genetics\
+ , biostatistics\, medicine or psychology\, R/Python needed\, in English\, 
+ deadline Wed 25 Nov: https://arbeidsplassen.nav.no/stillinger/stilling/4b0
+ e979d-e0e9-49c0-bf87-15dedc742a85
+URL:https://arbeidsplassen.nav.no/stillinger/stilling/4b0e979d-e0e9-49c0-bf
+ 87-15dedc742a85
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261107-spark-event-20261111@caritas-calendar
+DTSTAMP:20261107T000000Z
+DTSTART;VALUE=DATE:20261111
+DTEND;VALUE=DATE:20261112
+SUMMARY:Event: Spark
+DESCRIPTION:UiO's SPARK Norway is holding an open evening forum on funding 
+ and partnerships for turning life-science research into a business (speake
+ r from Hadean Ventures)\, Wed 11 Nov 17–19 at Forskningsparken\, sign up
+  in advance: https://www.uio.no/english/research/strategic-research-areas/
+ life-science/innovation/spark/events/2026/spark-norway-forum-november.html
+URL:https://www.uio.no/english/research/strategic-research-areas/life-scien
+ ce/innovation/spark/events/2026/spark-norway-forum-november.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261111-cart-deadline-20261130@caritas-calendar
+DTSTAMP:20261111T000000Z
+DTSTART;VALUE=DATE:20261130
+DTEND;VALUE=DATE:20261201
+SUMMARY:Deadline: Cart
+DESCRIPTION:Oslo University Hospital has a 3-year PhD fellowship on CAR-T c
+ ells plus radiotherapy for glioblastoma (cell culture\, cloning\, mouse wo
+ rk\, stays in Italy and Spain)\, open to a master's in biology\, immunolog
+ y\, biotech or similar\, in English\, deadline Mon 30 Nov: https://arbeids
+ plassen.nav.no/stillinger/stilling/b0a86bc8-7572-4a51-80c8-fcb44d10d5f0
+URL:https://arbeidsplassen.nav.no/stillinger/stilling/b0a86bc8-7572-4a51-80
+ c8-fcb44d10d5f0
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261111-legemiddelberedskap-event-20261119@caritas-calendar
+DTSTAMP:20261111T000000Z
+DTSTART;VALUE=DATE:20261119
+DTEND;VALUE=DATE:20261120
+SUMMARY:Event: Legemiddelberedskap
+DESCRIPTION:InLifeScience 2026 is a one-day life-science conference by The 
+ Life Science Cluster and Tekna on medicine supply\, preparedness and inves
+ tment (speakers from AstraZeneca\, Novartis\, Bayer\, AbbVie\, Thermo Fish
+ er\, CEPI\, FHI)\, with networking over lunch\, at Forskningsparken\, Thu 
+ 19 Nov 9–14:45\, in English\, NOK 250 or free for Tekna members\, regist
+ er by Wed 18 Nov: https://thelifesciencecluster.no/events/inlifescience-20
+ 26-securing-the-future
+URL:https://thelifesciencecluster.no/events/inlifescience-2026-securing-the
+ -future
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261111-legemiddelberedskap-signup-20261118@caritas-calendar
+DTSTAMP:20261111T000000Z
+DTSTART;VALUE=DATE:20261118
+DTEND;VALUE=DATE:20261119
+SUMMARY:Sign up by: Legemiddelberedskap
+DESCRIPTION:InLifeScience 2026 is a one-day life-science conference by The 
+ Life Science Cluster and Tekna on medicine supply\, preparedness and inves
+ tment (speakers from AstraZeneca\, Novartis\, Bayer\, AbbVie\, Thermo Fish
+ er\, CEPI\, FHI)\, with networking over lunch\, at Forskningsparken\, Thu 
+ 19 Nov 9–14:45\, in English\, NOK 250 or free for Tekna members\, regist
+ er by Wed 18 Nov: https://thelifesciencecluster.no/events/inlifescience-20
+ 26-securing-the-future
+URL:https://thelifesciencecluster.no/events/inlifescience-2026-securing-the
+ -future
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261111-presisjonsmedisin-deadline-20261124@caritas-calendar
+DTSTAMP:20261111T000000Z
+DTSTART;VALUE=DATE:20261124
+DTEND;VALUE=DATE:20261125
+SUMMARY:Deadline: Presisjonsmedisin
+DESCRIPTION:UiO's Centre for Precision Psychiatry is hiring a 3-year postdo
+ c in precision medicine and statistical data science (genetic\, omics and 
+ brain imaging data for dementia)\, PhD in genetics\, medicine\, statistics
+  or similar\, Python/R needed\, in English\, deadline Tue 24 Nov: https://
+ arbeidsplassen.nav.no/stillinger/stilling/6270cb66-836f-4b3e-8047-c5ce5ba8
+ b314
+URL:https://arbeidsplassen.nav.no/stillinger/stilling/6270cb66-836f-4b3e-80
+ 47-c5ce5ba8b314
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261113-drukning-deadline-20261215@caritas-calendar
+DTSTAMP:20261113T000000Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Deadline: Drukning
+DESCRIPTION:Oslo University Hospital (prehospital clinic) has a 3-year PhD 
+ fellowship on drowning (registry data\, patient outcomes\, survivor interv
+ iews\, prevention)\, open to a master's or 5-year health degree\, clinical
+  and public health experience a plus\, Norwegian and English\, deadline Tu
+ e 15 Dec: https://arbeidsplassen.nav.no/stillinger/stilling/9671a38d-c3ff-
+ 45cc-b7e4-82dff3af42bf
+URL:https://arbeidsplassen.nav.no/stillinger/stilling/9671a38d-c3ff-45cc-b7
+ e4-82dff3af42bf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261113-folkehelse-deadline-20261126@caritas-calendar
+DTSTAMP:20261113T000000Z
+DTSTART;VALUE=DATE:20261126
+DTEND;VALUE=DATE:20261127
+SUMMARY:Deadline: Folkehelse
+DESCRIPTION:The Ministry of Health and Care Services is hiring an adviser i
+ n its Public Health Department (coordinating public health projects for ol
+ der people\, grant schemes\, indicators and evaluation)\, 2.5-year full-ti
+ me\, master's in a relevant field\, in Norwegian\, deadline Thu 26 Nov: ht
+ tps://arbeidsplassen.nav.no/stillinger/stilling/1c1aa048-5c03-44c9-884e-d3
+ c6cd0acca6
+URL:https://arbeidsplassen.nav.no/stillinger/stilling/1c1aa048-5c03-44c9-88
+ 4e-d3c6cd0acca6
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261115-depresjon-deadline-20261211@caritas-calendar
+DTSTAMP:20261115T000000Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:Deadline: Depresjon
+DESCRIPTION:UiO's Department of Psychology has a 3-year PhD fellowship on h
+ ow personality and depression develop across the lifespan (Depression Rese
+ arch Initiative)\, open to a psychology master's or cand.psychol. plus sta
+ tistics experience\, in Norwegian or English\, deadline 11 Dec: https://ar
+ beidsplassen.nav.no/stillinger/stilling/3d5b9711-d046-451c-ac25-de1962a25f
+ 77
+URL:https://arbeidsplassen.nav.no/stillinger/stilling/3d5b9711-d046-451c-ac
+ 25-de1962a25f77
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261115-munnhulekreft-deadline-20261206@caritas-calendar
+DTSTAMP:20261115T000000Z
+DTSTART;VALUE=DATE:20261206
+DTEND;VALUE=DATE:20261207
+SUMMARY:Deadline: Munnhulekreft
+DESCRIPTION:UiO's Faculty of Dentistry has a 3-year PhD fellowship on how o
+ ral cancer cell vesicles reprogram normal cells to drive tumour growth (ce
+ ll culture\, omics)\, open to a master's in molecular biology\, cell biolo
+ gy or dentistry\, in English or a Scandinavian language\, deadline 6 Dec: 
+ https://arbeidsplassen.nav.no/stillinger/stilling/b5af5838-86d4-4cbd-a8e5-
+ eb88b016d6e8
+URL:https://arbeidsplassen.nav.no/stillinger/stilling/b5af5838-86d4-4cbd-a8
+ e5-eb88b016d6e8
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261115-skriveklubb-event-20261123@caritas-calendar
+DTSTAMP:20261115T000000Z
+DTSTART;VALUE=DATE:20261123
+DTEND;VALUE=DATE:20261124
+SUMMARY:Event: Skriveklubb
+DESCRIPTION:UiO Library runs a free Life Science Writing Club (Shut Up & Wr
+ ite) for researchers\, PhD candidates and postdocs\, a chance to get writi
+ ng done and meet people from other fields\, at the Life Science Building i
+ n Gaustad\, Mon 23 Nov 16–19:30\, no sign-up needed (limited places): ht
+ tps://www.ub.uio.no/english/courses-events/courses/life-science-writing-cl
+ ub/2026/lswc-2026-11-23.html
+URL:https://www.ub.uio.no/english/courses-events/courses/life-science-writi
+ ng-club/2026/lswc-2026-11-23.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261117-vold-deadline-20261130@caritas-calendar
+DTSTAMP:20261117T000000Z
+DTSTART;VALUE=DATE:20261130
+DTEND;VALUE=DATE:20261201
+SUMMARY:Deadline: Vold
+DESCRIPTION:The Norwegian centre for violence and traumatic stress studies 
+ (NKVTS) is hiring an adviser for its online resources on domestic violence
+  and sexual abuse (dinutvei.no)\, permanent full-time\, degree in medicine
+ \, psychology or social science\, experience in the violence field valued\
+ , Norwegian or English\, deadline Mon 30 Nov: https://arbeidsplassen.nav.n
+ o/stillinger/stilling/8909e3bb-8520-47a1-a6b0-15d0504320e1
+URL:https://arbeidsplassen.nav.no/stillinger/stilling/8909e3bb-8520-47a1-a6
+ b0-15d0504320e1
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261118-medisinskutstyr-event-20261202@caritas-calendar
+DTSTAMP:20261118T000000Z
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261203
+SUMMARY:Event: Medisinskutstyr
+DESCRIPTION:Norway Health Tech and the Norwegian Centre for Circular Econom
+ y are running a workshop on circular design and the life cycle of medical 
+ devices (MDR\, materials choice\, circular business models)\, at Health2B\
+ , Forskningsparken\, Wed 2 Dec 13–16\, sign up in advance: https://www.n
+ orwayhealthtech.com/events/circular-health-tech-and-the-life-cycle-of-medi
+ cal-devices
+URL:https://www.norwayhealthtech.com/events/circular-health-tech-and-the-li
+ fe-cycle-of-medical-devices
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261118-pasienttilgang-deadline-20270105@caritas-calendar
+DTSTAMP:20261118T000000Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:Deadline: Pasienttilgang
+DESCRIPTION:The Norwegian pharmaceutical industry association (LMI\, Majors
+ tuen) is hiring a patient access adviser (access to and funding of new med
+ icines\, Nye metoder\, contact with health authorities)\, permanent full-t
+ ime\, health science\, pharmacy\, economics or social science degree plus 
+ 3 years' experience\, in Norwegian\, deadline 5 Jan\, applications reviewe
+ d as they come in: https://www.finn.no/job/ad/481259044
+URL:https://www.finn.no/job/ad/481259044
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261119-autisme-deadline-20261212@caritas-calendar
+DTSTAMP:20261119T000000Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:Deadline: Autisme
+DESCRIPTION:UiO's Department of Psychology has a 3-year PhD fellowship on a
+ utism in girls (symptom profiles\, parents' mental health\, treatment outc
+ omes in child and adolescent mental health services)\, open to a master's 
+ in psychology\, medicine or a related field\, Norwegian or English\, deadl
+ ine Sat 12 Dec: https://arbeidsplassen.nav.no/stillinger/stilling/a9e57328
+ -431d-456e-9fc3-5af310b78e75
+URL:https://arbeidsplassen.nav.no/stillinger/stilling/a9e57328-431d-456e-9f
+ c3-5af310b78e75
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261119-ebola-deadline-20261130@caritas-calendar
+DTSTAMP:20261119T000000Z
+DTSTART;VALUE=DATE:20261130
+DTEND;VALUE=DATE:20261201
+SUMMARY:Deadline: Ebola
+DESCRIPTION:Doctors Without Borders (MSF Norway) is building an Ebola and e
+ pidemic response pool for 6–8 week field assignments abroad (doctors\, n
+ urses\, epidemiologists\, lab\, pharmacy\, mental health\, logistics)\, pa
+ id with travel and insurance covered\, for Norway residents\, English B2 p
+ lus some French or willingness to learn\, deadline Mon 30 Nov: https://arb
+ eidsplassen.nav.no/stillinger/stilling/4539d927-bd97-4f16-804c-1932b040bdb
+ 9
+URL:https://arbeidsplassen.nav.no/stillinger/stilling/4539d927-bd97-4f16-80
+ 4c-1932b040bdb9
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261121-beredskap-event-20261125@caritas-calendar
+DTSTAMP:20261121T000000Z
+DTSTART;VALUE=DATE:20261125
+DTEND;VALUE=DATE:20261126
+SUMMARY:Event: Beredskap
+DESCRIPTION:Health2B and Norsk Helsenett are running "Ready for Action"\, a
+  full-day workshop on security and preparedness in health services\, a cha
+ nce to meet people from hospitals and health-tech companies\, at Health2B\
+ , Forskningsparken\, Wed 25 Nov 9–15:30\, lunch included\, in Norwegian\
+ , sign up in advance: https://norwayhealthtech.com/events/health2b-worksho
+ p-ready-for-action
+URL:https://norwayhealthtech.com/events/health2b-workshop-ready-for-action
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261121-tarmflora-deadline-20261209@caritas-calendar
+DTSTAMP:20261121T000000Z
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261210
+SUMMARY:Deadline: Tarmflora
+DESCRIPTION:UiO (Institute of Clinical Medicine\, Rikshospitalet) is hiring
+  a 3-year researcher on gut microbiome and liver disease in IBD (ERC proje
+ ct\, omics and biomarker analysis in R/Python\, grant writing\, supervisin
+ g PhDs)\, PhD in medical or health sciences plus several years' postdoc\, 
+ in English\, deadline Wed 9 Dec: https://arbeidsplassen.nav.no/stillinger/
+ stilling/42f955b9-1c72-44e9-bc4e-d7a6ce0621ad
+URL:https://arbeidsplassen.nav.no/stillinger/stilling/42f955b9-1c72-44e9-bc
+ 4e-d7a6ce0621ad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261121-utmattelse-deadline-20261210@caritas-calendar
+DTSTAMP:20261121T000000Z
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
+SUMMARY:Deadline: Utmattelse
+DESCRIPTION:Oslo University Hospital (Neuroclinic\, Ullevål) has a 3-year 
+ PhD fellowship on the biology of fatigue in cerebral palsy (EEG\, PET\, cl
+ inical and neurocognitive testing\, patient contact)\, open to a master's 
+ or professional degree in psychology or medicine\, clinical research exper
+ ience a plus\, good Norwegian needed\, deadline Thu 10 Dec: https://arbeid
+ splassen.nav.no/stillinger/stilling/2f6aa0d2-3e61-4033-b807-03600bdb3445
+URL:https://arbeidsplassen.nav.no/stillinger/stilling/2f6aa0d2-3e61-4033-b8
+ 07-03600bdb3445
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261123-helsestatistikk-deadline-20261202@caritas-calendar
+DTSTAMP:20261123T000000Z
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261203
+SUMMARY:Deadline: Helsestatistikk
+DESCRIPTION:The Norwegian Veterinary Institute (Ås) is hiring a permanent 
+ data analyst in health statistics (disease surveillance data\, R pipelines
+ \, dashboards)\, master's or PhD in life sciences plus R experience\, epid
+ emiology or health data a plus\, Norwegian or another Scandinavian languag
+ e needed\, deadline Wed 2 Dec: https://arbeidsplassen.nav.no/stillinger/st
+ illing/85864e6f-e404-473d-83d9-61d863c43eea
+URL:https://arbeidsplassen.nav.no/stillinger/stilling/85864e6f-e404-473d-83
+ d9-61d863c43eea
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261127-glioma-deadline-20261218@caritas-calendar
+DTSTAMP:20261127T000000Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Deadline: Glioma
+DESCRIPTION:Oslo University Hospital (Neurosurgery research lab\, Rikshospi
+ talet) is hiring a 2-year postdoc/researcher on invasive brain cancer cell
+ s in glioblastoma (time-lapse imaging\, flow cytometry\, nanopore sequenci
+ ng\, intraoperative diagnostics)\, PhD in cell\, neuro\, systems or molecu
+ lar biology\, in English\, deadline Fri 18 Dec: https://arbeidsplassen.nav
+ .no/stillinger/stilling/d8f26a97-2500-42f3-9c65-4c7eea2b8644
+URL:https://arbeidsplassen.nav.no/stillinger/stilling/d8f26a97-2500-42f3-9c
+ 65-4c7eea2b8644
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261127-stamceller-deadline-20261213@caritas-calendar
+DTSTAMP:20261127T000000Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:Deadline: Stamceller
+DESCRIPTION:Oslo University Hospital (Norwegian Bone Marrow Donor Registry\
+ , Rikshospitalet) is hiring a permanent coordinator for stem cell donor an
+ d patient work-ups with transplant centres worldwide\, health education at
+  college level plus work experience\, nurses and bioengineers need Norwegi
+ an authorisation\, Norwegian and English\, deadline Sun 13 Dec: https://ar
+ beidsplassen.nav.no/stillinger/stilling/7b67114c-beff-448d-8a3f-3dcd4ccf9e
+ 28
+URL:https://arbeidsplassen.nav.no/stillinger/stilling/7b67114c-beff-448d-8a
+ 3f-3dcd4ccf9e28
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261129-helsevurdering-deadline-20261204@caritas-calendar
+DTSTAMP:20261129T000000Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:Deadline: Helsevurdering
+DESCRIPTION:Nordea Liv (Majorstuen) is hiring two medical underwriters (hea
+ lth assessment of life\, disability and critical illness insurance applica
+ tions\, contact with doctors and hospitals)\, permanent full-time\, one ju
+ nior role with no underwriting experience needed\, nursing or another heal
+ th degree preferred\, good Norwegian needed\, deadline Fri 4 Dec: https://
+ arbeidsplassen.nav.no/stillinger/stilling/7714c37b-4c51-4285-8459-9aae50cd
+ d653
+URL:https://arbeidsplassen.nav.no/stillinger/stilling/7714c37b-4c51-4285-84
+ 59-9aae50cdd653
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261201-mitofagi-deadline-20261221@caritas-calendar
+DTSTAMP:20261201T000000Z
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
+SUMMARY:Deadline: Mitofagi
+DESCRIPTION:UiO is hiring a 2-year researcher in molecular cell biology in 
+ the autophagy group at Oslo University Hospital's Institute for Cancer Res
+ earch (mitophagy in early tumour metabolism\; cell culture\, CRISPR\, prot
+ ein interaction analysis\, live-cell microscopy)\, PhD in cell or molecula
+ r biology needed\, in English\, deadline Mon 21 Dec: https://arbeidsplasse
+ n.nav.no/stillinger/stilling/93bfbf5d-2cf2-4e56-9733-fe8c9369e4ad
+URL:https://arbeidsplassen.nav.no/stillinger/stilling/93bfbf5d-2cf2-4e56-97
+ 33-fe8c9369e4ad
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261201-voldsforebygging-deadline-20261215@caritas-calendar
+DTSTAMP:20261201T000000Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:Deadline: Voldsforebygging
+DESCRIPTION:Akershus University Hospital (Ahus\, Lørenskog) is hiring two 
+ lead instructors/advisers in preventing and handling violence and threats 
+ at the hospital (staff training\, practical exercises\, guidance on risk a
+ ssessment)\, one permanent and one 2-year\, higher education in health\, s
+ ocial or similar fields plus hands-on experience with violence or aggressi
+ on\, good Norwegian needed\, deadline Tue 15 Dec: https://www.finn.no/job/
+ ad/481847805
+URL:https://www.finn.no/job/ad/481847805
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261203-forebygging-deadline-20261230@caritas-calendar
+DTSTAMP:20261203T000000Z
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261231
+SUMMARY:Deadline: Forebygging
+DESCRIPTION:Livity\, a digital preventive-health doctor service\, has a pai
+ d business development internship Jan–Apr 2027 (finding company clients\
+ , outreach by phone\, email and LinkedIn\, client meetings)\, no experienc
+ e needed\, interest in preventive health a plus\, min. 60%\, Karl Johans g
+ ate with some home office\, Norwegian and English\, deadline Wed 30 Dec: h
+ ttps://arbeidsplassen.nav.no/stillinger/stilling/a5177c27-0748-4ee7-8b30-2
+ 6deaaa9bab2
+URL:https://arbeidsplassen.nav.no/stillinger/stilling/a5177c27-0748-4ee7-8b
+ 30-26deaaa9bab2
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261203-helsenorge-event-20261217@caritas-calendar
+DTSTAMP:20261203T000000Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+SUMMARY:Event: Helsenorge
+DESCRIPTION:Health2B and Norsk helsenett are hosting Helsenorgedagen\, a fr
+ ee day on making Helsenorge and digital health services more joined-up\, w
+ ith talks from OUS\, SiO and health-tech companies\, group workshops and n
+ etworking with hospitals\, municipalities and startups\, at Health2B\, For
+ skningsparken\, Thu 17 Dec 9:30–14\, lunch included\, in Norwegian\, ope
+ n to all\, sign up by 13 Dec: https://norwayhealthtech.my.site.com/event/s
+ /?vCampaignID=701P500001484Gd
+URL:https://norwayhealthtech.my.site.com/event/s/?vCampaignID=701P500001484
+ Gd
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261203-helsenorge-signup-20261213@caritas-calendar
+DTSTAMP:20261203T000000Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:Sign up by: Helsenorge
+DESCRIPTION:Health2B and Norsk helsenett are hosting Helsenorgedagen\, a fr
+ ee day on making Helsenorge and digital health services more joined-up\, w
+ ith talks from OUS\, SiO and health-tech companies\, group workshops and n
+ etworking with hospitals\, municipalities and startups\, at Health2B\, For
+ skningsparken\, Thu 17 Dec 9:30–14\, lunch included\, in Norwegian\, ope
+ n to all\, sign up by 13 Dec: https://norwayhealthtech.my.site.com/event/s
+ /?vCampaignID=701P500001484Gd
+URL:https://norwayhealthtech.my.site.com/event/s/?vCampaignID=701P500001484
+ Gd
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261203-hjernevaeske-deadline-20261216@caritas-calendar
+DTSTAMP:20261203T000000Z
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261217
+SUMMARY:Deadline: Hjernevaeske
+DESCRIPTION:UiO (K.G. Jebsen Centre for Brain Fluid Research\, Domus Medica
+ \, Gaustad) is hiring a principal engineer for lab work on human brain tis
+ sue (IHC\, confocal microscopy\, qPCR/RT-qPCR\, sample handling)\, 2.5 yea
+ rs from Feb 2027\, master's in molecular biology\, biomedicine\, biotechno
+ logy\, neuroscience or similar\, Norwegian or another Scandinavian languag
+ e plus very good English\, deadline Wed 16 Dec: https://arbeidsplassen.nav
+ .no/stillinger/stilling/567bb29a-9106-4353-b247-fb402aea0700
+URL:https://arbeidsplassen.nav.no/stillinger/stilling/567bb29a-9106-4353-b2
+ 47-fb402aea0700
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261205-alzheimer-deadline-20261217@caritas-calendar
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+SUMMARY:Deadline: Alzheimer
+DESCRIPTION:UiO (Centre for Precision Psychiatry) is hiring two 3-year post
+ docs linking midlife metabolism to Alzheimer's disease (proteomics/metabol
+ omics\, MRI\, biobank data\, statistics and machine learning)\, in English
+ \, PhD required\, deadline 17 Dec: https://arbeidsplassen.nav.no/stillinge
+ r/stilling/98b0e976-bebc-4f29-baaa-4263221cfae3
+URL:https://arbeidsplassen.nav.no/stillinger/stilling/98b0e976-bebc-4f29-ba
+ aa-4263221cfae3
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261205-emballasje-deadline-20261217@caritas-calendar
+DTSTAMP:20261205T000000Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+SUMMARY:Deadline: Emballasje
+DESCRIPTION:Junior packaging materials scientist/coordinator at a global ph
+ arma manufacturer in Nydalen (via Qualified Professionals): GMP lab-relate
+ d work\, study coordination\, documentation\, 6-month contract with possib
+ le extension\, English required\, bachelor in chemistry/pharmacy/materials
+  or similar\, rolling applications (deadline about 17 Dec): https://www.fi
+ nn.no/job/ad/482230841
+URL:https://www.finn.no/job/ad/482230841
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261207-e-helse-deadline-20270103@caritas-calendar
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+SUMMARY:Deadline: E-helse
+DESCRIPTION:Rælingen municipality (Fjerdingby\, Akershus) is hiring a perm
+ anent adviser in digital health service development (health tech\, new pat
+ ient record system\, linking clinical staff and technology)\, relevant hig
+ her education\, in Norwegian\, deadline Sun 3 Jan: https://arbeidsplassen.
+ nav.no/stillinger/stilling/d462df51-c374-44bb-8c79-6ddac6de4fa5
+URL:https://arbeidsplassen.nav.no/stillinger/stilling/d462df51-c374-44bb-8c
+ 79-6ddac6de4fa5
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261207-epigenetikk-deadline-20261217@caritas-calendar
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+SUMMARY:Deadline: Epigenetikk
+DESCRIPTION:UiO is hiring a 4-year postdoc in epigenetics and obesity (3D g
+ enome organisation\, chromatin\, gene regulation in fat stem cells) at the
+  new K.G. Jebsen obesity centre\, Campus Ahus (Lørenskog)\, PhD needed\, 
+ in English\, deadline Thu 17 Dec: https://arbeidsplassen.nav.no/stillinger
+ /stilling/1abc0c2b-a5bc-4b33-94bf-ab314bd04887
+URL:https://arbeidsplassen.nav.no/stillinger/stilling/1abc0c2b-a5bc-4b33-94
+ bf-ab314bd04887
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261207-kreftklynge-event-20261210@caritas-calendar
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
+SUMMARY:Event: Kreftklynge
+DESCRIPTION:Oslo Cancer Cluster is hosting a Christmas social for its 20th 
+ anniversary\, informal networking with people from cancer research\, healt
+ hcare and biotech\, open to professionals in the field\, at Oslo Cancer Cl
+ uster Innovation Park (Ullern)\, Thu 10 Dec 16:30–21\, places limited\, 
+ register early: https://oslocancercluster.no/events/christmas-social-20-ye
+ ars-together
+URL:https://oslocancercluster.no/events/christmas-social-20-years-together
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261209-jobbpitch-event-20261216@caritas-calendar
+DTSTAMP:20261209T000000Z
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261217
+SUMMARY:Event: Jobbpitch
+DESCRIPTION:Oslo&Co is running a free masterclass for international job see
+ kers in Oslo on pitching yourself\, transferable skills and networking in 
+ the Oslo job market\, at Mesh Youngstorget\, Wed 16 Dec 9–10:30 (doors 8
+ :30)\, in English\, currently full but you can join the waitlist: https://
+ luma.com/8kr18b2c
+URL:https://luma.com/8kr18b2c
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261211-forskningsadministrasjon-deadline-20261231@caritas-calendar
+DTSTAMP:20261211T000000Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:Deadline: Forskningsadministrasjon
+DESCRIPTION:Helse Sør-Øst RHF is hiring a permanent research administrati
+ on adviser in Oslo (national clinical treatment research programme KLINBEF
+ ORSK\, user involvement\, research committees\, reports and analyses)\, re
+ levant higher education with clinical research knowledge a plus\, Norwegia
+ n or English\, deadline Thu 31 Dec: https://arbeidsplassen.nav.no/stilling
+ er/stilling/6d22a5c0-38f6-4d3c-9e21-4bd906167dda
+URL:https://arbeidsplassen.nav.no/stillinger/stilling/6d22a5c0-38f6-4d3c-9e
+ 21-4bd906167dda
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261211-rusforskning-deadline-20270117@caritas-calendar
+DTSTAMP:20261211T000000Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:Deadline: Rusforskning
+DESCRIPTION:Oslo University Hospital (RusForsk\, Gaustad) has a 3-year PhD 
+ fellowship on endocannabinoids\, alcohol use disorder and depression (clin
+ ical\, blood and genetic data\, statistics)\, master's in psychology\, med
+ icine\, epidemiology\, biology or similar\, very good Norwegian and Englis
+ h\, deadline Sun 17 Jan: https://arbeidsplassen.nav.no/stillinger/stilling
+ /8efadd1b-29a4-4d80-a1f6-14635aede9e4
+URL:https://arbeidsplassen.nav.no/stillinger/stilling/8efadd1b-29a4-4d80-a1
+ f6-14635aede9e4
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261215-kreftkonferanse-event-20270114@caritas-calendar
+DTSTAMP:20261215T000000Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+SUMMARY:Event: Kreftkonferanse
+DESCRIPTION:Oslo Cancer Cluster and Bristol Myers Squibb are hosting Cancer
+  Crosslinks 2027\, a full-day conference on cancer innovation (clinical AI
+ \, real-world evidence\, radiopharmaceuticals) with people from pharma\, h
+ ospitals and research\, good for networking\, at Oslo Cancer Cluster Innov
+ ation Park (Ullern)\, Thu 14 Jan 9–16:30\, in English\, open to everyone
+ \, register in advance: https://oslocancercluster.no/events/cancer-crossli
+ nks-2027
+URL:https://oslocancercluster.no/events/cancer-crosslinks-2027
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261219-fredagskaffe-event-20270108@caritas-calendar
+DTSTAMP:20261219T000000Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:Event: Fredagskaffe
+DESCRIPTION:Oslo Science Park's First Friday Coffee is a short morning meet
+ up with talks from companies based there\, plus free coffee and cinnamon r
+ olls\, at Parken Bakeri\, Forskningsparken\, Fri 8 Jan 8:30–9: https://w
+ ww.forskningsparken.no/en/event/first-friday-coffee
+URL:https://www.forskningsparken.no/en/event/first-friday-coffee
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261219-kunnskap-deadline-20270106@caritas-calendar
+DTSTAMP:20261219T000000Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+SUMMARY:Deadline: Kunnskap
+DESCRIPTION:The Norwegian Cancer Society (Kreftforeningen\, central Oslo) i
+ s hiring an adviser to find\, assess and summarise research on cancer\, pr
+ evention and health services\, 1-year full-time temp\, higher education in
+  health\, public health\, epidemiology or social science (master's preferr
+ ed) plus experience with literature searches or analysis\, in Norwegian\, 
+ deadline Wed 6 Jan: https://www.finn.no/job/ad/482604737
+URL:https://www.finn.no/job/ad/482604737
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261220-bioteknologidagen-event-20270210@caritas-calendar
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20270210
+DTEND;VALUE=DATE:20270211
+SUMMARY:Event: Bioteknologidagen
+DESCRIPTION:The Norwegian Biotechnology Advisory Board is hosting Bioteknol
+ ogidagen\, a free evening on stem cells\, gene-edited plants and AI-design
+ ed viruses\, at Domus Bibliotheca in central Oslo (also streamed)\, Wed 10
+  Feb 17–18:30\, in Norwegian\, open to all\, sign up in advance: https:/
+ /www.uio.no/forskning/scene-domus-bibliotheca/arrangementer/2027/bioteknol
+ ogi-2027.html
+URL:https://www.uio.no/forskning/scene-domus-bibliotheca/arrangementer/2027
+ /bioteknologi-2027.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261220-cytogenetikk-deadline-20270106@caritas-calendar
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+SUMMARY:Deadline: Cytogenetikk
+DESCRIPTION:Oslo University Hospital (Radiumhospitalet) is hiring two speci
+ alist engineers for cancer cytogenetics diagnostics (cell culture\, FISH\,
+  aCGH)\, permanent full-time\, master's in molecular biology or genetics\,
+  or a biomedical laboratory science degree\, training given\, in Norwegian
+ \, deadline Wed 6 Jan: https://www.finn.no/job/ad/482909007
+URL:https://www.finn.no/job/ad/482909007
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261220-dyrehelse-deadline-20270103@caritas-calendar
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+SUMMARY:Deadline: Dyrehelse
+DESCRIPTION:The Norwegian Food Safety Authority (Mattilsynet) is hiring a v
+ et or scientist for animal health rules (infectious disease\, antimicrobia
+ l resistance\, EU/EEA work)\, permanent full-time in Oslo or Sandnes\, mas
+ ter's in science\, veterinary or agriculture\, Norwegian and English\, dea
+ dline Sun 3 Jan: https://www.finn.no/job/ad/482696392
+URL:https://www.finn.no/job/ad/482696392
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261220-endoskopi-deadline-20270104@caritas-calendar
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SUMMARY:Deadline: Endoskopi
+DESCRIPTION:Olympus is hiring a field service technician for endoscopy and 
+ laser equipment in hospitals across Norway (about 70 nights away a year)\,
+  permanent full-time\, based in Asker\, bachelor's in medical technology\,
+  electronics or similar\, product training given\, driving licence needed\
+ , Norwegian and English\, deadline Mon 4 Jan: https://www.finn.no/job/ad/4
+ 82159021
+URL:https://www.finn.no/job/ad/482159021
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261220-fingeravtrykk-deadline-20270107@caritas-calendar
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:Deadline: Fingeravtrykk
+DESCRIPTION:Kripos\, the national criminal investigation service\, is hirin
+ g a fingerprint specialist for its forensic laboratory\, permanent full-ti
+ me\, bachelor's in science or forensics plus 3 years' relevant experience\
+ , security clearance required\, Norwegian and English\, deadline Thu 7 Jan
+ : https://www.finn.no/job/ad/482466692
+URL:https://www.finn.no/job/ad/482466692
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261220-froanalyse-deadline-20270104@caritas-calendar
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SUMMARY:Deadline: Froanalyse
+DESCRIPTION:Kimen seed laboratory (Ski) is hiring two lab assistants for se
+ ed and grain testing (germination\, fungal disease\, microscopy)\, permane
+ nt full-time\, training given\, Norwegian or another Scandinavian language
+  plus English\, deadline Mon 4 Jan: https://www.finn.no/job/ad/482601778
+URL:https://www.finn.no/job/ad/482601778
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261220-fruktbarhet-deadline-20270107@caritas-calendar
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:Deadline: Fruktbarhet
+DESCRIPTION:UiO (CRESCO\, Centre for Embryology and Healthy Development) ha
+ s a PhD fellowship in epigenetics and fertility preservation (ChIP-seq\, R
+ NA-seq\, stem cells\, ovarian cells)\, open to a master's in molecular bio
+ logy\, reproductive biology or similar\, in English\, deadline Thu 7 Jan: 
+ https://www.finn.no/job/ad/483026008
+URL:https://www.finn.no/job/ad/483026008
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261220-helseformidling-deadline-20261231@caritas-calendar
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:Deadline: Helseformidling
+DESCRIPTION:Falck (Majorstuen) is hiring a temporary health adviser for its
+  phone-based centre (guiding insurance customers and setting up treatment)
+ \, full-time\, bachelor's in nursing\, physiotherapy or similar\, in Norwe
+ gian\, deadline Thu 31 Dec: https://www.finn.no/job/ad/482122666
+URL:https://www.finn.no/job/ad/482122666
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261220-helseledelse-deadline-20270129@caritas-calendar
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:Deadline: Helseledelse
+DESCRIPTION:Kristiania University of Applied Sciences has a PhD fellowship 
+ on leadership and communication during change in the health sector (with I
+ nnlandet Hospital)\, open to a social science or humanities master's with 
+ grade B or better and qualitative methods\, Norwegian and English\, deadli
+ ne Fri 29 Jan: https://www.finn.no/job/ad/483062072
+URL:https://www.finn.no/job/ad/483062072
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261220-helsetjenester-event-20270203@caritas-calendar
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20270203
+DTEND;VALUE=DATE:20270204
+SUMMARY:Event: Helsetjenester
+DESCRIPTION:OsloMet and Sunnaas hospital are holding a free full-day confer
+ ence on the future of health and care services (AI\, rehabilitation\, emer
+ gency care\, digital health)\, with lunch and networking\, at Pilestredet 
+ 52 in Oslo\, Wed 3 Feb 9–16\, sign up by 16 Jan: https://www.oslomet.no/
+ en/about/events/kick-off-for-the-future-of-health-and-care-services/
+URL:https://www.oslomet.no/en/about/events/kick-off-for-the-future-of-healt
+ h-and-care-services/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261220-helsetjenester-signup-20270116@caritas-calendar
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+SUMMARY:Sign up by: Helsetjenester
+DESCRIPTION:OsloMet and Sunnaas hospital are holding a free full-day confer
+ ence on the future of health and care services (AI\, rehabilitation\, emer
+ gency care\, digital health)\, with lunch and networking\, at Pilestredet 
+ 52 in Oslo\, Wed 3 Feb 9–16\, sign up by 16 Jan: https://www.oslomet.no/
+ en/about/events/kick-off-for-the-future-of-health-and-care-services/
+URL:https://www.oslomet.no/en/about/events/kick-off-for-the-future-of-healt
+ h-and-care-services/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261220-kreftfrokost-event-20270204@caritas-calendar
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20270204
+DTEND;VALUE=DATE:20270205
+SUMMARY:Event: Kreftfrokost
+DESCRIPTION:Oslo Cancer Cluster is hosting a breakfast briefing with its ne
+ west member companies (life science consulting\, on-site DNA analysis\, ra
+ dioligand therapy)\, open to the wider community\, with coffee and network
+ ing\, at the Innovation Park in Ullern\, Thu 4 Feb 9:30–11\, register in
+  advance: https://oslocancercluster.no/events/breakfast-briefing-meet-our-
+ newest-members
+URL:https://oslocancercluster.no/events/breakfast-briefing-meet-our-newest-
+ members
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261220-kreftstudier-deadline-20270108@caritas-calendar
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:Deadline: Kreftstudier
+DESCRIPTION:Akershus University Hospital (Ahus\, Lørenskog) is hiring a pe
+ rmanent research coordinator for clinical cancer trials (planning\, coordi
+ nation\, trial data\, reporting)\, health education at college level or hi
+ gher\, experience with clinical studies and GCP wanted\, Norwegian and Eng
+ lish\, deadline Fri 8 Jan: https://www.finn.no/job/ad/483058602
+URL:https://www.finn.no/job/ad/483058602
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261220-livsvitenskapskonferanse-event-20270209@caritas-calendar
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20270209
+DTEND;VALUE=DATE:20270210
+SUMMARY:Event: Livsvitenskapskonferanse
+DESCRIPTION:Norway Life Science 2027 is a free two-day conference with peop
+ le from research\, pharma\, hospitals and government\, good for networking
+ \, at Meet Ullevaal in Oslo\, Tue 9 Feb and Wed 10 Feb\, register in advan
+ ce: https://www.uio.no/english/research/strategic-research-areas/life-scie
+ nce/norway-life-science-conference/
+URL:https://www.uio.no/english/research/strategic-research-areas/life-scien
+ ce/norway-life-science-conference/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261220-livsvitenskapskonferanse-event-20270210@caritas-calendar
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20270210
+DTEND;VALUE=DATE:20270211
+SUMMARY:Event: Livsvitenskapskonferanse
+DESCRIPTION:Norway Life Science 2027 is a free two-day conference with peop
+ le from research\, pharma\, hospitals and government\, good for networking
+ \, at Meet Ullevaal in Oslo\, Tue 9 Feb and Wed 10 Feb\, register in advan
+ ce: https://www.uio.no/english/research/strategic-research-areas/life-scie
+ nce/norway-life-science-conference/
+URL:https://www.uio.no/english/research/strategic-research-areas/life-scien
+ ce/norway-life-science-conference/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261220-medtech-event-20270119@caritas-calendar
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20270119
+DTEND;VALUE=DATE:20270120
+SUMMARY:Event: Medtech
+DESCRIPTION:Aleap\, the health startup incubator\, is running a breakfast s
+ eminar on speeding up medical device development\, at Oslo Science Park (F
+ orskningsparken)\, Tue 19 Jan 8:30–10:45\, sign up in advance: https://f
+ orms.cloud.microsoft/pages/responsepage.aspx?id=bW-QB8MWA0uOerfBM9mz4v0tnX
+ kyKfdOg_V81mQVGpxUQzNSUEtFUkhNOUw3MFlTU0RYRDFHSkhaTi4u
+URL:https://forms.cloud.microsoft/pages/responsepage.aspx?id=bW-QB8MWA0uOer
+ fBM9mz4v0tnXkyKfdOg_V81mQVGpxUQzNSUEtFUkhNOUw3MFlTU0RYRDFHSkhaTi4u
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261220-metodevurdering-deadline-20270117@caritas-calendar
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:Deadline: Metodevurdering
+DESCRIPTION:The Norwegian Medical Products Agency (DMP) is hiring two biost
+ atisticians/epidemiologists for health technology assessments of medicines
+  and devices\, permanent full-time\, master's in epidemiology\, biostatist
+ ics or statistics\, Norwegian and English\, deadline Sun 17 Jan: https://w
+ ww.finn.no/job/ad/483076285
+URL:https://www.finn.no/job/ad/483076285
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261220-persontilpasset-event-20270120@caritas-calendar
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+SUMMARY:Event: Persontilpasset
+DESCRIPTION:UiO is hosting a free evening of talks on why medicines work di
+ fferently from person to person (personalised dosing\, drug testing on min
+ i-organs\, gene therapy for brain disease)\, at Domus Bibliotheca in centr
+ al Oslo\, Wed 20 Jan 18–19:30\, in Norwegian\, open to all\, sign up in 
+ advance: https://www.uio.no/forskning/scene-domus-bibliotheca/arrangemente
+ r/2027/medisinen.html
+URL:https://www.uio.no/forskning/scene-domus-bibliotheca/arrangementer/2027
+ /medisinen.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261220-psykose-deadline-20261228@caritas-calendar
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:Deadline: Psykose
+DESCRIPTION:Akershus University Hospital (Ahus\, Lørenskog) is hiring ten 
+ weekend support workers for a psychosis ward\, permanent part-time\, relev
+ ant education (finished or under way) or other relevant experience\, train
+ ing in handling aggression given\, very good Norwegian needed\, deadline M
+ on 28 Dec: https://www.finn.no/job/ad/482695254
+URL:https://www.finn.no/job/ad/482695254
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261220-radiofarmaka-deadline-20270105@caritas-calendar
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:Deadline: Radiofarmaka
+DESCRIPTION:Agilera Pharma (Kjeller) is hiring four production technicians 
+ to make radioactive cancer medicines under GMP\, permanent full-time\, sci
+ ence or technical education (experience can compensate)\, cleanroom or ase
+ ptic experience a plus\, good Norwegian needed\, deadline Tue 5 Jan: https
+ ://www.finn.no/job/ad/482540204
+URL:https://www.finn.no/job/ad/482540204
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261220-rusforebygging-deadline-20261230@caritas-calendar
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261231
+SUMMARY:Deadline: Rusforebygging
+DESCRIPTION:Akan\, the workplace centre for alcohol\, drug and gambling pro
+ blems\, is hiring an adviser in Oslo (courses\, one-to-one guidance for ma
+ nagers and HR)\, permanent full-time\, education in health\, social work\,
+  psychology or HR plus knowledge of prevention or addiction\, in Norwegian
+ \, deadline Wed 30 Dec: https://www.finn.no/job/ad/482111792
+URL:https://www.finn.no/job/ad/482111792
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261220-samfunnsplan-deadline-20270104@caritas-calendar
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SUMMARY:Deadline: Samfunnsplan
+DESCRIPTION:Ullensaker municipality (Jessheim) is hiring a senior adviser i
+ n community planning and public health\, permanent full-time (adviser leve
+ l considered)\, master's in public health\, social science\, planning or s
+ imilar plus public-sector planning experience\, in Norwegian\, deadline Mo
+ n 4 Jan: https://www.finn.no/job/ad/482578758
+URL:https://www.finn.no/job/ad/482578758
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261220-skriving-event-20270118@caritas-calendar
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270119
+SUMMARY:Event: Skriving
+DESCRIPTION:UiO Library's free Life Science Writing Club (Shut Up & Write) 
+ is back for researchers\, PhD candidates and postdocs in the life sciences
+ \, with a light meal and a chance to meet people from other fields\, at th
+ e Life Science Building in Gaustad\, Mon 18 Jan 16–19:30\, no sign-up ne
+ eded (limited places): https://www.ub.uio.no/english/courses-guidance/cour
+ ses/life-science-writing-club/2027/lswc-2027-01-18.html
+URL:https://www.ub.uio.no/english/courses-guidance/courses/life-science-wri
+ ting-club/2027/lswc-2027-01-18.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261220-sparkforum-event-20270203@caritas-calendar
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20270203
+DTEND;VALUE=DATE:20270204
+SUMMARY:Event: Sparkforum
+DESCRIPTION:UiO's SPARK Norway is holding its next open evening forum on tu
+ rning life-science research into products and companies\, at Forskningspar
+ ken\, Wed 3 Feb 17–19\, programme to be announced: https://www.uio.no/en
+ glish/research/strategic-research-areas/life-science/innovation/spark/even
+ ts/2027/spark-norway-forum-february.html
+URL:https://www.uio.no/english/research/strategic-research-areas/life-scien
+ ce/innovation/spark/events/2027/spark-norway-forum-february.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261220-utproving-deadline-20270117@caritas-calendar
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:Deadline: Utproving
+DESCRIPTION:The Norwegian Medical Products Agency (DMP) is hiring two advis
+ ers to assess clinical investigations and documentation for medical device
+ s\, permanent full-time\, science master's plus experience in medical rese
+ arch\, devices or clinical studies (PhD a plus)\, very good Norwegian and 
+ English\, deadline Sun 17 Jan: https://www.finn.no/job/ad/483079255
+URL:https://www.finn.no/job/ad/483079255
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261221-fiskehelse-deadline-20270110@caritas-calendar
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:Deadline: Fiskehelse
+DESCRIPTION:Pharmaq (Zoetis\, Ullern) is hiring a permanent scientist for c
+ linical trials of fish medicines and vaccines (study protocols\, GCP\, lab
+  and field work\, reporting)\, PhD or master's in fish health\, vet or ano
+ ther natural science\, research or pharma experience a plus\, Norwegian an
+ d English\, driving licence needed\, deadline Sun 10 Jan: https://www.finn
+ .no/job/ad/482867445
+URL:https://www.finn.no/job/ad/482867445
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261221-helsepolitikk-deadline-20270110@caritas-calendar
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:Deadline: Helsepolitikk
+DESCRIPTION:The Norwegian Medical Association (Legeforeningen\, central Osl
+ o) is hiring a 1-year temp health policy adviser (policy notes\, consultat
+ ion responses\, meetings)\, good for early career\, relevant higher educat
+ ion plus knowledge of the health service\, good written Norwegian\, deadli
+ ne Sun 10 Jan: https://www.finn.no/job/ad/482545859
+URL:https://www.finn.no/job/ad/482545859
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261223-traumer-event-20270112@caritas-calendar
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+SUMMARY:Event: Traumer
+DESCRIPTION:Mental Health and Human Rights Info is launching a training man
+ ual for helpers on supporting male survivors of sexual violence in war\, w
+ ith a panel and a chance to meet people from humanitarian and mental healt
+ h organisations\, at Domus Bibliotheca in central Oslo (also streamed)\, T
+ ue 12 Jan 14–16\, free and open to all\, sign up in advance: https://www
+ .uio.no/english/research/domus-bibliotheca/events/2027/supporting-male-sur
+ vivors-of-sexual-violence
+URL:https://www.uio.no/english/research/domus-bibliotheca/events/2027/suppo
+ rting-male-survivors-of-sexual-violence
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
