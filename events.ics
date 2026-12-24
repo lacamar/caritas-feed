@@ -1,0 +1,471 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//caritas-calendar//EN
+X-WR-CALNAME:Bio events
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:20261022-hackathon-event-20261114@caritas-calendar
+DTSTAMP:20261022T000000Z
+DTSTART;VALUE=DATE:20261114
+DTEND;VALUE=DATE:20261115
+SUMMARY:Event: Hackathon
+DESCRIPTION:Nucleate is running a free one-day AI x Antibodies hackathon at
+  Oslo Cancer Cluster Innovation Park on Sat 14 Nov\, in English\, open to 
+ all backgrounds (no coding or biology needed\, solo entrants get matched i
+ nto teams)\, good for meeting biotech and drug-discovery people: https://l
+ uma.com/16qoctcz
+URL:https://luma.com/16qoctcz
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261023-helseteknologi-event-20261104@caritas-calendar
+DTSTAMP:20261023T000000Z
+DTSTART;VALUE=DATE:20261104
+DTEND;VALUE=DATE:20261105
+SUMMARY:Event: Helseteknologi
+DESCRIPTION:Norway Health Tech's Health2B Open is a free afternoon meetup a
+ t Forskningsparken on how hospitals can use AI (Helse Sør-Øst and health
+ -tech suppliers)\, in Norwegian\, Wed 4 Nov 13–16: https://www.norwayhea
+ lthtech.com/events/health2b-open-how-can-hospitals-create-value-with-artif
+ icial-intelligence
+URL:https://www.norwayhealthtech.com/events/health2b-open-how-can-hospitals
+ -create-value-with-artificial-intelligence
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261027-biomarker-event-20261110@caritas-calendar
+DTSTAMP:20261027T000000Z
+DTSTART;VALUE=DATE:20261110
+DTEND;VALUE=DATE:20261111
+SUMMARY:Event: Biomarker
+DESCRIPTION:Meso Scale Discovery is running a free half-day protein biomark
+ er roadshow (immunoassays\, translational research case studies) at Oslo S
+ cience Park on Tue 10 Nov 9–14\, register in advance: https://www2.mesos
+ cale.com/oslo-roadshow-2026
+URL:https://www2.mesoscale.com/oslo-roadshow-2026
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261029-antibiotikaresistens-event-20261106@caritas-calendar
+DTSTAMP:20261029T000000Z
+DTSTART;VALUE=DATE:20261106
+DTEND;VALUE=DATE:20261107
+SUMMARY:Event: Antibiotikaresistens
+DESCRIPTION:UiO is hosting a free open symposium on antimicrobial resistanc
+ e and One Health (antibiotic access\, infection prevention\, microbiota tr
+ ansplantation\, policy) at Domus Bibliotheca\, Fri 6 Nov 10–15:30\, in E
+ nglish\, register in advance: https://www.uio.no/english/research/domus-bi
+ bliotheca/events/2026/antimicrobial-resistant-one-health
+URL:https://www.uio.no/english/research/domus-bibliotheca/events/2026/antim
+ icrobial-resistant-one-health
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261101-jahre-event-20261105@caritas-calendar
+DTSTAMP:20261101T000000Z
+DTSTART;VALUE=DATE:20261105
+DTEND;VALUE=DATE:20261106
+SUMMARY:Event: Jahre
+DESCRIPTION:The Jahre Lectures 2026 are free public talks by this year's An
+ ders Jahre medical research prize winners on cancer treatment resistance\,
+  computational mapping of tumours\, and the brain circuits controlling mov
+ ement\, at Domus Bibliotheca in central Oslo\, Wed 5 Nov 10–12\, free bu
+ t register in advance: https://www.uio.no/english/research/domus-bibliothe
+ ca/events/2026/the-jahre-lectures.html
+URL:https://www.uio.no/english/research/domus-bibliotheca/events/2026/the-j
+ ahre-lectures.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261103-helseinnovasjon-event-20261118@caritas-calendar
+DTSTAMP:20261103T000000Z
+DTSTART;VALUE=DATE:20261118
+DTEND;VALUE=DATE:20261119
+SUMMARY:Event: Helseinnovasjon
+DESCRIPTION:Free open seminar on turning health research into innovation an
+ d companies (state secretaries\, Research Council\, Helse Sør-Øst\, four
+  spin-off examples) at Domus Bibliotheca in central Oslo\, Wed 18 Nov 9–
+ 13\, in Norwegian\, streamed too\, register in advance: https://www.uio.no
+ /forskning/scene-domus-bibliotheca/arrangementer/2026/forskning-til-innova
+ sjon-innen-helseomradet
+URL:https://www.uio.no/forskning/scene-domus-bibliotheca/arrangementer/2026
+ /forskning-til-innovasjon-innen-helseomradet
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261105-helseokosystem-event-20261112@caritas-calendar
+DTSTAMP:20261105T000000Z
+DTSTART;VALUE=DATE:20261112
+DTEND;VALUE=DATE:20261113
+SUMMARY:Event: Helseokosystem
+DESCRIPTION:Norway Health Tech is hosting an open morning meetup to meet th
+ e Norwegian health innovation ecosystem (hospitals\, health-tech companies
+ \, international delegates) at Oslo Science Park (Forskningsparken)\, Thu 
+ 12 Nov 9–10:30\, in English\, sign up in advance: https://www.norwayheal
+ thtech.com/events/ehin-post-conference-meet-the-health-ecosystem-at-oslo-s
+ cience-park
+URL:https://www.norwayhealthtech.com/events/ehin-post-conference-meet-the-h
+ ealth-ecosystem-at-oslo-science-park
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261107-spark-event-20261111@caritas-calendar
+DTSTAMP:20261107T000000Z
+DTSTART;VALUE=DATE:20261111
+DTEND;VALUE=DATE:20261112
+SUMMARY:Event: Spark
+DESCRIPTION:UiO's SPARK Norway is holding an open evening forum on funding 
+ and partnerships for turning life-science research into a business (speake
+ r from Hadean Ventures)\, Wed 11 Nov 17–19 at Forskningsparken\, sign up
+  in advance: https://www.uio.no/english/research/strategic-research-areas/
+ life-science/innovation/spark/events/2026/spark-norway-forum-november.html
+URL:https://www.uio.no/english/research/strategic-research-areas/life-scien
+ ce/innovation/spark/events/2026/spark-norway-forum-november.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261111-legemiddelberedskap-event-20261119@caritas-calendar
+DTSTAMP:20261111T000000Z
+DTSTART;VALUE=DATE:20261119
+DTEND;VALUE=DATE:20261120
+SUMMARY:Event: Legemiddelberedskap
+DESCRIPTION:InLifeScience 2026 is a one-day life-science conference by The 
+ Life Science Cluster and Tekna on medicine supply\, preparedness and inves
+ tment (speakers from AstraZeneca\, Novartis\, Bayer\, AbbVie\, Thermo Fish
+ er\, CEPI\, FHI)\, with networking over lunch\, at Forskningsparken\, Thu 
+ 19 Nov 9–14:45\, in English\, NOK 250 or free for Tekna members\, regist
+ er by Wed 18 Nov: https://thelifesciencecluster.no/events/inlifescience-20
+ 26-securing-the-future
+URL:https://thelifesciencecluster.no/events/inlifescience-2026-securing-the
+ -future
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261111-legemiddelberedskap-signup-20261118@caritas-calendar
+DTSTAMP:20261111T000000Z
+DTSTART;VALUE=DATE:20261118
+DTEND;VALUE=DATE:20261119
+SUMMARY:Sign up by: Legemiddelberedskap
+DESCRIPTION:InLifeScience 2026 is a one-day life-science conference by The 
+ Life Science Cluster and Tekna on medicine supply\, preparedness and inves
+ tment (speakers from AstraZeneca\, Novartis\, Bayer\, AbbVie\, Thermo Fish
+ er\, CEPI\, FHI)\, with networking over lunch\, at Forskningsparken\, Thu 
+ 19 Nov 9–14:45\, in English\, NOK 250 or free for Tekna members\, regist
+ er by Wed 18 Nov: https://thelifesciencecluster.no/events/inlifescience-20
+ 26-securing-the-future
+URL:https://thelifesciencecluster.no/events/inlifescience-2026-securing-the
+ -future
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261115-skriveklubb-event-20261123@caritas-calendar
+DTSTAMP:20261115T000000Z
+DTSTART;VALUE=DATE:20261123
+DTEND;VALUE=DATE:20261124
+SUMMARY:Event: Skriveklubb
+DESCRIPTION:UiO Library runs a free Life Science Writing Club (Shut Up & Wr
+ ite) for researchers\, PhD candidates and postdocs\, a chance to get writi
+ ng done and meet people from other fields\, at the Life Science Building i
+ n Gaustad\, Mon 23 Nov 16–19:30\, no sign-up needed (limited places): ht
+ tps://www.ub.uio.no/english/courses-events/courses/life-science-writing-cl
+ ub/2026/lswc-2026-11-23.html
+URL:https://www.ub.uio.no/english/courses-events/courses/life-science-writi
+ ng-club/2026/lswc-2026-11-23.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261118-medisinskutstyr-event-20261202@caritas-calendar
+DTSTAMP:20261118T000000Z
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261203
+SUMMARY:Event: Medisinskutstyr
+DESCRIPTION:Norway Health Tech and the Norwegian Centre for Circular Econom
+ y are running a workshop on circular design and the life cycle of medical 
+ devices (MDR\, materials choice\, circular business models)\, at Health2B\
+ , Forskningsparken\, Wed 2 Dec 13–16\, sign up in advance: https://www.n
+ orwayhealthtech.com/events/circular-health-tech-and-the-life-cycle-of-medi
+ cal-devices
+URL:https://www.norwayhealthtech.com/events/circular-health-tech-and-the-li
+ fe-cycle-of-medical-devices
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261121-beredskap-event-20261125@caritas-calendar
+DTSTAMP:20261121T000000Z
+DTSTART;VALUE=DATE:20261125
+DTEND;VALUE=DATE:20261126
+SUMMARY:Event: Beredskap
+DESCRIPTION:Health2B and Norsk Helsenett are running "Ready for Action"\, a
+  full-day workshop on security and preparedness in health services\, a cha
+ nce to meet people from hospitals and health-tech companies\, at Health2B\
+ , Forskningsparken\, Wed 25 Nov 9–15:30\, lunch included\, in Norwegian\
+ , sign up in advance: https://norwayhealthtech.com/events/health2b-worksho
+ p-ready-for-action
+URL:https://norwayhealthtech.com/events/health2b-workshop-ready-for-action
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261203-helsenorge-event-20261217@caritas-calendar
+DTSTAMP:20261203T000000Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+SUMMARY:Event: Helsenorge
+DESCRIPTION:Health2B and Norsk helsenett are hosting Helsenorgedagen\, a fr
+ ee day on making Helsenorge and digital health services more joined-up\, w
+ ith talks from OUS\, SiO and health-tech companies\, group workshops and n
+ etworking with hospitals\, municipalities and startups\, at Health2B\, For
+ skningsparken\, Thu 17 Dec 9:30–14\, lunch included\, in Norwegian\, ope
+ n to all\, sign up by 13 Dec: https://norwayhealthtech.my.site.com/event/s
+ /?vCampaignID=701P500001484Gd
+URL:https://norwayhealthtech.my.site.com/event/s/?vCampaignID=701P500001484
+ Gd
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261203-helsenorge-signup-20261213@caritas-calendar
+DTSTAMP:20261203T000000Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:Sign up by: Helsenorge
+DESCRIPTION:Health2B and Norsk helsenett are hosting Helsenorgedagen\, a fr
+ ee day on making Helsenorge and digital health services more joined-up\, w
+ ith talks from OUS\, SiO and health-tech companies\, group workshops and n
+ etworking with hospitals\, municipalities and startups\, at Health2B\, For
+ skningsparken\, Thu 17 Dec 9:30–14\, lunch included\, in Norwegian\, ope
+ n to all\, sign up by 13 Dec: https://norwayhealthtech.my.site.com/event/s
+ /?vCampaignID=701P500001484Gd
+URL:https://norwayhealthtech.my.site.com/event/s/?vCampaignID=701P500001484
+ Gd
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261207-kreftklynge-event-20261210@caritas-calendar
+DTSTAMP:20261207T000000Z
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
+SUMMARY:Event: Kreftklynge
+DESCRIPTION:Oslo Cancer Cluster is hosting a Christmas social for its 20th 
+ anniversary\, informal networking with people from cancer research\, healt
+ hcare and biotech\, open to professionals in the field\, at Oslo Cancer Cl
+ uster Innovation Park (Ullern)\, Thu 10 Dec 16:30–21\, places limited\, 
+ register early: https://oslocancercluster.no/events/christmas-social-20-ye
+ ars-together
+URL:https://oslocancercluster.no/events/christmas-social-20-years-together
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261209-jobbpitch-event-20261216@caritas-calendar
+DTSTAMP:20261209T000000Z
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261217
+SUMMARY:Event: Jobbpitch
+DESCRIPTION:Oslo&Co is running a free masterclass for international job see
+ kers in Oslo on pitching yourself\, transferable skills and networking in 
+ the Oslo job market\, at Mesh Youngstorget\, Wed 16 Dec 9–10:30 (doors 8
+ :30)\, in English\, currently full but you can join the waitlist: https://
+ luma.com/8kr18b2c
+URL:https://luma.com/8kr18b2c
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261215-kreftkonferanse-event-20270114@caritas-calendar
+DTSTAMP:20261215T000000Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+SUMMARY:Event: Kreftkonferanse
+DESCRIPTION:Oslo Cancer Cluster and Bristol Myers Squibb are hosting Cancer
+  Crosslinks 2027\, a full-day conference on cancer innovation (clinical AI
+ \, real-world evidence\, radiopharmaceuticals) with people from pharma\, h
+ ospitals and research\, good for networking\, at Oslo Cancer Cluster Innov
+ ation Park (Ullern)\, Thu 14 Jan 9–16:30\, in English\, open to everyone
+ \, register in advance: https://oslocancercluster.no/events/cancer-crossli
+ nks-2027
+URL:https://oslocancercluster.no/events/cancer-crosslinks-2027
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261219-fredagskaffe-event-20270108@caritas-calendar
+DTSTAMP:20261219T000000Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:Event: Fredagskaffe
+DESCRIPTION:Oslo Science Park's First Friday Coffee is a short morning meet
+ up with talks from companies based there\, plus free coffee and cinnamon r
+ olls\, at Parken Bakeri\, Forskningsparken\, Fri 8 Jan 8:30–9: https://w
+ ww.forskningsparken.no/en/event/first-friday-coffee
+URL:https://www.forskningsparken.no/en/event/first-friday-coffee
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261220-bioteknologidagen-event-20270210@caritas-calendar
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20270210
+DTEND;VALUE=DATE:20270211
+SUMMARY:Event: Bioteknologidagen
+DESCRIPTION:The Norwegian Biotechnology Advisory Board is hosting Bioteknol
+ ogidagen\, a free evening on stem cells\, gene-edited plants and AI-design
+ ed viruses\, at Domus Bibliotheca in central Oslo (also streamed)\, Wed 10
+  Feb 17–18:30\, in Norwegian\, open to all\, sign up in advance: https:/
+ /www.uio.no/forskning/scene-domus-bibliotheca/arrangementer/2027/bioteknol
+ ogi-2027.html
+URL:https://www.uio.no/forskning/scene-domus-bibliotheca/arrangementer/2027
+ /bioteknologi-2027.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261220-helsetjenester-event-20270203@caritas-calendar
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20270203
+DTEND;VALUE=DATE:20270204
+SUMMARY:Event: Helsetjenester
+DESCRIPTION:OsloMet and Sunnaas hospital are holding a free full-day confer
+ ence on the future of health and care services (AI\, rehabilitation\, emer
+ gency care\, digital health)\, with lunch and networking\, at Pilestredet 
+ 52 in Oslo\, Wed 3 Feb 9–16\, sign up by 16 Jan: https://www.oslomet.no/
+ en/about/events/kick-off-for-the-future-of-health-and-care-services/
+URL:https://www.oslomet.no/en/about/events/kick-off-for-the-future-of-healt
+ h-and-care-services/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261220-helsetjenester-signup-20270116@caritas-calendar
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+SUMMARY:Sign up by: Helsetjenester
+DESCRIPTION:OsloMet and Sunnaas hospital are holding a free full-day confer
+ ence on the future of health and care services (AI\, rehabilitation\, emer
+ gency care\, digital health)\, with lunch and networking\, at Pilestredet 
+ 52 in Oslo\, Wed 3 Feb 9–16\, sign up by 16 Jan: https://www.oslomet.no/
+ en/about/events/kick-off-for-the-future-of-health-and-care-services/
+URL:https://www.oslomet.no/en/about/events/kick-off-for-the-future-of-healt
+ h-and-care-services/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261220-kreftfrokost-event-20270204@caritas-calendar
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20270204
+DTEND;VALUE=DATE:20270205
+SUMMARY:Event: Kreftfrokost
+DESCRIPTION:Oslo Cancer Cluster is hosting a breakfast briefing with its ne
+ west member companies (life science consulting\, on-site DNA analysis\, ra
+ dioligand therapy)\, open to the wider community\, with coffee and network
+ ing\, at the Innovation Park in Ullern\, Thu 4 Feb 9:30–11\, register in
+  advance: https://oslocancercluster.no/events/breakfast-briefing-meet-our-
+ newest-members
+URL:https://oslocancercluster.no/events/breakfast-briefing-meet-our-newest-
+ members
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261220-livsvitenskapskonferanse-event-20270209@caritas-calendar
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20270209
+DTEND;VALUE=DATE:20270210
+SUMMARY:Event: Livsvitenskapskonferanse
+DESCRIPTION:Norway Life Science 2027 is a free two-day conference with peop
+ le from research\, pharma\, hospitals and government\, good for networking
+ \, at Meet Ullevaal in Oslo\, Tue 9 Feb and Wed 10 Feb\, register in advan
+ ce: https://www.uio.no/english/research/strategic-research-areas/life-scie
+ nce/norway-life-science-conference/
+URL:https://www.uio.no/english/research/strategic-research-areas/life-scien
+ ce/norway-life-science-conference/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261220-livsvitenskapskonferanse-event-20270210@caritas-calendar
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20270210
+DTEND;VALUE=DATE:20270211
+SUMMARY:Event: Livsvitenskapskonferanse
+DESCRIPTION:Norway Life Science 2027 is a free two-day conference with peop
+ le from research\, pharma\, hospitals and government\, good for networking
+ \, at Meet Ullevaal in Oslo\, Tue 9 Feb and Wed 10 Feb\, register in advan
+ ce: https://www.uio.no/english/research/strategic-research-areas/life-scie
+ nce/norway-life-science-conference/
+URL:https://www.uio.no/english/research/strategic-research-areas/life-scien
+ ce/norway-life-science-conference/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261220-medtech-event-20270119@caritas-calendar
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20270119
+DTEND;VALUE=DATE:20270120
+SUMMARY:Event: Medtech
+DESCRIPTION:Aleap\, the health startup incubator\, is running a breakfast s
+ eminar on speeding up medical device development\, at Oslo Science Park (F
+ orskningsparken)\, Tue 19 Jan 8:30–10:45\, sign up in advance: https://f
+ orms.cloud.microsoft/pages/responsepage.aspx?id=bW-QB8MWA0uOerfBM9mz4v0tnX
+ kyKfdOg_V81mQVGpxUQzNSUEtFUkhNOUw3MFlTU0RYRDFHSkhaTi4u
+URL:https://forms.cloud.microsoft/pages/responsepage.aspx?id=bW-QB8MWA0uOer
+ fBM9mz4v0tnXkyKfdOg_V81mQVGpxUQzNSUEtFUkhNOUw3MFlTU0RYRDFHSkhaTi4u
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261220-persontilpasset-event-20270120@caritas-calendar
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+SUMMARY:Event: Persontilpasset
+DESCRIPTION:UiO is hosting a free evening of talks on why medicines work di
+ fferently from person to person (personalised dosing\, drug testing on min
+ i-organs\, gene therapy for brain disease)\, at Domus Bibliotheca in centr
+ al Oslo\, Wed 20 Jan 18–19:30\, in Norwegian\, open to all\, sign up in 
+ advance: https://www.uio.no/forskning/scene-domus-bibliotheca/arrangemente
+ r/2027/medisinen.html
+URL:https://www.uio.no/forskning/scene-domus-bibliotheca/arrangementer/2027
+ /medisinen.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261220-skriving-event-20270118@caritas-calendar
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270119
+SUMMARY:Event: Skriving
+DESCRIPTION:UiO Library's free Life Science Writing Club (Shut Up & Write) 
+ is back for researchers\, PhD candidates and postdocs in the life sciences
+ \, with a light meal and a chance to meet people from other fields\, at th
+ e Life Science Building in Gaustad\, Mon 18 Jan 16–19:30\, no sign-up ne
+ eded (limited places): https://www.ub.uio.no/english/courses-guidance/cour
+ ses/life-science-writing-club/2027/lswc-2027-01-18.html
+URL:https://www.ub.uio.no/english/courses-guidance/courses/life-science-wri
+ ting-club/2027/lswc-2027-01-18.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261220-sparkforum-event-20270203@caritas-calendar
+DTSTAMP:20261220T000000Z
+DTSTART;VALUE=DATE:20270203
+DTEND;VALUE=DATE:20270204
+SUMMARY:Event: Sparkforum
+DESCRIPTION:UiO's SPARK Norway is holding its next open evening forum on tu
+ rning life-science research into products and companies\, at Forskningspar
+ ken\, Wed 3 Feb 17–19\, programme to be announced: https://www.uio.no/en
+ glish/research/strategic-research-areas/life-science/innovation/spark/even
+ ts/2027/spark-norway-forum-february.html
+URL:https://www.uio.no/english/research/strategic-research-areas/life-scien
+ ce/innovation/spark/events/2027/spark-norway-forum-february.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261223-traumer-event-20270112@caritas-calendar
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+SUMMARY:Event: Traumer
+DESCRIPTION:Mental Health and Human Rights Info is launching a training man
+ ual for helpers on supporting male survivors of sexual violence in war\, w
+ ith a panel and a chance to meet people from humanitarian and mental healt
+ h organisations\, at Domus Bibliotheca in central Oslo (also streamed)\, T
+ ue 12 Jan 14–16\, free and open to all\, sign up in advance: https://www
+ .uio.no/english/research/domus-bibliotheca/events/2027/supporting-male-sur
+ vivors-of-sexual-violence
+URL:https://www.uio.no/english/research/domus-bibliotheca/events/2027/suppo
+ rting-male-survivors-of-sexual-violence
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
