@@ -1032,6 +1032,25 @@ URL:https://arbeidsplassen.nav.no/stillinger/stilling/c9393374-633e-4d09-88
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:20261225-forskningsprogramvare-deadline-20270115@caritas-calendar
+DTSTAMP:20261225T165008Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Deadline: Developer of research software in biostatistics\, UiO
+DESCRIPTION:Developer of research software in biostatistics\, UiO. UiO's Os
+ lo Centre for Biostatistics and Epidemiology is hiring a full-stack develo
+ per for 2 years\, with a possible third year. You turn statistical methods
+  for combining complex data into interactive software. You need a master's
+  in statistics\, data science or another field with a lot of computing\, w
+ ith grade B or better. You also need experience in software development\, 
+ and R\, Python\, Java and JavaScript. The job is in English. Deadline Fri 
+ 15 Jan: https://arbeidsplassen.nav.no/stillinger/stilling/cf769139-afd2-4b
+ ad-b771-501313374a67
+URL:https://arbeidsplassen.nav.no/stillinger/stilling/cf769139-afd2-4bad-b7
+ 71-501313374a67
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:20261225-globalhelse-deadline-20270111@caritas-calendar
 DTSTAMP:20261225T164057Z
 DTSTART;VALUE=DATE:20270111
@@ -1045,6 +1064,25 @@ DESCRIPTION:Senior adviser in global health\, Save the Children. Save the C
  nal development\, and very good Norwegian and English. Deadline Mon 11 Jan
  : https://www.finn.no/job/ad/483029326
 URL:https://www.finn.no/job/ad/483029326
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261225-helselogistikk-deadline-20270106@caritas-calendar
+DTSTAMP:20261225T165016Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+SUMMARY:Deadline: IT adviser for hospital logistics\, 6 months\, Ahus
+DESCRIPTION:IT adviser for hospital logistics\, 6 months\, Ahus. Akershus U
+ niversity Hospital (Ahus\, Lørenskog) is hiring an adviser for IMATIS\, i
+ ts digital system for hospital logistics. You set up and test the system\,
+  and help clinical teams improve how they work. It is a full-time temporar
+ y job from April to September and may be extended. You need a bachelor's i
+ n IT\, technology\, health informatics or similar. You also need experienc
+ e with setting up or maintaining digital systems\, and good Norwegian. Dea
+ dline Wed 6 Jan: https://arbeidsplassen.nav.no/stillinger/stilling/d4b4933
+ 4-4ece-4df0-a7e5-b53ee1282338
+URL:https://arbeidsplassen.nav.no/stillinger/stilling/d4b49334-4ece-4df0-a7
+ e5-b53ee1282338
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -1105,6 +1143,44 @@ DESCRIPTION:Therapist in short-term mental health care\, Nordre Follo munic
  802-93d3-4120-8134-b6b8e6b94b5f
 URL:https://arbeidsplassen.nav.no/stillinger/stilling/da3d3802-93d3-4120-81
  34-b6b8e6b94b5f
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261225-kvalitetsarbeid-deadline-20270114@caritas-calendar
+DTSTAMP:20261225T165012Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+SUMMARY:Deadline: Quality adviser in diagnostics\, Akershus University Hosp
+ ital
+DESCRIPTION:Quality adviser in diagnostics\, Akershus University Hospital. 
+ The hospital (Ahus\, Lørenskog) is hiring a quality adviser for its diagn
+ ostics and technology division. You follow up incidents\, do risk analyses
+ \, plan internal audits and revise procedures. It is a full-time temporary
+  job until late summer 2028 and may be extended. You need relevant higher 
+ education and good Norwegian. Experience with quality work\, projects or a
+ udits helps. Deadline Thu 14 Jan: https://arbeidsplassen.nav.no/stillinger
+ /stilling/ccf2f34b-3934-4c99-b6f8-cfec39dcfd6b
+URL:https://arbeidsplassen.nav.no/stillinger/stilling/ccf2f34b-3934-4c99-b6
+ f8-cfec39dcfd6b
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261225-lipider-deadline-20270117@caritas-calendar
+DTSTAMP:20261225T165011Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:Deadline: Scientist in lipids and fat quality\, Nofima
+DESCRIPTION:Scientist in lipids and fat quality\, Nofima. The food research
+  institute Nofima is hiring a scientist in Ås\, Akershus. You study how f
+ ats and oils change in food\, and what this means for shelf life\, nutriti
+ on and health. You also run lab analyses and write project applications. I
+ t is permanent and full-time. You need a relevant PhD\, lab experience\, a
+ nd research or work experience with lipids or a related topic. Experience 
+ with cell models helps. The working language is Norwegian. Deadline Sun 17
+  Jan: https://arbeidsplassen.nav.no/stillinger/stilling/a551d682-86d1-4928
+ -954f-21e789fe5c24
+URL:https://arbeidsplassen.nav.no/stillinger/stilling/a551d682-86d1-4928-95
+ 4f-21e789fe5c24
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -1178,6 +1254,24 @@ URL:https://www.jobbnorge.no/ledige-stillinger/stilling/312680
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:20261225-rontgenavbildning-deadline-20270114@caritas-calendar
+DTSTAMP:20261225T165006Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+SUMMARY:Deadline: Postdoc in X-ray imaging of tissue\, UiO
+DESCRIPTION:Postdoc in X-ray imaging of tissue\, UiO. UiO's Department of B
+ iomaterials is hiring a postdoc for 3 years\, full-time. You run micro-CT 
+ scans of biological tissue and analyse the 3D images. One project is about
+  a cancer of the eye. You need a PhD in biomedical engineering\, biomateri
+ als\, physics or similar\, and solid hands-on experience with micro-CT. Py
+ thon and histology help. The job is in English or Norwegian. Deadline Thu 
+ 14 Jan: https://arbeidsplassen.nav.no/stillinger/stilling/4741294b-1e77-42
+ 74-bbf3-abc665afd74f
+URL:https://arbeidsplassen.nav.no/stillinger/stilling/4741294b-1e77-4274-bb
+ f3-abc665afd74f
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:20261225-samtaleterapi-deadline-20270103@caritas-calendar
 DTSTAMP:20261225T164617Z
 DTSTART;VALUE=DATE:20270103
@@ -1193,6 +1287,25 @@ DESCRIPTION:Mental health therapist\, 50%\, Vestby municipality. Vestby mun
  -562db5700f83
 URL:https://arbeidsplassen.nav.no/stillinger/stilling/17574301-d6cf-44e0-9d
  98-562db5700f83
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261225-sporingsteknologi-deadline-20270131@caritas-calendar
+DTSTAMP:20261225T165015Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:Deadline: Adviser for hospital alarm and tracking systems\, Ahus
+DESCRIPTION:Adviser for hospital alarm and tracking systems\, Ahus. Akershu
+ s University Hospital (Ahus\, Lørenskog) is hiring a technology adviser f
+ or its e-health section. You look after the systems for alarms\, messages 
+ and tracking of equipment\, and work with clinical staff and suppliers. It
+  is permanent and full-time. You need higher education in IT\, technology 
+ or similar\, and experience with running or developing digital systems. Yo
+ u also need good Norwegian. Knowledge of hospital work helps. Deadline Sun
+  31 Jan: https://arbeidsplassen.nav.no/stillinger/stilling/ee9bac09-d242-4
+ b94-a1b0-14b31fc4d76e
+URL:https://arbeidsplassen.nav.no/stillinger/stilling/ee9bac09-d242-4b94-a1
+ b0-14b31fc4d76e
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
