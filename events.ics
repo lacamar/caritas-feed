@@ -520,6 +520,66 @@ URL:https://www.nsf.no/fg/allmennsykepleierne-nsf/nyheter/nasjonal-konferan
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:20261225-barnemedisin-event-20270211@caritas-calendar
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270211
+DTEND;VALUE=DATE:20270212
+SUMMARY:★ Event: Barnemedisin
+DESCRIPTION:Top pick: Nordic PharmaTrain\, the Medicines for Children Netwo
+ rk and the hospital pharmacies are holding a two-day seminar on medicines 
+ for children (patient safety\, new ways to make age-appropriate medicines)
+ \, with an optional tour of the new Life Science Building\, at Oslo Scienc
+ e Park (Forskningsparken) in Oslo\, Thu 11 Feb and Fri 12 Feb\, in English
+ \, price not stated (optional meal package NOK 1000)\, sign up by 10 Jan: 
+ https://www.uu.se/en/department/medicinal-chemistry/faculty-of-pharmacy/no
+ rdicpharmatrain/events/archive/2027-02-11-seminar-medicines-for-children--
+ -challenges-and-opportunities
+URL:https://www.uu.se/en/department/medicinal-chemistry/faculty-of-pharmacy
+ /nordicpharmatrain/events/archive/2027-02-11-seminar-medicines-for-childre
+ n---challenges-and-opportunities
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261225-barnemedisin-event-20270212@caritas-calendar
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270212
+DTEND;VALUE=DATE:20270213
+SUMMARY:★ Event: Barnemedisin
+DESCRIPTION:Top pick: Nordic PharmaTrain\, the Medicines for Children Netwo
+ rk and the hospital pharmacies are holding a two-day seminar on medicines 
+ for children (patient safety\, new ways to make age-appropriate medicines)
+ \, with an optional tour of the new Life Science Building\, at Oslo Scienc
+ e Park (Forskningsparken) in Oslo\, Thu 11 Feb and Fri 12 Feb\, in English
+ \, price not stated (optional meal package NOK 1000)\, sign up by 10 Jan: 
+ https://www.uu.se/en/department/medicinal-chemistry/faculty-of-pharmacy/no
+ rdicpharmatrain/events/archive/2027-02-11-seminar-medicines-for-children--
+ -challenges-and-opportunities
+URL:https://www.uu.se/en/department/medicinal-chemistry/faculty-of-pharmacy
+ /nordicpharmatrain/events/archive/2027-02-11-seminar-medicines-for-childre
+ n---challenges-and-opportunities
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261225-barnemedisin-signup-20270110@caritas-calendar
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:★ Sign up by: Barnemedisin
+DESCRIPTION:Top pick: Nordic PharmaTrain\, the Medicines for Children Netwo
+ rk and the hospital pharmacies are holding a two-day seminar on medicines 
+ for children (patient safety\, new ways to make age-appropriate medicines)
+ \, with an optional tour of the new Life Science Building\, at Oslo Scienc
+ e Park (Forskningsparken) in Oslo\, Thu 11 Feb and Fri 12 Feb\, in English
+ \, price not stated (optional meal package NOK 1000)\, sign up by 10 Jan: 
+ https://www.uu.se/en/department/medicinal-chemistry/faculty-of-pharmacy/no
+ rdicpharmatrain/events/archive/2027-02-11-seminar-medicines-for-children--
+ -challenges-and-opportunities
+URL:https://www.uu.se/en/department/medicinal-chemistry/faculty-of-pharmacy
+ /nordicpharmatrain/events/archive/2027-02-11-seminar-medicines-for-childre
+ n---challenges-and-opportunities
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:20261225-buildathon-event-20270123@caritas-calendar
 DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20270123
@@ -953,6 +1013,40 @@ URL:https://www.dagensmedisin.no/dmarena/dm-arena-metabolsk-helse/790072
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:20261225-migrene-event-20270413@caritas-calendar
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270413
+DTEND;VALUE=DATE:20270414
+SUMMARY:★ Event: Migrene
+DESCRIPTION:Top pick: Dagens Medisin is hosting a breakfast seminar on head
+ ache and migraine for health staff\, industry\, health authorities and pat
+ ient organisations\, at Nationaltheatret Konferansesenter in Oslo\, Tue 13
+  Apr 8–11 with breakfast from 8:00\, free for health personnel\, health 
+ service and public employees and organisations\, limited places\, sign up 
+ by 13 Apr: https://www.dagensmedisin.no/dmarena/dm-arena-hodepine-og-migre
+ ne/790211
+URL:https://www.dagensmedisin.no/dmarena/dm-arena-hodepine-og-migrene/79021
+ 1
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261225-migrene-signup-20270413@caritas-calendar
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270413
+DTEND;VALUE=DATE:20270414
+SUMMARY:★ Sign up by: Migrene
+DESCRIPTION:Top pick: Dagens Medisin is hosting a breakfast seminar on head
+ ache and migraine for health staff\, industry\, health authorities and pat
+ ient organisations\, at Nationaltheatret Konferansesenter in Oslo\, Tue 13
+  Apr 8–11 with breakfast from 8:00\, free for health personnel\, health 
+ service and public employees and organisations\, limited places\, sign up 
+ by 13 Apr: https://www.dagensmedisin.no/dmarena/dm-arena-hodepine-og-migre
+ ne/790211
+URL:https://www.dagensmedisin.no/dmarena/dm-arena-hodepine-og-migrene/79021
+ 1
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:20261225-organchip-event-20270215@caritas-calendar
 DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20270215
@@ -1033,6 +1127,54 @@ DESCRIPTION:UiO's Hybrid Technology Hub is running a hands-on lab workshop
  27/2027_NOR_MPS_workshop
 URL:https://www.med.uio.no/hth/english/news-and-events/events/2027/nor-mps-
  2027/2027_NOR_MPS_workshop
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261225-osteoporose-event-20270119@caritas-calendar
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270119
+DTEND;VALUE=DATE:20270120
+SUMMARY:Event: Osteoporose
+DESCRIPTION:Diakonhjemmet hospital is running a two-day course on osteoporo
+ sis (diagnosis\, risk factors\, treatment) for GPs\, nurses\, physiotherap
+ ists and occupational therapists\, at Diakonhjemmet Sykehus in Oslo\, Tue 
+ 19 Jan and Tue 26 Jan 8:30–15:30\, in Norwegian\, free (bring your own l
+ unch)\, sign up by 5 Jan: https://www.kompetansebroen.no/kurs/gratis-osteo
+ porosekurs-for-fastleger-og-annet-helsepersonell
+URL:https://www.kompetansebroen.no/kurs/gratis-osteoporosekurs-for-fastlege
+ r-og-annet-helsepersonell
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261225-osteoporose-event-20270126@caritas-calendar
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270127
+SUMMARY:Event: Osteoporose
+DESCRIPTION:Diakonhjemmet hospital is running a two-day course on osteoporo
+ sis (diagnosis\, risk factors\, treatment) for GPs\, nurses\, physiotherap
+ ists and occupational therapists\, at Diakonhjemmet Sykehus in Oslo\, Tue 
+ 19 Jan and Tue 26 Jan 8:30–15:30\, in Norwegian\, free (bring your own l
+ unch)\, sign up by 5 Jan: https://www.kompetansebroen.no/kurs/gratis-osteo
+ porosekurs-for-fastleger-og-annet-helsepersonell
+URL:https://www.kompetansebroen.no/kurs/gratis-osteoporosekurs-for-fastlege
+ r-og-annet-helsepersonell
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261225-osteoporose-signup-20270105@caritas-calendar
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:Sign up by: Osteoporose
+DESCRIPTION:Diakonhjemmet hospital is running a two-day course on osteoporo
+ sis (diagnosis\, risk factors\, treatment) for GPs\, nurses\, physiotherap
+ ists and occupational therapists\, at Diakonhjemmet Sykehus in Oslo\, Tue 
+ 19 Jan and Tue 26 Jan 8:30–15:30\, in Norwegian\, free (bring your own l
+ unch)\, sign up by 5 Jan: https://www.kompetansebroen.no/kurs/gratis-osteo
+ porosekurs-for-fastleger-og-annet-helsepersonell
+URL:https://www.kompetansebroen.no/kurs/gratis-osteoporosekurs-for-fastlege
+ r-og-annet-helsepersonell
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
