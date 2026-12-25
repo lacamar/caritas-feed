@@ -11,19 +11,20 @@ section { border-top: 1px solid color-mix(in srgb, currentColor 25%, transparent
 h2 { margin: 0; }
 a { display: inline-block; padding: .5rem 0; margin-right: 1.25rem; }
 h2 + p { margin-top: .25rem; }
-#events { list-style: none; padding: 0; }
-#events > li { border-top: 1px solid color-mix(in srgb, currentColor 25%, transparent); padding: 1rem 0; }
+.list { list-style: none; padding: 0; }
+.list > li { border-top: 1px solid color-mix(in srgb, currentColor 25%, transparent); padding: 1rem 0; }
 h3 { margin: 0; font-size: 1.15rem; }
-#events p { margin: .35rem 0; }
+.list p { margin: .35rem 0; }
 .when { font-weight: 600; }
 .pick { border: 1px solid; border-radius: 1rem; padding: .1rem .6rem; margin-left: .5rem; font-size: .8rem; font-weight: 400; white-space: nowrap; }
+a.inline { display: inline; padding: 0; margin: 0; }
 code { display: block; overflow-wrap: anywhere; user-select: all; }
 </style>
 </head>
 <body>
 <main>
 <h1>Bio jobs and events in Oslo</h1>
-<p>Here are two calendars for people who work in biomedicine and health, or want to. One has application deadlines for jobs and the other has events. If you subscribe, your calendar app adds new entries by itself.</p>
+<p>Here are two calendars for people who work in biomedicine and health, or want to. One has application deadlines for jobs and the other has events. If you subscribe, your calendar app adds new entries by itself. You can also read all <a class="inline" href="#events">upcoming events</a> and <a class="inline" href="#jobs">open jobs</a> on this page.</p>
 <section>
 <h2>Bio job openings</h2>
 <p>Jobs, PhD positions and internships, each on the day you have to apply by.</p>
@@ -39,9 +40,9 @@ code { display: block; overflow-wrap: anywhere; user-select: all; }
 <code>https://caritas.lachlan.photo/events.ics</code>
 </section>
 <section>
-<h2>Upcoming events</h2>
+<h2 id="events">Upcoming events</h2>
 <p>We collect these from the organisers' own pages every other day. Check the event page before you sign up, since dates and prices can change.</p>
-<ol id="events">
+<ol class="list">
 <li data-last="2027-01-08">
 <h3>First Friday Coffee at Oslo Science Park</h3>
 <p class="when"><time datetime="2027-01-08">Fri 8 Jan 2027</time></p>
@@ -236,10 +237,232 @@ code { display: block; overflow-wrap: anywhere; user-select: all; }
 </li>
 </ol>
 </section>
+<section>
+<h2 id="jobs">Open jobs</h2>
+<p>Most of these come from NAV, jobbnorge.no and finn.no. Jobs without a deadline stay here for 30 days, so check that the advert is still open.</p>
+<ol class="list">
+<li data-last=2026-12-28>
+<h3>Ten weekend support workers, Ahus</h3>
+<p class="when">Apply by <time datetime="2026-12-28">Mon 28 Dec 2026</time></p>
+<p>Akershus University Hospital (Ahus, Lørenskog) is hiring ten weekend support workers for a psychosis ward. The jobs are permanent and part-time, and you get training in handling aggression. You need relevant education, finished or under way, or other relevant experience. You also need very good Norwegian. Deadline Mon 28 Dec.</p>
+<a href="https://www.finn.no/job/ad/482695254" aria-label="Job advert: Ten weekend support workers, Ahus">Job advert</a>
+</li>
+<li data-last=2026-12-30>
+<h3>Business development internship, Livity</h3>
+<p class="when">Apply by <time datetime="2026-12-30">Wed 30 Dec 2026</time></p>
+<p>Livity, a digital doctor service for preventive health, has a paid internship in business development from January to April 2027. You find company clients, contact them by phone, email and LinkedIn, and join client meetings. No experience is needed, but an interest in preventive health helps. It is at least 60%, at Karl Johans gate with some home office. You need Norwegian and English. Deadline Wed 30 Dec.</p>
+<a href="https://arbeidsplassen.nav.no/stillinger/stilling/a5177c27-0748-4ee7-8b30-26deaaa9bab2" aria-label="Job advert: Business development internship, Livity">Job advert</a>
+</li>
+<li data-last=2026-12-30>
+<h3>Alcohol and drug prevention adviser, Akan</h3>
+<p class="when">Apply by <time datetime="2026-12-30">Wed 30 Dec 2026</time></p>
+<p>Akan, the workplace centre for alcohol, drug and gambling problems, is hiring an adviser in Oslo. You run courses and guide managers and HR one to one. It is permanent and full-time. You need education in health, social work, psychology or HR, and knowledge of prevention or addiction. The job is in Norwegian. Deadline Wed 30 Dec.</p>
+<a href="https://www.finn.no/job/ad/482111792" aria-label="Job advert: Alcohol and drug prevention adviser, Akan">Job advert</a>
+</li>
+<li data-last=2026-12-31>
+<h3>Research administration adviser, Helse Sør-Øst</h3>
+<p class="when">Apply by <time datetime="2026-12-31">Thu 31 Dec 2026</time></p>
+<p>Helse Sør-Øst RHF is hiring a permanent research administration adviser in Oslo. You work on KLINBEFORSK, the national programme for clinical treatment research, with user involvement, research committees, reports and analyses. You need relevant higher education, and knowledge of clinical research helps. The job is in Norwegian or English. Deadline Thu 31 Dec.</p>
+<a href="https://arbeidsplassen.nav.no/stillinger/stilling/6d22a5c0-38f6-4d3c-9e21-4bd906167dda" aria-label="Job advert: Research administration adviser, Helse Sør-Øst">Job advert</a>
+</li>
+<li data-last=2026-12-31>
+<h3>Health adviser by phone, Falck</h3>
+<p class="when">Apply by <time datetime="2026-12-31">Thu 31 Dec 2026</time></p>
+<p>Falck (Majorstuen) is hiring a temporary health adviser for its phone service. You guide insurance customers and set up treatment. It is full-time. You need a bachelor&#x27;s in nursing, physiotherapy or similar. The job is in Norwegian. Deadline Thu 31 Dec.</p>
+<a href="https://www.finn.no/job/ad/482122666" aria-label="Job advert: Health adviser by phone, Falck">Job advert</a>
+</li>
+<li data-last=2027-01-03>
+<h3>Digital health adviser, Rælingen municipality</h3>
+<p class="when">Apply by <time datetime="2027-01-03">Sun 3 Jan 2027</time></p>
+<p>Rælingen municipality (Fjerdingby, Akershus) is hiring a permanent adviser in digital health services. You work with health tech and a new patient record system, and link clinical staff with technology. You need relevant higher education. The job is in Norwegian. Deadline Sun 3 Jan.</p>
+<a href="https://arbeidsplassen.nav.no/stillinger/stilling/d462df51-c374-44bb-8c79-6ddac6de4fa5" aria-label="Job advert: Digital health adviser, Rælingen municipality">Job advert</a>
+</li>
+<li data-last=2027-01-03>
+<h3>Animal health adviser, Mattilsynet</h3>
+<p class="when">Apply by <time datetime="2027-01-03">Sun 3 Jan 2027</time></p>
+<p>The Norwegian Food Safety Authority (Mattilsynet) is hiring a vet or scientist to work on animal health rules. The work covers infectious disease, antimicrobial resistance and the EU/EEA. It is permanent and full-time, in Oslo or Sandnes. You need a master&#x27;s in science, veterinary medicine or agriculture, and Norwegian and English. Deadline Sun 3 Jan.</p>
+<a href="https://www.finn.no/job/ad/482696392" aria-label="Job advert: Animal health adviser, Mattilsynet">Job advert</a>
+</li>
+<li data-last=2027-01-04>
+<h3>Field service technician for endoscopy, Olympus</h3>
+<p class="when">Apply by <time datetime="2027-01-04">Mon 4 Jan 2027</time></p>
+<p>Olympus is hiring a field service technician for endoscopy and laser equipment in hospitals across Norway. Expect about 70 nights away a year. It is permanent and full-time, based in Asker, with product training. You need a bachelor&#x27;s in medical technology, electronics or similar, a driving licence, and Norwegian and English. Deadline Mon 4 Jan.</p>
+<a href="https://www.finn.no/job/ad/482159021" aria-label="Job advert: Field service technician for endoscopy, Olympus">Job advert</a>
+</li>
+<li data-last=2027-01-04>
+<h3>Two lab assistants, Kimen seed laboratory</h3>
+<p class="when">Apply by <time datetime="2027-01-04">Mon 4 Jan 2027</time></p>
+<p>Kimen seed laboratory (Ski) is hiring two lab assistants to test seed and grain. You work with germination, fungal disease and microscopy, and you get training. The jobs are permanent and full-time. You need Norwegian or another Scandinavian language, and English. Deadline Mon 4 Jan.</p>
+<a href="https://www.finn.no/job/ad/482601778" aria-label="Job advert: Two lab assistants, Kimen seed laboratory">Job advert</a>
+</li>
+<li data-last=2027-01-04>
+<h3>Public health and planning adviser, Ullensaker municipality</h3>
+<p class="when">Apply by <time datetime="2027-01-04">Mon 4 Jan 2027</time></p>
+<p>Ullensaker municipality (Jessheim) is hiring a senior adviser in community planning and public health. It is permanent and full-time, and they also consider people at adviser level. You need a master&#x27;s in public health, social science, planning or similar, and experience with public-sector planning. The job is in Norwegian. Deadline Mon 4 Jan.</p>
+<a href="https://www.finn.no/job/ad/482578758" aria-label="Job advert: Public health and planning adviser, Ullensaker municipality">Job advert</a>
+</li>
+<li data-last=2027-01-05>
+<h3>Patient access adviser, LMI</h3>
+<p class="when">Apply by <time datetime="2027-01-05">Tue 5 Jan 2027</time></p>
+<p>The Norwegian pharmaceutical industry association (LMI, Majorstuen) is hiring a patient access adviser. You work on access to and funding of new medicines and Nye metoder, with contact with the health authorities. It is permanent and full-time. You need a degree in health science, pharmacy, economics or social science and 3 years&#x27; experience. The job is in Norwegian. Applications are reviewed as they come in, with deadline 5 Jan.</p>
+<a href="https://www.finn.no/job/ad/481259044" aria-label="Job advert: Patient access adviser, LMI">Job advert</a>
+</li>
+<li data-last=2027-01-05>
+<h3>Four production technicians, Agilera Pharma</h3>
+<p class="when">Apply by <time datetime="2027-01-05">Tue 5 Jan 2027</time></p>
+<p>Agilera Pharma (Kjeller) is hiring four production technicians to make radioactive cancer medicines under GMP. The jobs are permanent and full-time. You need a science or technical education, but experience can compensate. Cleanroom or aseptic experience helps. You need good Norwegian. Deadline Tue 5 Jan.</p>
+<a href="https://www.finn.no/job/ad/482540204" aria-label="Job advert: Four production technicians, Agilera Pharma">Job advert</a>
+</li>
+<li data-last=2027-01-05>
+<h3>Lab scientist or engineer in immunohistochemistry, Oslo University Hospital</h3>
+<p class="when">Apply by <time datetime="2027-01-05">Tue 5 Jan 2027</time></p>
+<p>Oslo University Hospital is hiring a biomedical laboratory scientist or engineer for its immunohistochemistry lab, which helps diagnose cancer. You cut and stain tissue and do quality work. It is a full-time temporary job to early 2028 and may be extended. For the engineer title, a degree in laboratory or life sciences is accepted. Experience from a pathology lab helps. You need good Norwegian and English. Deadline Tue 5 Jan.</p>
+<a href="https://arbeidsplassen.nav.no/stillinger/stilling/107d1fcc-43d9-4ef6-b7b6-06389f086c83" aria-label="Job advert: Lab scientist or engineer in immunohistochemistry, Oslo University Hospital">Job advert</a>
+</li>
+<li data-last=2027-01-06>
+<h3>Research summary adviser, Norwegian Cancer Society</h3>
+<p class="when">Apply by <time datetime="2027-01-06">Wed 6 Jan 2027</time></p>
+<p>The Norwegian Cancer Society (Kreftforeningen, central Oslo) is hiring an adviser for 1 year, full-time. You find, assess and summarise research on cancer, prevention and health services. You need higher education in health, public health, epidemiology or social science, preferably a master&#x27;s, and experience with literature searches or analysis. The job is in Norwegian. Deadline Wed 6 Jan.</p>
+<a href="https://www.finn.no/job/ad/482604737" aria-label="Job advert: Research summary adviser, Norwegian Cancer Society">Job advert</a>
+</li>
+<li data-last=2027-01-06>
+<h3>Two engineers in cancer cytogenetics, Oslo University Hospital</h3>
+<p class="when">Apply by <time datetime="2027-01-06">Wed 6 Jan 2027</time></p>
+<p>Oslo University Hospital (Radiumhospitalet) is hiring two specialist engineers for cancer cytogenetics. You do diagnostics with cell culture, FISH and aCGH, and you get training. The jobs are permanent and full-time. You need a master&#x27;s in molecular biology or genetics, or a degree in biomedical laboratory science. The job is in Norwegian. Deadline Wed 6 Jan.</p>
+<a href="https://www.finn.no/job/ad/482909007" aria-label="Job advert: Two engineers in cancer cytogenetics, Oslo University Hospital">Job advert</a>
+</li>
+<li data-last=2027-01-07>
+<h3>Fingerprint specialist, Kripos</h3>
+<p class="when">Apply by <time datetime="2027-01-07">Thu 7 Jan 2027</time></p>
+<p>Kripos, the national criminal investigation service, is hiring a fingerprint specialist for its forensic laboratory. It is permanent and full-time. You need a bachelor&#x27;s in science or forensics, 3 years&#x27; relevant experience, and Norwegian and English. You must be able to get a security clearance. Deadline Thu 7 Jan.</p>
+<a href="https://www.finn.no/job/ad/482466692" aria-label="Job advert: Fingerprint specialist, Kripos">Job advert</a>
+</li>
+<li data-last=2027-01-07>
+<h3>PhD in epigenetics and fertility, UiO</h3>
+<p class="when">Apply by <time datetime="2027-01-07">Thu 7 Jan 2027</time></p>
+<p>UiO (CRESCO, Centre for Embryology and Healthy Development) has a PhD fellowship in epigenetics and fertility preservation. You work with ChIP-seq, RNA-seq, stem cells and ovarian cells. You need a master&#x27;s in molecular biology, reproductive biology or similar. The job is in English. Deadline Thu 7 Jan.</p>
+<a href="https://www.finn.no/job/ad/483026008" aria-label="Job advert: PhD in epigenetics and fertility, UiO">Job advert</a>
+</li>
+<li data-last=2027-01-07>
+<h3>Postdoc on RNA tests for embryos, UiO</h3>
+<p class="when">Apply by <time datetime="2027-01-07">Thu 7 Jan 2027</time></p>
+<p>UiO is hiring a postdoc for 3 years to develop RNA tests that assess human embryos without touching them. You work with RNA extraction, sequencing and biomarkers for fertility treatment. You need a PhD in molecular biology, cell biology, biotechnology or similar, and hands-on experience with RNA in the lab. The job is in English. Deadline Thu 7 Jan.</p>
+<a href="https://arbeidsplassen.nav.no/stillinger/stilling/37f1aef1-57a2-464d-a1d9-e16477199912" aria-label="Job advert: Postdoc on RNA tests for embryos, UiO">Job advert</a>
+</li>
+<li data-last=2027-01-08>
+<h3>Research coordinator for cancer trials, Ahus</h3>
+<p class="when">Apply by <time datetime="2027-01-08">Fri 8 Jan 2027</time></p>
+<p>Akershus University Hospital (Ahus, Lørenskog) is hiring a permanent research coordinator for clinical cancer trials. You plan and coordinate trials and handle data and reporting. You need health education at college level or higher, and Norwegian and English. They want experience with clinical studies and GCP. Deadline Fri 8 Jan.</p>
+<a href="https://www.finn.no/job/ad/483058602" aria-label="Job advert: Research coordinator for cancer trials, Ahus">Job advert</a>
+</li>
+<li data-last=2027-01-08>
+<h3>Lab engineer at the myeloma centre, Oslo University Hospital</h3>
+<p class="when">Apply by <time datetime="2027-01-08">Fri 8 Jan 2027</time></p>
+<p>Oslo University Hospital&#x27;s myeloma centre (Oslo Myelomatosesenter) is hiring a lab engineer. You take blood samples, work in the biobank and process research samples. It is a full-time temporary job for 13 months from February and may be extended. You need a degree in biomedical laboratory science or other relevant lab education, and good Norwegian and English. Biobank experience helps. Deadline Fri 8 Jan.</p>
+<a href="https://arbeidsplassen.nav.no/stillinger/stilling/35047f77-72ef-41fd-81c6-95bf4ed3fceb" aria-label="Job advert: Lab engineer at the myeloma centre, Oslo University Hospital">Job advert</a>
+</li>
+<li data-last=2027-01-10>
+<h3>Clinical trial scientist in fish health, Pharmaq</h3>
+<p class="when">Apply by <time datetime="2027-01-10">Sun 10 Jan 2027</time></p>
+<p>Pharmaq (Zoetis, Ullern) is hiring a permanent scientist for clinical trials of fish medicines and vaccines. You write study protocols, follow GCP, work in the lab and the field, and report results. You need a PhD or master&#x27;s in fish health, veterinary medicine or another natural science, a driving licence, and Norwegian and English. Research or pharma experience helps. Deadline Sun 10 Jan.</p>
+<a href="https://www.finn.no/job/ad/482867445" aria-label="Job advert: Clinical trial scientist in fish health, Pharmaq">Job advert</a>
+</li>
+<li data-last=2027-01-10>
+<h3>Health policy adviser, Norwegian Medical Association</h3>
+<p class="when">Apply by <time datetime="2027-01-10">Sun 10 Jan 2027</time></p>
+<p>The Norwegian Medical Association (Legeforeningen, central Oslo) is hiring a health policy adviser for 1 year. You write policy notes and consultation responses and join meetings. It suits people early in their career. You need relevant higher education, knowledge of the health service and good written Norwegian. Deadline Sun 10 Jan.</p>
+<a href="https://www.finn.no/job/ad/482545859" aria-label="Job advert: Health policy adviser, Norwegian Medical Association">Job advert</a>
+</li>
+<li data-last=2027-01-11>
+<h3>Senior adviser in global health, Save the Children</h3>
+<p class="when">Apply by <time datetime="2027-01-11">Mon 11 Jan 2027</time></p>
+<p>Save the Children Norway (Redd Barna, Oslo) is hiring a senior adviser in global health and nutrition. You work on policy, advocacy and programme support, including maternal, child and reproductive health. It is permanent and full-time. You need a master&#x27;s, experience with global health in international development, and very good Norwegian and English. Deadline Mon 11 Jan.</p>
+<a href="https://www.finn.no/job/ad/483029326" aria-label="Job advert: Senior adviser in global health, Save the Children">Job advert</a>
+</li>
+<li data-last=2027-01-11>
+<h3>PhD on models of virus replication, UiO</h3>
+<p class="when">Apply by <time datetime="2027-01-11">Mon 11 Jan 2027</time></p>
+<p>UiO has a 3-year PhD fellowship on how viruses reshape cell membranes when they copy themselves. You build mathematical models and run computer simulations. You need a master&#x27;s in mechanics, fluid mechanics, biophysics, physics or applied mathematics. The job is in English, at Blindern in Oslo. Deadline Mon 11 Jan.</p>
+<a href="https://arbeidsplassen.nav.no/stillinger/stilling/9f1c34c8-6189-463a-989b-a35cc4f52e7e" aria-label="Job advert: PhD on models of virus replication, UiO">Job advert</a>
+</li>
+<li data-last=2027-01-17>
+<h3>PhD on alcohol use disorder and depression, Oslo University Hospital</h3>
+<p class="when">Apply by <time datetime="2027-01-17">Sun 17 Jan 2027</time></p>
+<p>Oslo University Hospital (RusForsk, Gaustad) has a 3-year PhD fellowship on endocannabinoids, alcohol use disorder and depression. You work with clinical, blood and genetic data and statistics. You need a master&#x27;s in psychology, medicine, epidemiology, biology or similar, and very good Norwegian and English. Deadline Sun 17 Jan.</p>
+<a href="https://arbeidsplassen.nav.no/stillinger/stilling/8efadd1b-29a4-4d80-a1f6-14635aede9e4" aria-label="Job advert: PhD on alcohol use disorder and depression, Oslo University Hospital">Job advert</a>
+</li>
+<li data-last=2027-01-17>
+<h3>Two biostatisticians or epidemiologists, DMP</h3>
+<p class="when">Apply by <time datetime="2027-01-17">Sun 17 Jan 2027</time></p>
+<p>The Norwegian Medical Products Agency (DMP) is hiring two biostatisticians or epidemiologists to assess medicines and devices (health technology assessment). The jobs are permanent and full-time. You need a master&#x27;s in epidemiology, biostatistics or statistics, and Norwegian and English. Deadline Sun 17 Jan.</p>
+<a href="https://www.finn.no/job/ad/483076285" aria-label="Job advert: Two biostatisticians or epidemiologists, DMP">Job advert</a>
+</li>
+<li data-last=2027-01-17>
+<h3>Two advisers in clinical investigations of devices, DMP</h3>
+<p class="when">Apply by <time datetime="2027-01-17">Sun 17 Jan 2027</time></p>
+<p>The Norwegian Medical Products Agency (DMP) is hiring two advisers to assess clinical investigations and documentation for medical devices. The jobs are permanent and full-time. You need a master&#x27;s in science, experience with medical research, devices or clinical studies, and very good Norwegian and English. A PhD helps. Deadline Sun 17 Jan.</p>
+<a href="https://www.finn.no/job/ad/483079255" aria-label="Job advert: Two advisers in clinical investigations of devices, DMP">Job advert</a>
+</li>
+<li data-last=2027-01-17>
+<h3>Two medical device supervisors, DMP</h3>
+<p class="when">Apply by <time datetime="2027-01-17">Sun 17 Jan 2027</time></p>
+<p>The Norwegian Medical Products Agency (DMP, Helsfyr in Oslo) is hiring two advisers to supervise medical devices on the market, mainly digital products and AI. You do inspections and guide companies. The jobs are permanent and full-time. You need a relevant master&#x27;s, some relevant work experience, and good Norwegian and English. Deadline Sun 17 Jan.</p>
+<a href="https://arbeidsplassen.nav.no/stillinger/stilling/b8d0031c-8285-4846-86ef-2550aa4f6ca8" aria-label="Job advert: Two medical device supervisors, DMP">Job advert</a>
+</li>
+<li data-last=2027-01-29>
+<h3>PhD on leadership in the health sector, Kristiania</h3>
+<p class="when">Apply by <time datetime="2027-01-29">Fri 29 Jan 2027</time></p>
+<p>Kristiania University of Applied Sciences has a PhD fellowship with Innlandet Hospital on leadership and communication during change in the health sector. You need a master&#x27;s in social science or humanities with grade B or better, qualitative methods, and Norwegian and English. Deadline Fri 29 Jan.</p>
+<a href="https://www.finn.no/job/ad/483062072" aria-label="Job advert: PhD on leadership in the health sector, Kristiania">Job advert</a>
+</li>
+<li>
+<h3>Service engineer for imaging systems, Siemens Healthineers</h3>
+<p class="when">No fixed deadline</p>
+<p>You install, maintain and repair angiography and interventional imaging systems in hospitals, and travel across Norway. The company is hiring early-career engineers too and gives full product training. It is permanent and full-time. You need a bachelor&#x27;s in electronics, mechatronics or similar, English and a Scandinavian language. Applications are reviewed as they come in.</p>
+<a href="https://arbeidsplassen.nav.no/stillinger/stilling/6e56586a-1d92-4203-b7a4-42544bccf200" aria-label="Job advert: Service engineer for imaging systems, Siemens Healthineers">Job advert</a>
+</li>
+<li>
+<h3>Clinical contract manager, Inven2</h3>
+<p class="when">No fixed deadline</p>
+<p>The company handles clinical trial agreements for Norwegian hospitals and is hiring in Oslo. You negotiate study contracts and budgets with pharma, biotech and medtech companies. It is full-time for 12 months. They prefer a degree in health or natural sciences, and experience with clinical trials or health research helps. You need good Norwegian and English. There is no fixed deadline, so apply soon.</p>
+<a href="https://www.finn.no/job/ad/482488848" aria-label="Job advert: Clinical contract manager, Inven2">Job advert</a>
+</li>
+<li>
+<h3>Usability engineer for medical devices, Akkodis</h3>
+<p class="when">No fixed deadline</p>
+<p>You work on the ergonomics of handheld devices and test them with clinicians. The company is hiring for a full-time project in Oslo to the end of 2027. You need a master&#x27;s in biomedical engineering, human factors or similar, usability experience and very good English. There is no fixed deadline, so apply soon.</p>
+<a href="https://www.finn.no/job/ad/482234946" aria-label="Job advert: Usability engineer for medical devices, Akkodis">Job advert</a>
+</li>
+<li>
+<h3>Two field service engineers, GE HealthCare</h3>
+<p class="when">No fixed deadline</p>
+<p>You service hospital equipment such as ventilators, incubators and anaesthesia machines. The company is hiring for permanent, full-time jobs in Oslo with travel across Norway. You need a vocational or bachelor&#x27;s degree in electrical or biomedical engineering, a driving licence, and Norwegian and English. There is no fixed deadline, so apply soon.</p>
+<a href="https://www.finn.no/job/ad/481202058" aria-label="Job advert: Two field service engineers, GE HealthCare">Job advert</a>
+</li>
+<li>
+<h3>Health assessor for insurance, Crawford &amp; Company</h3>
+<p class="when">No fixed deadline</p>
+<p>You assess applications and claims and follow up people by phone after work injuries. The company is hiring in Ullern, Oslo, for a permanent, full-time job that is partly from home. You need an education in nursing, physiotherapy or another health field, and Norwegian and English. Insurance experience helps. There is no fixed deadline, so apply as soon as possible.</p>
+<a href="https://www.finn.no/job/ad/482962800" aria-label="Job advert: Health assessor for insurance, Crawford &amp; Company">Job advert</a>
+</li>
+<li>
+<h3>Product specialist for pathology, Nerliens Meszansky</h3>
+<p class="when">No fixed deadline</p>
+<p>The company supplies lab equipment and is hiring in Oslo. You sell to hospitals and labs and support them with pathology, lab diagnostics, flow cytometry and molecular biology. It is permanent and full-time. You need an education in lab science, health or relevant research, and Norwegian and English. Sales experience helps. There is no fixed deadline, so apply as soon as possible.</p>
+<a href="https://www.finn.no/job/ad/483242573" aria-label="Job advert: Product specialist for pathology, Nerliens Meszansky">Job advert</a>
+</li>
+<li>
+<h3>Product specialist for cleanroom products, VWR</h3>
+<p class="when">No fixed deadline</p>
+<p>VWR (part of Avantor, lab and life-science supplier) is hiring a product specialist for protective equipment and cleanroom products. You advise customers, visit them and do some sales. It is permanent and full-time in Oslo, partly from home. You need a bachelor&#x27;s in science, lab or industry experience, a driving licence, and good Norwegian and English. No sales experience is needed. There is no fixed deadline, so apply soon.</p>
+<a href="https://www.finn.no/job/ad/482233264" aria-label="Job advert: Product specialist for cleanroom products, VWR">Job advert</a>
+</li>
+</ol>
+</section>
 </main>
 <script>
 const today = new Date().toLocaleDateString("sv", { timeZone: "Europe/Oslo" });
-for (const item of document.querySelectorAll("#events > li")) item.hidden = item.dataset.last < today;
+for (const item of document.querySelectorAll(".list > li[data-last]")) item.hidden = item.dataset.last < today;
 </script>
 </body>
 </html>
