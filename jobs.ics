@@ -390,17 +390,17 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:20261118-pasienttilgang-deadline-20270105@caritas-calendar
-DTSTAMP:20261225T123043Z
+DTSTAMP:20261225T164057Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
-SUMMARY:Deadline: Pasienttilgang
-DESCRIPTION:The Norwegian pharmaceutical industry association (LMI\, Majors
- tuen) is hiring a patient access adviser. You work on access to and fundin
- g of new medicines and Nye metoder\, with contact with the health authorit
- ies. It is permanent and full-time. You need a degree in health science\, 
- pharmacy\, economics or social science and 3 years' experience. The job is
-  in Norwegian. Applications are reviewed as they come in\, with deadline 5
-  Jan: https://www.finn.no/job/ad/481259044
+SUMMARY:Deadline: Patient access adviser\, LMI
+DESCRIPTION:Patient access adviser\, LMI. The Norwegian pharmaceutical indu
+ stry association (LMI\, Majorstuen) is hiring a patient access adviser. Yo
+ u work on access to and funding of new medicines and Nye metoder\, with co
+ ntact with the health authorities. It is permanent and full-time. You need
+  a degree in health science\, pharmacy\, economics or social science and 3
+  years' experience. The job is in Norwegian. Applications are reviewed as 
+ they come in\, with deadline 5 Jan: https://www.finn.no/job/ad/481259044
 URL:https://www.finn.no/job/ad/481259044
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -569,17 +569,18 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:20261203-forebygging-deadline-20261230@caritas-calendar
-DTSTAMP:20261225T123043Z
+DTSTAMP:20261225T164057Z
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
-SUMMARY:Deadline: Forebygging
-DESCRIPTION:Livity\, a digital doctor service for preventive health\, has a
-  paid internship in business development from January to April 2027. You f
- ind company clients\, contact them by phone\, email and LinkedIn\, and joi
- n client meetings. No experience is needed\, but an interest in preventive
-  health helps. It is at least 60%\, at Karl Johans gate with some home off
- ice. You need Norwegian and English. Deadline Wed 30 Dec: https://arbeidsp
- lassen.nav.no/stillinger/stilling/a5177c27-0748-4ee7-8b30-26deaaa9bab2
+SUMMARY:Deadline: Business development internship\, Livity
+DESCRIPTION:Business development internship\, Livity. Livity\, a digital do
+ ctor service for preventive health\, has a paid internship in business dev
+ elopment from January to April 2027. You find company clients\, contact th
+ em by phone\, email and LinkedIn\, and join client meetings. No experience
+  is needed\, but an interest in preventive health helps. It is at least 60
+ %\, at Karl Johans gate with some home office. You need Norwegian and Engl
+ ish. Deadline Wed 30 Dec: https://arbeidsplassen.nav.no/stillinger/stillin
+ g/a5177c27-0748-4ee7-8b30-26deaaa9bab2
 URL:https://arbeidsplassen.nav.no/stillinger/stilling/a5177c27-0748-4ee7-8b
  30-26deaaa9bab2
 TRANSP:TRANSPARENT
@@ -633,16 +634,16 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:20261207-e-helse-deadline-20270103@caritas-calendar
-DTSTAMP:20261225T123043Z
+DTSTAMP:20261225T164057Z
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
-SUMMARY:Deadline: E helse
-DESCRIPTION:Rælingen municipality (Fjerdingby\, Akershus) is hiring a perm
- anent adviser in digital health services. You work with health tech and a 
- new patient record system\, and link clinical staff with technology. You n
- eed relevant higher education. The job is in Norwegian. Deadline Sun 3 Jan
- : https://arbeidsplassen.nav.no/stillinger/stilling/d462df51-c374-44bb-8c7
- 9-6ddac6de4fa5
+SUMMARY:Deadline: Digital health adviser\, Rælingen municipality
+DESCRIPTION:Digital health adviser\, Rælingen municipality. Rælingen muni
+ cipality (Fjerdingby\, Akershus) is hiring a permanent adviser in digital 
+ health services. You work with health tech and a new patient record system
+ \, and link clinical staff with technology. You need relevant higher educa
+ tion. The job is in Norwegian. Deadline Sun 3 Jan: https://arbeidsplassen.
+ nav.no/stillinger/stilling/d462df51-c374-44bb-8c79-6ddac6de4fa5
 URL:https://arbeidsplassen.nav.no/stillinger/stilling/d462df51-c374-44bb-8c
  79-6ddac6de4fa5
 TRANSP:TRANSPARENT
@@ -664,401 +665,419 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:20261211-forskningsadministrasjon-deadline-20261231@caritas-calendar
-DTSTAMP:20261225T123043Z
+DTSTAMP:20261225T164057Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
-SUMMARY:Deadline: Helse Sør-Øst RHF is hiring a permanent research admini
- stration adviser in Oslo
-DESCRIPTION:Helse Sør-Øst RHF is hiring a permanent research administrati
- on adviser in Oslo. You work on KLINBEFORSK\, the national programme for c
- linical treatment research\, with user involvement\, research committees\,
-  reports and analyses. You need relevant higher education\, and knowledge 
- of clinical research helps. The job is in Norwegian or English. Deadline T
- hu 31 Dec: https://arbeidsplassen.nav.no/stillinger/stilling/6d22a5c0-38f6
- -4d3c-9e21-4bd906167dda
+SUMMARY:Deadline: Research administration adviser\, Helse Sør-Øst
+DESCRIPTION:Research administration adviser\, Helse Sør-Øst. Helse Sør-
+ Øst RHF is hiring a permanent research administration adviser in Oslo. Yo
+ u work on KLINBEFORSK\, the national programme for clinical treatment rese
+ arch\, with user involvement\, research committees\, reports and analyses.
+  You need relevant higher education\, and knowledge of clinical research h
+ elps. The job is in Norwegian or English. Deadline Thu 31 Dec: https://arb
+ eidsplassen.nav.no/stillinger/stilling/6d22a5c0-38f6-4d3c-9e21-4bd906167dd
+ a
 URL:https://arbeidsplassen.nav.no/stillinger/stilling/6d22a5c0-38f6-4d3c-9e
  21-4bd906167dda
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:20261211-rusforskning-deadline-20270117@caritas-calendar
-DTSTAMP:20261225T123043Z
+DTSTAMP:20261225T164057Z
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
-SUMMARY:Deadline: Rusforskning
-DESCRIPTION:Oslo University Hospital (RusForsk\, Gaustad) has a 3-year PhD 
- fellowship on endocannabinoids\, alcohol use disorder and depression. You 
- work with clinical\, blood and genetic data and statistics. You need a mas
- ter's in psychology\, medicine\, epidemiology\, biology or similar\, and v
- ery good Norwegian and English. Deadline Sun 17 Jan: https://arbeidsplasse
- n.nav.no/stillinger/stilling/8efadd1b-29a4-4d80-a1f6-14635aede9e4
+SUMMARY:Deadline: PhD on alcohol use disorder and depression\, Oslo Univers
+ ity Hospital
+DESCRIPTION:PhD on alcohol use disorder and depression\, Oslo University Ho
+ spital. Oslo University Hospital (RusForsk\, Gaustad) has a 3-year PhD fel
+ lowship on endocannabinoids\, alcohol use disorder and depression. You wor
+ k with clinical\, blood and genetic data and statistics. You need a master
+ 's in psychology\, medicine\, epidemiology\, biology or similar\, and very
+  good Norwegian and English. Deadline Sun 17 Jan: https://arbeidsplassen.n
+ av.no/stillinger/stilling/8efadd1b-29a4-4d80-a1f6-14635aede9e4
 URL:https://arbeidsplassen.nav.no/stillinger/stilling/8efadd1b-29a4-4d80-a1
  f6-14635aede9e4
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:20261219-kunnskap-deadline-20270106@caritas-calendar
-DTSTAMP:20261225T123043Z
+DTSTAMP:20261225T164057Z
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
-SUMMARY:Deadline: Kunnskap
-DESCRIPTION:The Norwegian Cancer Society (Kreftforeningen\, central Oslo) i
- s hiring an adviser for 1 year\, full-time. You find\, assess and summaris
- e research on cancer\, prevention and health services. You need higher edu
- cation in health\, public health\, epidemiology or social science\, prefer
- ably a master's\, and experience with literature searches or analysis. The
-  job is in Norwegian. Deadline Wed 6 Jan: https://www.finn.no/job/ad/48260
- 4737
+SUMMARY:Deadline: Research summary adviser\, Norwegian Cancer Society
+DESCRIPTION:Research summary adviser\, Norwegian Cancer Society. The Norweg
+ ian Cancer Society (Kreftforeningen\, central Oslo) is hiring an adviser f
+ or 1 year\, full-time. You find\, assess and summarise research on cancer\
+ , prevention and health services. You need higher education in health\, pu
+ blic health\, epidemiology or social science\, preferably a master's\, and
+  experience with literature searches or analysis. The job is in Norwegian.
+  Deadline Wed 6 Jan: https://www.finn.no/job/ad/482604737
 URL:https://www.finn.no/job/ad/482604737
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:20261220-cytogenetikk-deadline-20270106@caritas-calendar
-DTSTAMP:20261225T123043Z
+DTSTAMP:20261225T164057Z
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
-SUMMARY:Deadline: Cytogenetikk
-DESCRIPTION:Oslo University Hospital (Radiumhospitalet) is hiring two speci
- alist engineers for cancer cytogenetics. You do diagnostics with cell cult
- ure\, FISH and aCGH\, and you get training. The jobs are permanent and ful
- l-time. You need a master's in molecular biology or genetics\, or a degree
-  in biomedical laboratory science. The job is in Norwegian. Deadline Wed 6
-  Jan: https://www.finn.no/job/ad/482909007
+SUMMARY:Deadline: Two engineers in cancer cytogenetics\, Oslo University Ho
+ spital
+DESCRIPTION:Two engineers in cancer cytogenetics\, Oslo University Hospital
+ . Oslo University Hospital (Radiumhospitalet) is hiring two specialist eng
+ ineers for cancer cytogenetics. You do diagnostics with cell culture\, FIS
+ H and aCGH\, and you get training. The jobs are permanent and full-time. Y
+ ou need a master's in molecular biology or genetics\, or a degree in biome
+ dical laboratory science. The job is in Norwegian. Deadline Wed 6 Jan: htt
+ ps://www.finn.no/job/ad/482909007
 URL:https://www.finn.no/job/ad/482909007
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:20261220-dyrehelse-deadline-20270103@caritas-calendar
-DTSTAMP:20261225T123043Z
+DTSTAMP:20261225T164057Z
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
-SUMMARY:Deadline: Dyrehelse
-DESCRIPTION:The Norwegian Food Safety Authority (Mattilsynet) is hiring a v
- et or scientist to work on animal health rules. The work covers infectious
-  disease\, antimicrobial resistance and the EU/EEA. It is permanent and fu
- ll-time\, in Oslo or Sandnes. You need a master's in science\, veterinary 
- medicine or agriculture\, and Norwegian and English. Deadline Sun 3 Jan: h
- ttps://www.finn.no/job/ad/482696392
+SUMMARY:Deadline: Animal health adviser\, Mattilsynet
+DESCRIPTION:Animal health adviser\, Mattilsynet. The Norwegian Food Safety 
+ Authority (Mattilsynet) is hiring a vet or scientist to work on animal hea
+ lth rules. The work covers infectious disease\, antimicrobial resistance a
+ nd the EU/EEA. It is permanent and full-time\, in Oslo or Sandnes. You nee
+ d a master's in science\, veterinary medicine or agriculture\, and Norwegi
+ an and English. Deadline Sun 3 Jan: https://www.finn.no/job/ad/482696392
 URL:https://www.finn.no/job/ad/482696392
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:20261220-endoskopi-deadline-20270104@caritas-calendar
-DTSTAMP:20261225T123043Z
+DTSTAMP:20261225T164057Z
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
-SUMMARY:Deadline: Endoskopi
-DESCRIPTION:Olympus is hiring a field service technician for endoscopy and 
- laser equipment in hospitals across Norway. Expect about 70 nights away a 
- year. It is permanent and full-time\, based in Asker\, with product traini
- ng. You need a bachelor's in medical technology\, electronics or similar\,
-  a driving licence\, and Norwegian and English. Deadline Mon 4 Jan: https:
- //www.finn.no/job/ad/482159021
+SUMMARY:Deadline: Field service technician for endoscopy\, Olympus
+DESCRIPTION:Field service technician for endoscopy\, Olympus. Olympus is hi
+ ring a field service technician for endoscopy and laser equipment in hospi
+ tals across Norway. Expect about 70 nights away a year. It is permanent an
+ d full-time\, based in Asker\, with product training. You need a bachelor'
+ s in medical technology\, electronics or similar\, a driving licence\, and
+  Norwegian and English. Deadline Mon 4 Jan: https://www.finn.no/job/ad/482
+ 159021
 URL:https://www.finn.no/job/ad/482159021
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:20261220-fingeravtrykk-deadline-20270107@caritas-calendar
-DTSTAMP:20261225T123043Z
+DTSTAMP:20261225T164057Z
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
-SUMMARY:Deadline: Fingeravtrykk
-DESCRIPTION:Kripos\, the national criminal investigation service\, is hirin
- g a fingerprint specialist for its forensic laboratory. It is permanent an
- d full-time. You need a bachelor's in science or forensics\, 3 years' rele
- vant experience\, and Norwegian and English. You must be able to get a sec
- urity clearance. Deadline Thu 7 Jan: https://www.finn.no/job/ad/482466692
+SUMMARY:Deadline: Fingerprint specialist\, Kripos
+DESCRIPTION:Fingerprint specialist\, Kripos. Kripos\, the national criminal
+  investigation service\, is hiring a fingerprint specialist for its forens
+ ic laboratory. It is permanent and full-time. You need a bachelor's in sci
+ ence or forensics\, 3 years' relevant experience\, and Norwegian and Engli
+ sh. You must be able to get a security clearance. Deadline Thu 7 Jan: http
+ s://www.finn.no/job/ad/482466692
 URL:https://www.finn.no/job/ad/482466692
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:20261220-froanalyse-deadline-20270104@caritas-calendar
-DTSTAMP:20261225T123043Z
+DTSTAMP:20261225T164057Z
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
-SUMMARY:Deadline: Kimen seed laboratory (Ski) is hiring two lab assistants 
- to test seed and grain
-DESCRIPTION:Kimen seed laboratory (Ski) is hiring two lab assistants to tes
- t seed and grain. You work with germination\, fungal disease and microscop
- y\, and you get training. The jobs are permanent and full-time. You need N
- orwegian or another Scandinavian language\, and English. Deadline Mon 4 Ja
- n: https://www.finn.no/job/ad/482601778
+SUMMARY:Deadline: Two lab assistants\, Kimen seed laboratory
+DESCRIPTION:Two lab assistants\, Kimen seed laboratory. Kimen seed laborato
+ ry (Ski) is hiring two lab assistants to test seed and grain. You work wit
+ h germination\, fungal disease and microscopy\, and you get training. The 
+ jobs are permanent and full-time. You need Norwegian or another Scandinavi
+ an language\, and English. Deadline Mon 4 Jan: https://www.finn.no/job/ad/
+ 482601778
 URL:https://www.finn.no/job/ad/482601778
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:20261220-fruktbarhet-deadline-20270107@caritas-calendar
-DTSTAMP:20261225T123043Z
+DTSTAMP:20261225T164057Z
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
-SUMMARY:Deadline: Fruktbarhet
-DESCRIPTION:UiO (CRESCO\, Centre for Embryology and Healthy Development) ha
- s a PhD fellowship in epigenetics and fertility preservation. You work wit
- h ChIP-seq\, RNA-seq\, stem cells and ovarian cells. You need a master's i
- n molecular biology\, reproductive biology or similar. The job is in Engli
- sh. Deadline Thu 7 Jan: https://www.finn.no/job/ad/483026008
+SUMMARY:Deadline: PhD in epigenetics and fertility\, UiO
+DESCRIPTION:PhD in epigenetics and fertility\, UiO. UiO (CRESCO\, Centre fo
+ r Embryology and Healthy Development) has a PhD fellowship in epigenetics 
+ and fertility preservation. You work with ChIP-seq\, RNA-seq\, stem cells 
+ and ovarian cells. You need a master's in molecular biology\, reproductive
+  biology or similar. The job is in English. Deadline Thu 7 Jan: https://ww
+ w.finn.no/job/ad/483026008
 URL:https://www.finn.no/job/ad/483026008
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:20261220-helseformidling-deadline-20261231@caritas-calendar
-DTSTAMP:20261225T123043Z
+DTSTAMP:20261225T164057Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
-SUMMARY:Deadline: Falck (Majorstuen) is hiring a temporary health adviser f
- or its phone service
-DESCRIPTION:Falck (Majorstuen) is hiring a temporary health adviser for its
-  phone service. You guide insurance customers and set up treatment. It is 
- full-time. You need a bachelor's in nursing\, physiotherapy or similar. Th
- e job is in Norwegian. Deadline Thu 31 Dec: https://www.finn.no/job/ad/482
- 122666
+SUMMARY:Deadline: Health adviser by phone\, Falck
+DESCRIPTION:Health adviser by phone\, Falck. Falck (Majorstuen) is hiring a
+  temporary health adviser for its phone service. You guide insurance custo
+ mers and set up treatment. It is full-time. You need a bachelor's in nursi
+ ng\, physiotherapy or similar. The job is in Norwegian. Deadline Thu 31 De
+ c: https://www.finn.no/job/ad/482122666
 URL:https://www.finn.no/job/ad/482122666
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:20261220-helseledelse-deadline-20270129@caritas-calendar
-DTSTAMP:20261225T123043Z
+DTSTAMP:20261225T164057Z
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270130
-SUMMARY:Deadline: Helseledelse
-DESCRIPTION:Kristiania University of Applied Sciences has a PhD fellowship 
- with Innlandet Hospital on leadership and communication during change in t
- he health sector. You need a master's in social science or humanities with
-  grade B or better\, qualitative methods\, and Norwegian and English. Dead
- line Fri 29 Jan: https://www.finn.no/job/ad/483062072
+SUMMARY:Deadline: PhD on leadership in the health sector\, Kristiania
+DESCRIPTION:PhD on leadership in the health sector\, Kristiania. Kristiania
+  University of Applied Sciences has a PhD fellowship with Innlandet Hospit
+ al on leadership and communication during change in the health sector. You
+  need a master's in social science or humanities with grade B or better\, 
+ qualitative methods\, and Norwegian and English. Deadline Fri 29 Jan: http
+ s://www.finn.no/job/ad/483062072
 URL:https://www.finn.no/job/ad/483062072
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:20261220-kreftstudier-deadline-20270108@caritas-calendar
-DTSTAMP:20261225T123043Z
+DTSTAMP:20261225T164057Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
-SUMMARY:Deadline: Kreftstudier
-DESCRIPTION:Akershus University Hospital (Ahus\, Lørenskog) is hiring a pe
- rmanent research coordinator for clinical cancer trials. You plan and coor
- dinate trials and handle data and reporting. You need health education at 
- college level or higher\, and Norwegian and English. They want experience 
- with clinical studies and GCP. Deadline Fri 8 Jan: https://www.finn.no/job
- /ad/483058602
+SUMMARY:Deadline: Research coordinator for cancer trials\, Ahus
+DESCRIPTION:Research coordinator for cancer trials\, Ahus. Akershus Univers
+ ity Hospital (Ahus\, Lørenskog) is hiring a permanent research coordinato
+ r for clinical cancer trials. You plan and coordinate trials and handle da
+ ta and reporting. You need health education at college level or higher\, a
+ nd Norwegian and English. They want experience with clinical studies and G
+ CP. Deadline Fri 8 Jan: https://www.finn.no/job/ad/483058602
 URL:https://www.finn.no/job/ad/483058602
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:20261220-metodevurdering-deadline-20270117@caritas-calendar
-DTSTAMP:20261225T123043Z
+DTSTAMP:20261225T164057Z
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
-SUMMARY:Deadline: Metodevurdering
-DESCRIPTION:The Norwegian Medical Products Agency (DMP) is hiring two biost
- atisticians or epidemiologists to assess medicines and devices (health tec
- hnology assessment). The jobs are permanent and full-time. You need a mast
- er's in epidemiology\, biostatistics or statistics\, and Norwegian and Eng
- lish. Deadline Sun 17 Jan: https://www.finn.no/job/ad/483076285
+SUMMARY:Deadline: Two biostatisticians or epidemiologists\, DMP
+DESCRIPTION:Two biostatisticians or epidemiologists\, DMP. The Norwegian Me
+ dical Products Agency (DMP) is hiring two biostatisticians or epidemiologi
+ sts to assess medicines and devices (health technology assessment). The jo
+ bs are permanent and full-time. You need a master's in epidemiology\, bios
+ tatistics or statistics\, and Norwegian and English. Deadline Sun 17 Jan: 
+ https://www.finn.no/job/ad/483076285
 URL:https://www.finn.no/job/ad/483076285
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:20261220-psykose-deadline-20261228@caritas-calendar
-DTSTAMP:20261225T123043Z
+DTSTAMP:20261225T164057Z
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
-SUMMARY:Deadline: Psykose
-DESCRIPTION:Akershus University Hospital (Ahus\, Lørenskog) is hiring ten 
- weekend support workers for a psychosis ward. The jobs are permanent and p
- art-time\, and you get training in handling aggression. You need relevant 
- education\, finished or under way\, or other relevant experience. You also
-  need very good Norwegian. Deadline Mon 28 Dec: https://www.finn.no/job/ad
- /482695254
+SUMMARY:Deadline: Ten weekend support workers\, Ahus
+DESCRIPTION:Ten weekend support workers\, Ahus. Akershus University Hospita
+ l (Ahus\, Lørenskog) is hiring ten weekend support workers for a psychosi
+ s ward. The jobs are permanent and part-time\, and you get training in han
+ dling aggression. You need relevant education\, finished or under way\, or
+  other relevant experience. You also need very good Norwegian. Deadline Mo
+ n 28 Dec: https://www.finn.no/job/ad/482695254
 URL:https://www.finn.no/job/ad/482695254
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:20261220-radiofarmaka-deadline-20270105@caritas-calendar
-DTSTAMP:20261225T123043Z
+DTSTAMP:20261225T164057Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
-SUMMARY:Deadline: Radiofarmaka
-DESCRIPTION:Agilera Pharma (Kjeller) is hiring four production technicians 
- to make radioactive cancer medicines under GMP. The jobs are permanent and
-  full-time. You need a science or technical education\, but experience can
-  compensate. Cleanroom or aseptic experience helps. You need good Norwegia
- n. Deadline Tue 5 Jan: https://www.finn.no/job/ad/482540204
+SUMMARY:Deadline: Four production technicians\, Agilera Pharma
+DESCRIPTION:Four production technicians\, Agilera Pharma. Agilera Pharma (K
+ jeller) is hiring four production technicians to make radioactive cancer m
+ edicines under GMP. The jobs are permanent and full-time. You need a scien
+ ce or technical education\, but experience can compensate. Cleanroom or as
+ eptic experience helps. You need good Norwegian. Deadline Tue 5 Jan: https
+ ://www.finn.no/job/ad/482540204
 URL:https://www.finn.no/job/ad/482540204
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:20261220-rusforebygging-deadline-20261230@caritas-calendar
-DTSTAMP:20261225T123043Z
+DTSTAMP:20261225T164057Z
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
-SUMMARY:Deadline: Rusforebygging
-DESCRIPTION:Akan\, the workplace centre for alcohol\, drug and gambling pro
- blems\, is hiring an adviser in Oslo. You run courses and guide managers a
- nd HR one to one. It is permanent and full-time. You need education in hea
- lth\, social work\, psychology or HR\, and knowledge of prevention or addi
- ction. The job is in Norwegian. Deadline Wed 30 Dec: https://www.finn.no/j
- ob/ad/482111792
+SUMMARY:Deadline: Alcohol and drug prevention adviser\, Akan
+DESCRIPTION:Alcohol and drug prevention adviser\, Akan. Akan\, the workplac
+ e centre for alcohol\, drug and gambling problems\, is hiring an adviser i
+ n Oslo. You run courses and guide managers and HR one to one. It is perman
+ ent and full-time. You need education in health\, social work\, psychology
+  or HR\, and knowledge of prevention or addiction. The job is in Norwegian
+ . Deadline Wed 30 Dec: https://www.finn.no/job/ad/482111792
 URL:https://www.finn.no/job/ad/482111792
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:20261220-samfunnsplan-deadline-20270104@caritas-calendar
-DTSTAMP:20261225T123043Z
+DTSTAMP:20261225T164057Z
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
-SUMMARY:Deadline: Samfunnsplan
-DESCRIPTION:Ullensaker municipality (Jessheim) is hiring a senior adviser i
- n community planning and public health. It is permanent and full-time\, an
- d they also consider people at adviser level. You need a master's in publi
- c health\, social science\, planning or similar\, and experience with publ
- ic-sector planning. The job is in Norwegian. Deadline Mon 4 Jan: https://w
- ww.finn.no/job/ad/482578758
+SUMMARY:Deadline: Public health and planning adviser\, Ullensaker municipal
+ ity
+DESCRIPTION:Public health and planning adviser\, Ullensaker municipality. U
+ llensaker municipality (Jessheim) is hiring a senior adviser in community 
+ planning and public health. It is permanent and full-time\, and they also 
+ consider people at adviser level. You need a master's in public health\, s
+ ocial science\, planning or similar\, and experience with public-sector pl
+ anning. The job is in Norwegian. Deadline Mon 4 Jan: https://www.finn.no/j
+ ob/ad/482578758
 URL:https://www.finn.no/job/ad/482578758
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:20261220-utproving-deadline-20270117@caritas-calendar
-DTSTAMP:20261225T123043Z
+DTSTAMP:20261225T164057Z
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
-SUMMARY:Deadline: Utproving
-DESCRIPTION:The Norwegian Medical Products Agency (DMP) is hiring two advis
- ers to assess clinical investigations and documentation for medical device
- s. The jobs are permanent and full-time. You need a master's in science\, 
- experience with medical research\, devices or clinical studies\, and very 
- good Norwegian and English. A PhD helps. Deadline Sun 17 Jan: https://www.
- finn.no/job/ad/483079255
+SUMMARY:Deadline: Two advisers in clinical investigations of devices\, DMP
+DESCRIPTION:Two advisers in clinical investigations of devices\, DMP. The N
+ orwegian Medical Products Agency (DMP) is hiring two advisers to assess cl
+ inical investigations and documentation for medical devices. The jobs are 
+ permanent and full-time. You need a master's in science\, experience with 
+ medical research\, devices or clinical studies\, and very good Norwegian a
+ nd English. A PhD helps. Deadline Sun 17 Jan: https://www.finn.no/job/ad/4
+ 83079255
 URL:https://www.finn.no/job/ad/483079255
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:20261221-fiskehelse-deadline-20270110@caritas-calendar
-DTSTAMP:20261225T123043Z
+DTSTAMP:20261225T164057Z
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
-SUMMARY:Deadline: Fiskehelse
-DESCRIPTION:Pharmaq (Zoetis\, Ullern) is hiring a permanent scientist for c
- linical trials of fish medicines and vaccines. You write study protocols\,
-  follow GCP\, work in the lab and the field\, and report results. You need
-  a PhD or master's in fish health\, veterinary medicine or another natural
-  science\, a driving licence\, and Norwegian and English. Research or phar
- ma experience helps. Deadline Sun 10 Jan: https://www.finn.no/job/ad/48286
- 7445
+SUMMARY:Deadline: Clinical trial scientist in fish health\, Pharmaq
+DESCRIPTION:Clinical trial scientist in fish health\, Pharmaq. Pharmaq (Zoe
+ tis\, Ullern) is hiring a permanent scientist for clinical trials of fish 
+ medicines and vaccines. You write study protocols\, follow GCP\, work in t
+ he lab and the field\, and report results. You need a PhD or master's in f
+ ish health\, veterinary medicine or another natural science\, a driving li
+ cence\, and Norwegian and English. Research or pharma experience helps. De
+ adline Sun 10 Jan: https://www.finn.no/job/ad/482867445
 URL:https://www.finn.no/job/ad/482867445
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:20261221-helsepolitikk-deadline-20270110@caritas-calendar
-DTSTAMP:20261225T123043Z
+DTSTAMP:20261225T164057Z
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
-SUMMARY:Deadline: Helsepolitikk
-DESCRIPTION:The Norwegian Medical Association (Legeforeningen\, central Osl
- o) is hiring a health policy adviser for 1 year. You write policy notes an
- d consultation responses and join meetings. It suits people early in their
-  career. You need relevant higher education\, knowledge of the health serv
- ice and good written Norwegian. Deadline Sun 10 Jan: https://www.finn.no/j
- ob/ad/482545859
+SUMMARY:Deadline: Health policy adviser\, Norwegian Medical Association
+DESCRIPTION:Health policy adviser\, Norwegian Medical Association. The Norw
+ egian Medical Association (Legeforeningen\, central Oslo) is hiring a heal
+ th policy adviser for 1 year. You write policy notes and consultation resp
+ onses and join meetings. It suits people early in their career. You need r
+ elevant higher education\, knowledge of the health service and good writte
+ n Norwegian. Deadline Sun 10 Jan: https://www.finn.no/job/ad/482545859
 URL:https://www.finn.no/job/ad/482545859
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:20261225-embryo-deadline-20270107@caritas-calendar
-DTSTAMP:20261225T123044Z
+DTSTAMP:20261225T164057Z
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
-SUMMARY:Deadline: Embryo
-DESCRIPTION:UiO is hiring a postdoc for 3 years to develop RNA tests that a
- ssess human embryos without touching them. You work with RNA extraction\, 
- sequencing and biomarkers for fertility treatment. You need a PhD in molec
- ular biology\, cell biology\, biotechnology or similar\, and hands-on expe
- rience with RNA in the lab. The job is in English. Deadline Thu 7 Jan: htt
- ps://arbeidsplassen.nav.no/stillinger/stilling/37f1aef1-57a2-464d-a1d9-e16
- 477199912
+SUMMARY:Deadline: Postdoc on RNA tests for embryos\, UiO
+DESCRIPTION:Postdoc on RNA tests for embryos\, UiO. UiO is hiring a postdoc
+  for 3 years to develop RNA tests that assess human embryos without touchi
+ ng them. You work with RNA extraction\, sequencing and biomarkers for fert
+ ility treatment. You need a PhD in molecular biology\, cell biology\, biot
+ echnology or similar\, and hands-on experience with RNA in the lab. The jo
+ b is in English. Deadline Thu 7 Jan: https://arbeidsplassen.nav.no/stillin
+ ger/stilling/37f1aef1-57a2-464d-a1d9-e16477199912
 URL:https://arbeidsplassen.nav.no/stillinger/stilling/37f1aef1-57a2-464d-a1
  d9-e16477199912
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:20261225-globalhelse-deadline-20270111@caritas-calendar
-DTSTAMP:20261225T123044Z
+DTSTAMP:20261225T164057Z
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270112
-SUMMARY:Deadline: Globalhelse
-DESCRIPTION:Save the Children Norway (Redd Barna\, Oslo) is hiring a senior
-  adviser in global health and nutrition. You work on policy\, advocacy and
-  programme support\, including maternal\, child and reproductive health. I
- t is permanent and full-time. You need a master's\, experience with global
-  health in international development\, and very good Norwegian and English
- . Deadline Mon 11 Jan: https://www.finn.no/job/ad/483029326
+SUMMARY:Deadline: Senior adviser in global health\, Save the Children
+DESCRIPTION:Senior adviser in global health\, Save the Children. Save the C
+ hildren Norway (Redd Barna\, Oslo) is hiring a senior adviser in global he
+ alth and nutrition. You work on policy\, advocacy and programme support\, 
+ including maternal\, child and reproductive health. It is permanent and fu
+ ll-time. You need a master's\, experience with global health in internatio
+ nal development\, and very good Norwegian and English. Deadline Mon 11 Jan
+ : https://www.finn.no/job/ad/483029326
 URL:https://www.finn.no/job/ad/483029326
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:20261225-immunhistokjemi-deadline-20270105@caritas-calendar
-DTSTAMP:20261225T123044Z
+DTSTAMP:20261225T164057Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
-SUMMARY:Deadline: Immunhistokjemi
-DESCRIPTION:Oslo University Hospital is hiring a biomedical laboratory scie
- ntist or engineer for its immunohistochemistry lab\, which helps diagnose 
- cancer. You cut and stain tissue and do quality work. It is a full-time te
- mporary job to early 2028 and may be extended. For the engineer title\, a 
- degree in laboratory or life sciences is accepted. Experience from a patho
- logy lab helps. You need good Norwegian and English. Deadline Tue 5 Jan: h
- ttps://arbeidsplassen.nav.no/stillinger/stilling/107d1fcc-43d9-4ef6-b7b6-0
- 6389f086c83
+SUMMARY:Deadline: Lab scientist or engineer in immunohistochemistry\, Oslo 
+ University Hospital
+DESCRIPTION:Lab scientist or engineer in immunohistochemistry\, Oslo Univer
+ sity Hospital. Oslo University Hospital is hiring a biomedical laboratory 
+ scientist or engineer for its immunohistochemistry lab\, which helps diagn
+ ose cancer. You cut and stain tissue and do quality work. It is a full-tim
+ e temporary job to early 2028 and may be extended. For the engineer title\
+ , a degree in laboratory or life sciences is accepted. Experience from a p
+ athology lab helps. You need good Norwegian and English. Deadline Tue 5 Ja
+ n: https://arbeidsplassen.nav.no/stillinger/stilling/107d1fcc-43d9-4ef6-b7
+ b6-06389f086c83
 URL:https://arbeidsplassen.nav.no/stillinger/stilling/107d1fcc-43d9-4ef6-b7
  b6-06389f086c83
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:20261225-markedstilsyn-deadline-20270117@caritas-calendar
-DTSTAMP:20261225T123044Z
+DTSTAMP:20261225T164057Z
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
-SUMMARY:Deadline: Markedstilsyn
-DESCRIPTION:The Norwegian Medical Products Agency (DMP\, Helsfyr in Oslo) i
- s hiring two advisers to supervise medical devices on the market\, mainly 
- digital products and AI. You do inspections and guide companies. The jobs 
- are permanent and full-time. You need a relevant master's\, some relevant 
- work experience\, and good Norwegian and English. Deadline Sun 17 Jan: htt
- ps://arbeidsplassen.nav.no/stillinger/stilling/b8d0031c-8285-4846-86ef-255
- 0aa4f6ca8
+SUMMARY:Deadline: Two medical device supervisors\, DMP
+DESCRIPTION:Two medical device supervisors\, DMP. The Norwegian Medical Pro
+ ducts Agency (DMP\, Helsfyr in Oslo) is hiring two advisers to supervise m
+ edical devices on the market\, mainly digital products and AI. You do insp
+ ections and guide companies. The jobs are permanent and full-time. You nee
+ d a relevant master's\, some relevant work experience\, and good Norwegian
+  and English. Deadline Sun 17 Jan: https://arbeidsplassen.nav.no/stillinge
+ r/stilling/b8d0031c-8285-4846-86ef-2550aa4f6ca8
 URL:https://arbeidsplassen.nav.no/stillinger/stilling/b8d0031c-8285-4846-86
  ef-2550aa4f6ca8
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:20261225-myelomatose-deadline-20270108@caritas-calendar
-DTSTAMP:20261225T123044Z
+DTSTAMP:20261225T164057Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
-SUMMARY:Deadline: Myelomatose
-DESCRIPTION:Oslo University Hospital's myeloma centre (Oslo Myelomatosesent
- er) is hiring a lab engineer. You take blood samples\, work in the biobank
-  and process research samples. It is a full-time temporary job for 13 mont
- hs from February and may be extended. You need a degree in biomedical labo
- ratory science or other relevant lab education\, and good Norwegian and En
- glish. Biobank experience helps. Deadline Fri 8 Jan: https://arbeidsplasse
- n.nav.no/stillinger/stilling/35047f77-72ef-41fd-81c6-95bf4ed3fceb
+SUMMARY:Deadline: Lab engineer at the myeloma centre\, Oslo University Hosp
+ ital
+DESCRIPTION:Lab engineer at the myeloma centre\, Oslo University Hospital. 
+ Oslo University Hospital's myeloma centre (Oslo Myelomatosesenter) is hiri
+ ng a lab engineer. You take blood samples\, work in the biobank and proces
+ s research samples. It is a full-time temporary job for 13 months from Feb
+ ruary and may be extended. You need a degree in biomedical laboratory scie
+ nce or other relevant lab education\, and good Norwegian and English. Biob
+ ank experience helps. Deadline Fri 8 Jan: https://arbeidsplassen.nav.no/st
+ illinger/stilling/35047f77-72ef-41fd-81c6-95bf4ed3fceb
 URL:https://arbeidsplassen.nav.no/stillinger/stilling/35047f77-72ef-41fd-81
  c6-95bf4ed3fceb
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:20261225-virus-deadline-20270111@caritas-calendar
-DTSTAMP:20261225T123045Z
+DTSTAMP:20261225T164057Z
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270112
-SUMMARY:Deadline: Virus
-DESCRIPTION:UiO has a 3-year PhD fellowship on how viruses reshape cell mem
- branes when they copy themselves. You build mathematical models and run co
- mputer simulations. You need a master's in mechanics\, fluid mechanics\, b
- iophysics\, physics or applied mathematics. The job is in English\, at Bli
- ndern in Oslo. Deadline Mon 11 Jan: https://arbeidsplassen.nav.no/stilling
- er/stilling/9f1c34c8-6189-463a-989b-a35cc4f52e7e
+SUMMARY:Deadline: PhD on models of virus replication\, UiO
+DESCRIPTION:PhD on models of virus replication\, UiO. UiO has a 3-year PhD 
+ fellowship on how viruses reshape cell membranes when they copy themselves
+ . You build mathematical models and run computer simulations. You need a m
+ aster's in mechanics\, fluid mechanics\, biophysics\, physics or applied m
+ athematics. The job is in English\, at Blindern in Oslo. Deadline Mon 11 J
+ an: https://arbeidsplassen.nav.no/stillinger/stilling/9f1c34c8-6189-463a-9
+ 89b-a35cc4f52e7e
 URL:https://arbeidsplassen.nav.no/stillinger/stilling/9f1c34c8-6189-463a-98
  9b-a35cc4f52e7e
 TRANSP:TRANSPARENT
