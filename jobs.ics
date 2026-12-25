@@ -978,6 +978,22 @@ URL:https://arbeidsplassen.nav.no/stillinger/stilling/107d1fcc-43d9-4ef6-b7
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:20261225-markedstilsyn-deadline-20270117@caritas-calendar
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:Deadline: Markedstilsyn
+DESCRIPTION:The Norwegian Medical Products Agency (DMP\, Helsfyr in Oslo) i
+ s hiring two advisers to supervise medical devices on the market\, with a 
+ focus on digital products and AI (inspections\, guidance to companies)\, p
+ ermanent full-time\, a relevant master's plus some relevant work experienc
+ e\, good Norwegian and English\, deadline Sun 17 Jan: https://arbeidsplass
+ en.nav.no/stillinger/stilling/b8d0031c-8285-4846-86ef-2550aa4f6ca8
+URL:https://arbeidsplassen.nav.no/stillinger/stilling/b8d0031c-8285-4846-86
+ ef-2550aa4f6ca8
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:20261225-myelomatose-deadline-20270108@caritas-calendar
 DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20270108
