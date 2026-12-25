@@ -469,6 +469,21 @@ URL:https://www.uio.no/english/research/domus-bibliotheca/events/2027/suppo
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:20261225-buildathon-event-20270123@caritas-calendar
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+SUMMARY:Event: Buildathon
+DESCRIPTION:Leyr and Lovable are running a small health-tech buildathon in 
+ Oslo on building a better booking page for clinics\, aimed at GPs\, physio
+ s\, chiropractors and clinic staff but also open to healthcare builders\, 
+ no coding needed (bring a laptop)\, Sat 23 Jan 10–13 with brunch\, free\
+ , sign up in advance (the host approves each sign-up and emails the addres
+ s): https://luma.com/iiq1de46
+URL:https://luma.com/iiq1de46
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:20261225-helseforskning-event-20270119@caritas-calendar
 DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20270119
