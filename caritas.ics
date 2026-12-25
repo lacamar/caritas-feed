@@ -1536,6 +1536,54 @@ URL:https://luma.com/iiq1de46
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:20261225-cellegift-event-20270309@caritas-calendar
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270309
+DTEND;VALUE=DATE:20270310
+SUMMARY:Event: Cellegift
+DESCRIPTION:Oslo University Hospital is running a two-day course with a wri
+ tten test on giving cancer drugs\, for nurses with some cancer care experi
+ ence and other professions who handle these drugs\, at Radiumhospitalet in
+  Oslo\, Tue 9 Mar and Wed 10 Mar 8:30–16\, NOK 4950 with lunch\, sign up
+  by 23 Feb: https://www.kompetansebroen.no/kurs/kompetansegivende-kurs-for
+ -medikamentell-kreftbehandling-sykepleiere-4
+URL:https://www.kompetansebroen.no/kurs/kompetansegivende-kurs-for-medikame
+ ntell-kreftbehandling-sykepleiere-4
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261225-cellegift-event-20270310@caritas-calendar
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270310
+DTEND;VALUE=DATE:20270311
+SUMMARY:Event: Cellegift
+DESCRIPTION:Oslo University Hospital is running a two-day course with a wri
+ tten test on giving cancer drugs\, for nurses with some cancer care experi
+ ence and other professions who handle these drugs\, at Radiumhospitalet in
+  Oslo\, Tue 9 Mar and Wed 10 Mar 8:30–16\, NOK 4950 with lunch\, sign up
+  by 23 Feb: https://www.kompetansebroen.no/kurs/kompetansegivende-kurs-for
+ -medikamentell-kreftbehandling-sykepleiere-4
+URL:https://www.kompetansebroen.no/kurs/kompetansegivende-kurs-for-medikame
+ ntell-kreftbehandling-sykepleiere-4
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261225-cellegift-signup-20270223@caritas-calendar
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270223
+DTEND;VALUE=DATE:20270224
+SUMMARY:Sign up by: Cellegift
+DESCRIPTION:Oslo University Hospital is running a two-day course with a wri
+ tten test on giving cancer drugs\, for nurses with some cancer care experi
+ ence and other professions who handle these drugs\, at Radiumhospitalet in
+  Oslo\, Tue 9 Mar and Wed 10 Mar 8:30–16\, NOK 4950 with lunch\, sign up
+  by 23 Feb: https://www.kompetansebroen.no/kurs/kompetansegivende-kurs-for
+ -medikamentell-kreftbehandling-sykepleiere-4
+URL:https://www.kompetansebroen.no/kurs/kompetansegivende-kurs-for-medikame
+ ntell-kreftbehandling-sykepleiere-4
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:20261225-datavalidering-event-20270301@caritas-calendar
 DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20270301
@@ -1578,6 +1626,57 @@ DESCRIPTION:The Norwegian Pharmaceutical Society (NFS) is running a two-day
   20 places\, sign up by 15 Jan: https://www.nfs.no/kurs-aktiviteter/valide
  ring-av-it-systemer/
 URL:https://www.nfs.no/kurs-aktiviteter/validering-av-it-systemer/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261225-demensteam-event-20270316@caritas-calendar
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270316
+DTEND;VALUE=DATE:20270317
+SUMMARY:Event: Demensteam
+DESCRIPTION:The Norwegian National Centre for Ageing and Health is holding 
+ a two-day conference on dementia assessment and follow-up of people who li
+ ve at home\, for memory teams\, doctors and others in dementia care\, at R
+ adisson Blu Scandinavia Hotel in Oslo (also streamed)\, Tue 16 Mar and Wed
+  17 Mar 9–16\, NOK 5900 (NOK 4900 for early sign-up in the first days of
+  January)\, sign up by 26 Feb: https://butikk.aldringoghelse.no/vaar-2027/
+ hukommelsesteamkonferansen-2027
+URL:https://butikk.aldringoghelse.no/vaar-2027/hukommelsesteamkonferansen-2
+ 027
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261225-demensteam-event-20270317@caritas-calendar
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270317
+DTEND;VALUE=DATE:20270318
+SUMMARY:Event: Demensteam
+DESCRIPTION:The Norwegian National Centre for Ageing and Health is holding 
+ a two-day conference on dementia assessment and follow-up of people who li
+ ve at home\, for memory teams\, doctors and others in dementia care\, at R
+ adisson Blu Scandinavia Hotel in Oslo (also streamed)\, Tue 16 Mar and Wed
+  17 Mar 9–16\, NOK 5900 (NOK 4900 for early sign-up in the first days of
+  January)\, sign up by 26 Feb: https://butikk.aldringoghelse.no/vaar-2027/
+ hukommelsesteamkonferansen-2027
+URL:https://butikk.aldringoghelse.no/vaar-2027/hukommelsesteamkonferansen-2
+ 027
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261225-demensteam-signup-20270226@caritas-calendar
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270226
+DTEND;VALUE=DATE:20270227
+SUMMARY:Sign up by: Demensteam
+DESCRIPTION:The Norwegian National Centre for Ageing and Health is holding 
+ a two-day conference on dementia assessment and follow-up of people who li
+ ve at home\, for memory teams\, doctors and others in dementia care\, at R
+ adisson Blu Scandinavia Hotel in Oslo (also streamed)\, Tue 16 Mar and Wed
+  17 Mar 9–16\, NOK 5900 (NOK 4900 for early sign-up in the first days of
+  January)\, sign up by 26 Feb: https://butikk.aldringoghelse.no/vaar-2027/
+ hukommelsesteamkonferansen-2027
+URL:https://butikk.aldringoghelse.no/vaar-2027/hukommelsesteamkonferansen-2
+ 027
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -2486,6 +2585,57 @@ URL:https://www.med.uio.no/helsam/english/research/groups/clinical-effectiv
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:20261225-rehabilitering-event-20270405@caritas-calendar
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270405
+DTEND;VALUE=DATE:20270406
+SUMMARY:Event: Rehabilitering
+DESCRIPTION:The Norwegian Hospital and Health Service Association (NSH) is 
+ holding a two-day conference on rehabilitation (public health\, preparedne
+ ss and lessons from Ukraine\, rehabilitation at home\, measuring results)\
+ , at Oslo Kongressenter in Oslo\, Mon 5 Apr and Tue 6 Apr\, in Norwegian\,
+  NOK 8750 (members NOK 7750)\, sign up by 5 Apr: https://www.nsh.no/rehabi
+ literingskonferansen-2027-hvordan-bygger-vi-en-hverdagssterk-tjeneste.6739
+ 780-372304.html
+URL:https://www.nsh.no/rehabiliteringskonferansen-2027-hvordan-bygger-vi-en
+ -hverdagssterk-tjeneste.6739780-372304.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261225-rehabilitering-event-20270406@caritas-calendar
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270406
+DTEND;VALUE=DATE:20270407
+SUMMARY:Event: Rehabilitering
+DESCRIPTION:The Norwegian Hospital and Health Service Association (NSH) is 
+ holding a two-day conference on rehabilitation (public health\, preparedne
+ ss and lessons from Ukraine\, rehabilitation at home\, measuring results)\
+ , at Oslo Kongressenter in Oslo\, Mon 5 Apr and Tue 6 Apr\, in Norwegian\,
+  NOK 8750 (members NOK 7750)\, sign up by 5 Apr: https://www.nsh.no/rehabi
+ literingskonferansen-2027-hvordan-bygger-vi-en-hverdagssterk-tjeneste.6739
+ 780-372304.html
+URL:https://www.nsh.no/rehabiliteringskonferansen-2027-hvordan-bygger-vi-en
+ -hverdagssterk-tjeneste.6739780-372304.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261225-rehabilitering-signup-20270405@caritas-calendar
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270405
+DTEND;VALUE=DATE:20270406
+SUMMARY:Sign up by: Rehabilitering
+DESCRIPTION:The Norwegian Hospital and Health Service Association (NSH) is 
+ holding a two-day conference on rehabilitation (public health\, preparedne
+ ss and lessons from Ukraine\, rehabilitation at home\, measuring results)\
+ , at Oslo Kongressenter in Oslo\, Mon 5 Apr and Tue 6 Apr\, in Norwegian\,
+  NOK 8750 (members NOK 7750)\, sign up by 5 Apr: https://www.nsh.no/rehabi
+ literingskonferansen-2027-hvordan-bygger-vi-en-hverdagssterk-tjeneste.6739
+ 780-372304.html
+URL:https://www.nsh.no/rehabiliteringskonferansen-2027-hvordan-bygger-vi-en
+ -hverdagssterk-tjeneste.6739780-372304.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:20261225-saarbehandling-event-20270204@caritas-calendar
 DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20270204
@@ -2663,6 +2813,54 @@ DESCRIPTION:UiO Library's Life Science Writing Club (Shut Up & Write) has i
  ourses/life-science-writing-club/2027/lswc-2027-02-08.html
 URL:https://www.ub.uio.no/english/courses-guidance/courses/life-science-wri
  ting-club/2027/lswc-2027-02-08.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261225-smertebehandling-event-20270218@caritas-calendar
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270218
+DTEND;VALUE=DATE:20270219
+SUMMARY:Event: Smertebehandling
+DESCRIPTION:Oslo University Hospital is running a two-day course on teamwor
+ k between professions in pain treatment\, for doctors\, psychologists\, nu
+ rses and physiotherapists\, at the pain clinic at Ullevål hospital in Osl
+ o\, Thu 18 Feb and Fri 19 Feb 9–16\, NOK 5300 with food\, sign up by 4 F
+ eb: https://www.kompetansebroen.no/kurs/tverrprofesjonell-samhandling-i-sm
+ ertebehandling-klinisk-emnekurs-2
+URL:https://www.kompetansebroen.no/kurs/tverrprofesjonell-samhandling-i-sme
+ rtebehandling-klinisk-emnekurs-2
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261225-smertebehandling-event-20270219@caritas-calendar
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270219
+DTEND;VALUE=DATE:20270220
+SUMMARY:Event: Smertebehandling
+DESCRIPTION:Oslo University Hospital is running a two-day course on teamwor
+ k between professions in pain treatment\, for doctors\, psychologists\, nu
+ rses and physiotherapists\, at the pain clinic at Ullevål hospital in Osl
+ o\, Thu 18 Feb and Fri 19 Feb 9–16\, NOK 5300 with food\, sign up by 4 F
+ eb: https://www.kompetansebroen.no/kurs/tverrprofesjonell-samhandling-i-sm
+ ertebehandling-klinisk-emnekurs-2
+URL:https://www.kompetansebroen.no/kurs/tverrprofesjonell-samhandling-i-sme
+ rtebehandling-klinisk-emnekurs-2
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261225-smertebehandling-signup-20270204@caritas-calendar
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270204
+DTEND;VALUE=DATE:20270205
+SUMMARY:Sign up by: Smertebehandling
+DESCRIPTION:Oslo University Hospital is running a two-day course on teamwor
+ k between professions in pain treatment\, for doctors\, psychologists\, nu
+ rses and physiotherapists\, at the pain clinic at Ullevål hospital in Osl
+ o\, Thu 18 Feb and Fri 19 Feb 9–16\, NOK 5300 with food\, sign up by 4 F
+ eb: https://www.kompetansebroen.no/kurs/tverrprofesjonell-samhandling-i-sm
+ ertebehandling-klinisk-emnekurs-2
+URL:https://www.kompetansebroen.no/kurs/tverrprofesjonell-samhandling-i-sme
+ rtebehandling-klinisk-emnekurs-2
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
