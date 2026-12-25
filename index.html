@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="color-scheme" content="light dark">
-<title>Bio calendars Oslo</title>
+<title>Bio jobs and events in Oslo</title>
 <style>
 body { font: 1.05rem/1.5 system-ui, sans-serif; max-width: 42rem; margin: 3rem auto; padding: 0 1.25rem; }
 section { border-top: 1px solid color-mix(in srgb, currentColor 25%, transparent); padding: 1rem 0; }
@@ -15,308 +15,332 @@ h2 + p { margin-top: .25rem; }
 #events > li { border-top: 1px solid color-mix(in srgb, currentColor 25%, transparent); padding: 1rem 0; }
 h3 { margin: 0; font-size: 1.15rem; }
 #events p { margin: .35rem 0; }
+.when { font-weight: 600; }
 .pick { border: 1px solid; border-radius: 1rem; padding: .1rem .6rem; margin-left: .5rem; font-size: .8rem; font-weight: 400; white-space: nowrap; }
 code { display: block; overflow-wrap: anywhere; user-select: all; }
 </style>
 </head>
 <body>
 <main>
-<h1>Bio calendars Oslo</h1>
-<p>Subscribe to one or both. New entries appear in your calendar automatically.</p>
+<h1>Bio jobs and events in Oslo</h1>
+<p>Here are two calendars for people who work in biomedicine and health, or want to. One has application deadlines for jobs and the other has events. If you subscribe, your calendar app adds new entries by itself.</p>
 <section>
 <h2>Bio job openings</h2>
-<p>Application deadlines for biomedical and health jobs.</p>
-<a href="webcal://caritas.lachlan.photo/jobs.ics">Apple or Outlook: job openings</a>
-<a href="https://calendar.google.com/calendar/r?cid=webcal://caritas.lachlan.photo/jobs.ics">Google: job openings</a>
+<p>Jobs, PhD positions and internships, each on the day you have to apply by.</p>
+<a href="webcal://caritas.lachlan.photo/jobs.ics">Add jobs to Apple Calendar or Outlook</a>
+<a href="https://calendar.google.com/calendar/r?cid=webcal://caritas.lachlan.photo/jobs.ics">Add jobs to Google Calendar</a>
 <code>https://caritas.lachlan.photo/jobs.ics</code>
 </section>
 <section>
 <h2>Bio events</h2>
-<p>Meetups, talks and conferences, with sign-up dates.</p>
-<a href="webcal://caritas.lachlan.photo/events.ics">Apple or Outlook: events</a>
-<a href="https://calendar.google.com/calendar/r?cid=webcal://caritas.lachlan.photo/events.ics">Google: events</a>
+<p>Meetups, talks, courses and conferences, with a separate entry for the last day to sign up.</p>
+<a href="webcal://caritas.lachlan.photo/events.ics">Add events to Apple Calendar or Outlook</a>
+<a href="https://calendar.google.com/calendar/r?cid=webcal://caritas.lachlan.photo/events.ics">Add events to Google Calendar</a>
 <code>https://caritas.lachlan.photo/events.ics</code>
 </section>
 <section>
-<h2>All upcoming events</h2>
-<p>Check the event page before you go, because details can change.</p>
+<h2>Upcoming events</h2>
+<p>We collect these from the organisers' own pages every other day. Check the event page before you sign up, since dates and prices can change.</p>
 <ol id="events">
 <li data-last="2027-01-08">
-<h3><time datetime="2027-01-08">Fri 8 Jan 2027</time>: Fredagskaffe</h3>
-<p>Oslo Science Park&#x27;s First Friday Coffee is a short morning meetup with talks from companies based there, plus free coffee and cinnamon rolls, at Parken Bakeri, Forskningsparken, Fri 8 Jan 8:30–9</p>
-<a href="https://www.forskningsparken.no/en/event/first-friday-coffee" aria-label="Event page: Fredagskaffe">Event page</a>
+<h3>First Friday Coffee at Oslo Science Park</h3>
+<p class="when"><time datetime="2027-01-08">Fri 8 Jan 2027</time></p>
+<p>Companies based in the park give short talks, and there is free coffee and cinnamon rolls. It is on Fri 8 Jan 8:30–9 at Parken Bakeri, Forskningsparken.</p>
+<a href="https://www.forskningsparken.no/en/event/first-friday-coffee" aria-label="Event page: First Friday Coffee at Oslo Science Park">Event page</a>
 </li>
 <li data-last="2027-01-12">
-<h3><time datetime="2027-01-12">Tue 12 Jan 2027</time>: Traumer</h3>
-<p>Mental Health and Human Rights Info is launching a training manual for helpers on supporting male survivors of sexual violence in war, with a panel and a chance to meet people from humanitarian and mental health organisations, at Domus Bibliotheca in central Oslo (also streamed), Tue 12 Jan 14–16, free and open to all, sign up in advance</p>
-<a href="https://www.uio.no/english/research/domus-bibliotheca/events/2027/supporting-male-survivors-of-sexual-violence" aria-label="Event page: Traumer">Event page</a>
+<h3>Supporting male survivors of sexual violence in war</h3>
+<p class="when"><time datetime="2027-01-12">Tue 12 Jan 2027</time></p>
+<p>Mental Health and Human Rights Info presents a new training manual for helpers, followed by a panel. It is on Tue 12 Jan 14–16 at Domus Bibliotheca in central Oslo (also streamed). It is free and open to all. Sign up in advance.</p>
+<a href="https://www.uio.no/english/research/domus-bibliotheca/events/2027/supporting-male-survivors-of-sexual-violence" aria-label="Event page: Supporting male survivors of sexual violence in war">Event page</a>
 </li>
 <li data-last="2027-01-12">
-<h3><time datetime="2027-01-12">Tue 12 Jan 2027</time>: Farmasi</h3>
-<p>Sign up by <time datetime="2027-01-06">Wed 6 Jan 2027</time></p>
-<p>The Norwegian Pharmaceutical Society (NFS) is holding its New Year meeting, an evening on ethics in pharmacy with food and cake and a chance to meet pharmacists, open to non-members, at DNT Sørenga in Oslo, Tue 12 Jan from 19:00, in Norwegian, NOK 300 (NFS members free), limited places, sign up by 6 Jan</p>
-<a href="https://www.nfs.no/kurs-aktiviteter/nfs-nyarsmote-2027/" aria-label="Event page: Farmasi">Event page</a>
+<h3>New Year meeting for pharmacists</h3>
+<p class="when"><time datetime="2027-01-12">Tue 12 Jan 2027</time></p>
+<p>The Norwegian Pharmaceutical Society (NFS) holds an evening on ethics in pharmacy, with food and cake. It is on Tue 12 Jan from 19:00 at DNT Sørenga in Oslo, in Norwegian. NFS members come for free and others pay NOK 300. Places are limited. Sign up by 6 Jan.</p>
+<a href="https://www.nfs.no/kurs-aktiviteter/nfs-nyarsmote-2027/" aria-label="Event page: New Year meeting for pharmacists">Event page</a>
 </li>
 <li data-last="2027-01-14">
-<h3><time datetime="2027-01-14">Thu 14 Jan 2027</time>: Kreftkonferanse</h3>
-<p>Oslo Cancer Cluster and Bristol Myers Squibb are hosting Cancer Crosslinks 2027, a full-day conference on cancer innovation (clinical AI, real-world evidence, radiopharmaceuticals) with people from pharma, hospitals and research, good for networking, at Oslo Cancer Cluster Innovation Park (Ullern), Thu 14 Jan 9–16:30, in English, open to everyone, register in advance, price not stated</p>
-<a href="https://oslocancercluster.no/events/cancer-crosslinks-2027" aria-label="Event page: Kreftkonferanse">Event page</a>
+<h3>Cancer Crosslinks 2027</h3>
+<p class="when"><time datetime="2027-01-14">Thu 14 Jan 2027</time></p>
+<p>Oslo Cancer Cluster and Bristol Myers Squibb hold a full-day conference for people from hospitals, research and pharma. The topics are cancer innovation, clinical AI, real-world evidence and radiopharmaceuticals. It is on Thu 14 Jan 9–16:30 at Oslo Cancer Cluster Innovation Park in Ullern, and the talks are in English. Anyone can come. The organiser has not stated a price. Register in advance.</p>
+<a href="https://oslocancercluster.no/events/cancer-crosslinks-2027" aria-label="Event page: Cancer Crosslinks 2027">Event page</a>
 </li>
 <li data-last="2027-01-18">
-<h3><time datetime="2027-01-18">Mon 18 Jan 2027</time>: Skriving</h3>
-<p>UiO Library&#x27;s free Life Science Writing Club (Shut Up &amp; Write) is back for researchers, PhD candidates and postdocs in the life sciences, with a light meal and a chance to meet people from other fields, at the Life Science Building in Gaustad, Mon 18 Jan 16–19:30, no sign-up needed (limited places)</p>
-<a href="https://www.ub.uio.no/english/courses-guidance/courses/life-science-writing-club/2027/lswc-2027-01-18.html" aria-label="Event page: Skriving">Event page</a>
+<h3>Life Science Writing Club, January</h3>
+<p class="when"><time datetime="2027-01-18">Mon 18 Jan 2027</time></p>
+<p>UiO Library invites researchers, PhD candidates and postdocs in the life sciences to write together (Shut Up &amp; Write), with a light meal. It is on Mon 18 Jan 16–19:30 at the Life Science Building in Gaustad. It is free. Places are limited, but there is no sign-up needed.</p>
+<a href="https://www.ub.uio.no/english/courses-guidance/courses/life-science-writing-club/2027/lswc-2027-01-18.html" aria-label="Event page: Life Science Writing Club, January">Event page</a>
 </li>
 <li data-last="2027-01-20">
-<h3><time datetime="2027-01-18">Mon 18 Jan 2027</time>, <time datetime="2027-01-19">Tue 19 Jan 2027</time>, <time datetime="2027-01-20">Wed 20 Jan 2027</time>: Helseokonomi</h3>
-<p>Sign up by <time datetime="2027-01-04">Mon 4 Jan 2027</time></p>
-<p>UiO is running a three-day course in health economics (how Norway decides which medicines and health technologies to fund, decision models, practical exercises), no prior knowledge needed, on UiO premises in Oslo, Mon 18 Jan, Tue 19 Jan and Wed 20 Jan 9–16, NOK 12000, sign up by 4 Jan</p>
-<a href="https://www.med.uio.no/helsam/studier/evu/evu-helseokonomi-og-okonomisk-evaluering/evu-helseokonomi-og-okonomisk-evaluering.html" aria-label="Event page: Helseokonomi">Event page</a>
+<h3>Health economics course</h3>
+<p class="when"><time datetime="2027-01-18">Mon 18 Jan 2027</time>, <time datetime="2027-01-19">Tue 19 Jan 2027</time>, <time datetime="2027-01-20">Wed 20 Jan 2027</time></p>
+<p>UiO teaches how Norway decides which medicines and health technologies to fund, with decision models and exercises. You do not need to know the subject. The dates are Mon 18 Jan, Tue 19 Jan and Wed 20 Jan 9–16 at UiO in Oslo. The price is NOK 12000. Sign up by 4 Jan.</p>
+<a href="https://www.med.uio.no/helsam/studier/evu/evu-helseokonomi-og-okonomisk-evaluering/evu-helseokonomi-og-okonomisk-evaluering.html" aria-label="Event page: Health economics course">Event page</a>
 </li>
 <li data-last="2027-01-19">
-<h3><time datetime="2027-01-19">Tue 19 Jan 2027</time>: Medtech</h3>
-<p>Aleap, the health startup incubator, is running a breakfast seminar on speeding up medical device development, at Oslo Science Park (Forskningsparken), Tue 19 Jan 8:30–10:45, sign up in advance, price not stated</p>
-<a href="https://forms.cloud.microsoft/pages/responsepage.aspx?id=bW-QB8MWA0uOerfBM9mz4v0tnXkyKfdOg_V81mQVGpxUQzNSUEtFUkhNOUw3MFlTU0RYRDFHSkhaTi4u" aria-label="Event page: Medtech">Event page</a>
+<h3>Speeding up medical device development</h3>
+<p class="when"><time datetime="2027-01-19">Tue 19 Jan 2027</time></p>
+<p>The health startup incubator Aleap holds a breakfast seminar on Tue 19 Jan 8:30–10:45 at Oslo Science Park (Forskningsparken). The organiser has not stated a price. Sign up in advance.</p>
+<a href="https://forms.cloud.microsoft/pages/responsepage.aspx?id=bW-QB8MWA0uOerfBM9mz4v0tnXkyKfdOg_V81mQVGpxUQzNSUEtFUkhNOUw3MFlTU0RYRDFHSkhaTi4u" aria-label="Event page: Speeding up medical device development">Event page</a>
 </li>
 <li data-last="2027-01-19">
-<h3><time datetime="2027-01-19">Tue 19 Jan 2027</time>: Helseforskning</h3>
-<p>Sign up by <time datetime="2027-01-15">Fri 15 Jan 2027</time></p>
-<p>The Research Council of Norway is hosting a breakfast seminar on ten years of Norwegian health research and innovation (does the research match the disease burden, and how are patients involved), with speakers from the Ministry of Health, FHI and NIFU, at Forskningsrådet, Drammensveien 288 in Oslo (also streamed), Tue 19 Jan 9–10, breakfast from 8:30, in Norwegian, sign up by 15 Jan, price not stated</p>
-<a href="https://www.forskningsradet.no/arrangementer/2026/vet-nok-a-prioritere-riktig-helseomsorg21-monitoren-10-ar/" aria-label="Event page: Helseforskning">Event page</a>
+<h3>Ten years of Norwegian health research</h3>
+<p class="when"><time datetime="2027-01-19">Tue 19 Jan 2027</time></p>
+<p>The Research Council of Norway asks if the research matches the disease burden, and how patients are involved. Speakers come from the Ministry of Health, FHI and NIFU. It is on Tue 19 Jan 9–10 at Forskningsrådet, Drammensveien 288 in Oslo (also streamed), in Norwegian, with breakfast from 8:30. The organiser has not stated a price. Sign up by 15 Jan.</p>
+<a href="https://www.forskningsradet.no/arrangementer/2026/vet-nok-a-prioritere-riktig-helseomsorg21-monitoren-10-ar/" aria-label="Event page: Ten years of Norwegian health research">Event page</a>
 </li>
 <li data-last="2027-01-26">
-<h3><time datetime="2027-01-19">Tue 19 Jan 2027</time>, <time datetime="2027-01-26">Tue 26 Jan 2027</time>: Osteoporose</h3>
-<p>Sign up by <time datetime="2027-01-05">Tue 5 Jan 2027</time></p>
-<p>Diakonhjemmet hospital is running a two-day course on osteoporosis (diagnosis, risk factors, treatment) for GPs, nurses, physiotherapists and occupational therapists, at Diakonhjemmet Sykehus in Oslo, Tue 19 Jan and Tue 26 Jan 8:30–15:30, in Norwegian, free (bring your own lunch), sign up by 5 Jan</p>
-<a href="https://www.kompetansebroen.no/kurs/gratis-osteoporosekurs-for-fastleger-og-annet-helsepersonell" aria-label="Event page: Osteoporose">Event page</a>
+<h3>Osteoporosis course</h3>
+<p class="when"><time datetime="2027-01-19">Tue 19 Jan 2027</time>, <time datetime="2027-01-26">Tue 26 Jan 2027</time></p>
+<p>Diakonhjemmet hospital teaches diagnosis, risk factors and treatment to GPs, nurses, physiotherapists and occupational therapists. The dates are Tue 19 Jan and Tue 26 Jan 8:30–15:30 at Diakonhjemmet Sykehus in Oslo, in Norwegian. It is free, but bring your own lunch. Sign up by 5 Jan.</p>
+<a href="https://www.kompetansebroen.no/kurs/gratis-osteoporosekurs-for-fastleger-og-annet-helsepersonell" aria-label="Event page: Osteoporosis course">Event page</a>
 </li>
 <li data-last="2027-01-20">
-<h3><time datetime="2027-01-20">Wed 20 Jan 2027</time>: Persontilpasset</h3>
-<p>UiO is hosting a free evening of talks on why medicines work differently from person to person (personalised dosing, drug testing on mini-organs, gene therapy for brain disease), at Domus Bibliotheca in central Oslo, Wed 20 Jan 18–19:30, in Norwegian, open to all, sign up in advance</p>
-<a href="https://www.uio.no/forskning/scene-domus-bibliotheca/arrangementer/2027/medisinen.html" aria-label="Event page: Persontilpasset">Event page</a>
+<h3>Why medicines work differently from person to person</h3>
+<p class="when"><time datetime="2027-01-20">Wed 20 Jan 2027</time></p>
+<p>UiO holds an evening of talks on personalised dosing, drug testing on mini-organs and gene therapy for brain disease. It is on Wed 20 Jan 18–19:30 at Domus Bibliotheca in central Oslo, in Norwegian. It is free and open to all. Sign up in advance.</p>
+<a href="https://www.uio.no/forskning/scene-domus-bibliotheca/arrangementer/2027/medisinen.html" aria-label="Event page: Why medicines work differently from person to person">Event page</a>
 </li>
 <li data-last="2027-01-22">
-<h3><time datetime="2027-01-21">Thu 21 Jan 2027</time>, <time datetime="2027-01-22">Fri 22 Jan 2027</time>: Nakkesmerter</h3>
-<p>Sign up by <time datetime="2027-01-17">Sun 17 Jan 2027</time></p>
-<p>Volvat Nimi is holding a two-day conference on neck pain, headache, dizziness and recovery after trauma, for health personnel (doctors, physiotherapists, chiropractors and others), at Meet Ullevaal in Oslo (also streamed), Thu 21 Jan and Fri 22 Jan, NOK 5950, sign up by 17 Jan</p>
-<a href="https://www.nimi.no/tjenester/kurs/nakke2027/" aria-label="Event page: Nakkesmerter">Event page</a>
+<h3>Neck pain conference</h3>
+<p class="when"><time datetime="2027-01-21">Thu 21 Jan 2027</time>, <time datetime="2027-01-22">Fri 22 Jan 2027</time></p>
+<p>Volvat Nimi holds two days on neck pain, headache, dizziness and recovery after trauma. It is for doctors, physiotherapists, chiropractors and other health personnel. The dates are Thu 21 Jan and Fri 22 Jan at Meet Ullevaal in Oslo (also streamed). The price is NOK 5950. Sign up by 17 Jan.</p>
+<a href="https://www.nimi.no/tjenester/kurs/nakke2027/" aria-label="Event page: Neck pain conference">Event page</a>
 </li>
 <li data-last="2027-01-23">
-<h3><time datetime="2027-01-23">Sat 23 Jan 2027</time>: Buildathon</h3>
-<p>Leyr and Lovable are running a small health-tech buildathon in Oslo on building a better booking page for clinics, aimed at GPs, physios, chiropractors and clinic staff but also open to healthcare builders, no coding needed (bring a laptop), Sat 23 Jan 10–13 with brunch, free, sign up in advance (the host approves each sign-up and emails the address)</p>
-<a href="https://luma.com/iiq1de46" aria-label="Event page: Buildathon">Event page</a>
+<h3>Leyr x Lovable Buildathon</h3>
+<p class="when"><time datetime="2027-01-23">Sat 23 Jan 2027</time></p>
+<p>At this small event you build a better booking page for clinics, and you do not need to code. It is mainly for GPs, physios, chiropractors and clinic staff, but healthcare builders can also join. It is on Sat 23 Jan 10–13 in Oslo, with brunch. It is free. Bring a laptop. The host approves each person and emails the address. Sign up in advance.</p>
+<a href="https://luma.com/iiq1de46" aria-label="Event page: Leyr x Lovable Buildathon">Event page</a>
 </li>
 <li data-last="2027-01-30">
-<h3><time datetime="2027-01-28">Thu 28 Jan 2027</time>, <time datetime="2027-01-29">Fri 29 Jan 2027</time>, <time datetime="2027-01-30">Sat 30 Jan 2027</time>: Mentalisering</h3>
-<p>Institutt for mentalisering is running an introductory course in mentalization-based therapy (MBT) for people who work in mental health care, at Holbergs Terrasse in Oslo, Thu 28 Jan, Fri 29 Jan and Sat 30 Jan, NOK 8250 from January with lunch (NOK 7500 before that), 60 places, sign up in advance</p>
-<a href="https://www.mentalisering.no/vare-kurs-/introduksjonskurs-i-mentalisering-og-mentaliseringsbasert-terapi-mbt" aria-label="Event page: Mentalisering">Event page</a>
+<h3>Introduction to mentalization-based therapy (MBT)</h3>
+<p class="when"><time datetime="2027-01-28">Thu 28 Jan 2027</time>, <time datetime="2027-01-29">Fri 29 Jan 2027</time>, <time datetime="2027-01-30">Sat 30 Jan 2027</time></p>
+<p>Institutt for mentalisering runs a three-day course for people who work in mental health care. The dates are Thu 28 Jan, Fri 29 Jan and Sat 30 Jan at Holbergs Terrasse in Oslo. The price is NOK 8250 with lunch, or NOK 7500 if you sign up before January. There are 60 places. Sign up in advance.</p>
+<a href="https://www.mentalisering.no/vare-kurs-/introduksjonskurs-i-mentalisering-og-mentaliseringsbasert-terapi-mbt" aria-label="Event page: Introduction to mentalization-based therapy (MBT)">Event page</a>
 </li>
 <li data-last="2027-02-02">
-<h3><time datetime="2027-02-01">Mon 1 Feb 2027</time>, <time datetime="2027-02-02">Tue 2 Feb 2027</time>: Publisering</h3>
-<p>UiO and Oslo University Hospital are running a two-day course on scientific writing in medicine, with teachers from the New England Journal of Medicine and Annals of Internal Medicine and feedback on your own abstract, at Legenes hus in Oslo, Mon 1 Feb and Tue 2 Feb 8:30–16, in English, NOK 7300 with lunch, limited places, sign up in advance</p>
-<a href="https://www.med.uio.no/helsam/english/research/groups/clinical-effectiveness/events/2025/course-medical-publishing.html" aria-label="Event page: Publisering">Event page</a>
+<h3>Scientific writing in medicine</h3>
+<p class="when"><time datetime="2027-02-01">Mon 1 Feb 2027</time>, <time datetime="2027-02-02">Tue 2 Feb 2027</time></p>
+<p>UiO and Oslo University Hospital run a two-day course where you get feedback on your own abstract. The teachers come from the New England Journal of Medicine and Annals of Internal Medicine. The dates are Mon 1 Feb and Tue 2 Feb 8:30–16 at Legenes hus in Oslo, in English. The price is NOK 7300 with lunch, and places are limited. Sign up in advance.</p>
+<a href="https://www.med.uio.no/helsam/english/research/groups/clinical-effectiveness/events/2025/course-medical-publishing.html" aria-label="Event page: Scientific writing in medicine">Event page</a>
 </li>
 <li data-last="2027-02-03">
-<h3><time datetime="2027-02-03">Wed 3 Feb 2027</time>: Helsetjenester</h3>
-<p>Sign up by <time datetime="2027-01-16">Sat 16 Jan 2027</time></p>
-<p>OsloMet and Sunnaas hospital are holding a free full-day conference on the future of health and care services (AI, rehabilitation, emergency care, digital health), with lunch and networking, at Pilestredet 52 in Oslo, Wed 3 Feb 9–16, sign up by 16 Jan</p>
-<a href="https://www.oslomet.no/en/about/events/kick-off-for-the-future-of-health-and-care-services/" aria-label="Event page: Helsetjenester">Event page</a>
+<h3>The future of health and care services</h3>
+<p class="when"><time datetime="2027-02-03">Wed 3 Feb 2027</time></p>
+<p>OsloMet and Sunnaas hospital hold a full-day conference on AI, rehabilitation, emergency care and digital health. It is on Wed 3 Feb 9–16 at Pilestredet 52 in Oslo. It is free, with lunch. Sign up by 16 Jan.</p>
+<a href="https://www.oslomet.no/en/about/events/kick-off-for-the-future-of-health-and-care-services/" aria-label="Event page: The future of health and care services">Event page</a>
 </li>
 <li data-last="2027-02-03">
-<h3><time datetime="2027-02-03">Wed 3 Feb 2027</time>: Sparkforum</h3>
-<p>UiO&#x27;s SPARK Norway is holding its next open evening forum on turning life-science research into products and companies, at Forskningsparken, Wed 3 Feb 17–19, programme to be announced, price not stated</p>
-<a href="https://www.uio.no/english/research/strategic-research-areas/life-science/innovation/spark/events/2027/spark-norway-forum-february.html" aria-label="Event page: Sparkforum">Event page</a>
+<h3>SPARK Norway forum, February</h3>
+<p class="when"><time datetime="2027-02-03">Wed 3 Feb 2027</time></p>
+<p>UiO&#x27;s SPARK Norway holds an open evening on turning life science research into products and companies. It is on Wed 3 Feb 17–19 at Forskningsparken. The programme is not out yet, and the organiser has not stated a price.</p>
+<a href="https://www.uio.no/english/research/strategic-research-areas/life-science/innovation/spark/events/2027/spark-norway-forum-february.html" aria-label="Event page: SPARK Norway forum, February">Event page</a>
 </li>
 <li data-last="2027-02-04">
-<h3><time datetime="2027-02-04">Thu 4 Feb 2027</time>: Kreftfrokost</h3>
-<p>Oslo Cancer Cluster is hosting a breakfast briefing with its newest member companies (life science consulting, on-site DNA analysis, radioligand therapy), open to the wider community, with coffee and networking, at the Innovation Park in Ullern, Thu 4 Feb 9:30–11, register in advance, price not stated</p>
-<a href="https://oslocancercluster.no/events/breakfast-briefing-meet-our-newest-members" aria-label="Event page: Kreftfrokost">Event page</a>
+<h3>Breakfast with Oslo Cancer Cluster&#x27;s newest members</h3>
+<p class="when"><time datetime="2027-02-04">Thu 4 Feb 2027</time></p>
+<p>Three companies present their work in life science consulting, on-site DNA analysis and radioligand therapy. It is on Thu 4 Feb 9:30–11 at the Innovation Park in Ullern, with coffee. You do not have to be a member. The organiser has not stated a price. Register in advance.</p>
+<a href="https://oslocancercluster.no/events/breakfast-briefing-meet-our-newest-members" aria-label="Event page: Breakfast with Oslo Cancer Cluster&#x27;s newest members">Event page</a>
 </li>
 <li data-last="2027-02-05">
-<h3><time datetime="2027-02-04">Thu 4 Feb 2027</time>, <time datetime="2027-02-05">Fri 5 Feb 2027</time>: Saarbehandling</h3>
-<p>The wound-care association NIFS is holding a two-day congress on venous wounds and wounds that need surgery (compression, biopsy, skin grafts, advanced wound care), at Clarion Hotel The Hub in Oslo, Thu 4 Feb and Fri 5 Feb, in Norwegian, NOK 5000 (members from NOK 4000), sign up in advance</p>
-<a href="https://www.nifs-saar.no/oslo-2027" aria-label="Event page: Saarbehandling">Event page</a>
+<h3>NIFS wound care congress</h3>
+<p class="when"><time datetime="2027-02-04">Thu 4 Feb 2027</time>, <time datetime="2027-02-05">Fri 5 Feb 2027</time></p>
+<p>The association covers venous wounds and wounds that need surgery, with compression, biopsy, skin grafts and advanced wound care. The dates are Thu 4 Feb and Fri 5 Feb at Clarion Hotel The Hub in Oslo, in Norwegian. The price is NOK 5000, and from NOK 4000 for members. Sign up in advance.</p>
+<a href="https://www.nifs-saar.no/oslo-2027" aria-label="Event page: NIFS wound care congress">Event page</a>
 </li>
 <li data-last="2027-02-05">
-<h3><time datetime="2027-02-04">Thu 4 Feb 2027</time>, <time datetime="2027-02-05">Fri 5 Feb 2027</time>: Sykehusledelse</h3>
-<p>Sign up by <time datetime="2027-02-04">Thu 4 Feb 2027</time></p>
-<p>The Norwegian Hospital and Health Service Association (NSH) is holding a two-day conference on the future of leadership in health services (change, politics, AI), aimed at health-sector leaders, at Oslo Kongressenter in Oslo, Thu 4 Feb and Fri 5 Feb, mostly in Norwegian, NOK 9500 (members NOK 8500), sign up by 4 Feb</p>
-<a href="https://www.nsh.no/lederkonferansen-2027-fremtidens-ledelse.6752331-375023.html" aria-label="Event page: Sykehusledelse">Event page</a>
+<h3>Lederkonferansen 2027</h3>
+<p class="when"><time datetime="2027-02-04">Thu 4 Feb 2027</time>, <time datetime="2027-02-05">Fri 5 Feb 2027</time></p>
+<p>The Norwegian Hospital and Health Service Association (NSH) holds two days on change, politics and AI for leaders in the health services. The dates are Thu 4 Feb and Fri 5 Feb at Oslo Kongressenter in Oslo, mostly in Norwegian. The price is NOK 9500, or NOK 8500 for members. Sign up by 4 Feb.</p>
+<a href="https://www.nsh.no/lederkonferansen-2027-fremtidens-ledelse.6752331-375023.html" aria-label="Event page: Lederkonferansen 2027">Event page</a>
 </li>
 <li data-last="2027-02-07">
-<h3><time datetime="2027-02-06">Sat 6 Feb 2027</time>, <time datetime="2027-02-07">Sun 7 Feb 2027</time>: Kvinnehelse</h3>
-<p>Kvinnehelsekonferansen is a two-day conference on women&#x27;s health (hormones, menopause, migraine, concussion, exercise) for doctors, physiotherapists and others who treat women, at Thon Hotel Storo in Oslo, Sat 6 Feb and Sun 7 Feb, NOK 5995 for both days or NOK 3495 for one day (cheaper for full-time students), sign up in advance</p>
-<a href="https://www.kongresspartner.no/no/kvinnehelsekonferansen-2027" aria-label="Event page: Kvinnehelse">Event page</a>
+<h3>Kvinnehelsekonferansen</h3>
+<p class="when"><time datetime="2027-02-06">Sat 6 Feb 2027</time>, <time datetime="2027-02-07">Sun 7 Feb 2027</time></p>
+<p>This women&#x27;s health conference covers hormones, menopause, migraine, concussion and exercise. It is for doctors, physiotherapists and others who treat women. The dates are Sat 6 Feb and Sun 7 Feb at Thon Hotel Storo in Oslo. The price is NOK 5995 for both days or NOK 3495 for one, and less for full-time students. Sign up in advance.</p>
+<a href="https://www.kongresspartner.no/no/kvinnehelsekonferansen-2027" aria-label="Event page: Kvinnehelsekonferansen">Event page</a>
 </li>
 <li data-last="2027-02-10">
-<h3><time datetime="2027-02-08">Mon 8 Feb 2027</time>, <time datetime="2027-02-09">Tue 9 Feb 2027</time>, <time datetime="2027-02-10">Wed 10 Feb 2027</time>: Embryomodeller</h3>
-<p>Sign up by <time datetime="2026-12-31">Thu 31 Dec 2026</time></p>
-<p>UiO&#x27;s Hybrid Technology Hub is hosting the SUMO symposium on stem-cell models of early embryo development (keynotes, short talks, posters, round table), at Oslo Science Park (Forskningsparken) in Oslo, Mon 8 Feb, Tue 9 Feb and Wed 10 Feb, starts 13:30 on day one, NOK 2300, limited places, sign up by 31 Dec</p>
-<a href="https://www.med.uio.no/hth/english/news-and-events/events/2027/SUMO-2027/2027-SUMO-Symposium" aria-label="Event page: Embryomodeller">Event page</a>
+<h3>SUMO symposium on embryo models</h3>
+<p class="when"><time datetime="2027-02-08">Mon 8 Feb 2027</time>, <time datetime="2027-02-09">Tue 9 Feb 2027</time>, <time datetime="2027-02-10">Wed 10 Feb 2027</time></p>
+<p>UiO&#x27;s Hybrid Technology Hub holds three days of talks, posters and a round table on stem-cell models of early embryo development. The dates are Mon 8 Feb, Tue 9 Feb and Wed 10 Feb at Oslo Science Park (Forskningsparken) in Oslo, and starts at 13:30 on the first day. The price is NOK 2300, and places are limited. Sign up by 31 Dec.</p>
+<a href="https://www.med.uio.no/hth/english/news-and-events/events/2027/SUMO-2027/2027-SUMO-Symposium" aria-label="Event page: SUMO symposium on embryo models">Event page</a>
 </li>
 <li data-last="2027-02-08">
-<h3><time datetime="2027-02-08">Mon 8 Feb 2027</time>: Skrivetid</h3>
-<p>UiO Library&#x27;s Life Science Writing Club (Shut Up &amp; Write) has its February session for researchers, PhD candidates and postdocs in the life sciences, with a light meal, at the Life Science Building in Gaustad in Oslo, Mon 8 Feb 16–19:30, price not stated, no sign-up needed (first come, first served)</p>
-<a href="https://www.ub.uio.no/english/courses-guidance/courses/life-science-writing-club/2027/lswc-2027-02-08.html" aria-label="Event page: Skrivetid">Event page</a>
+<h3>Life Science Writing Club, February</h3>
+<p class="when"><time datetime="2027-02-08">Mon 8 Feb 2027</time></p>
+<p>UiO Library invites researchers, PhD candidates and postdocs in the life sciences to write together (Shut Up &amp; Write), with a light meal. It is on Mon 8 Feb 16–19:30 at the Life Science Building in Gaustad in Oslo. The organiser has not stated a price. There is no sign-up needed, so come early to get a place.</p>
+<a href="https://www.ub.uio.no/english/courses-guidance/courses/life-science-writing-club/2027/lswc-2027-02-08.html" aria-label="Event page: Life Science Writing Club, February">Event page</a>
 </li>
 <li data-last="2027-02-10">
-<h3><time datetime="2027-02-09">Tue 9 Feb 2027</time>, <time datetime="2027-02-10">Wed 10 Feb 2027</time>: Livsvitenskapskonferanse</h3>
-<p>Norway Life Science 2027 is a free two-day conference with people from research, pharma, hospitals and government, good for networking, at Meet Ullevaal in Oslo, Tue 9 Feb and Wed 10 Feb, register in advance</p>
-<a href="https://www.uio.no/english/research/strategic-research-areas/life-science/norway-life-science-conference/" aria-label="Event page: Livsvitenskapskonferanse">Event page</a>
+<h3>Norway Life Science 2027</h3>
+<p class="when"><time datetime="2027-02-09">Tue 9 Feb 2027</time>, <time datetime="2027-02-10">Wed 10 Feb 2027</time></p>
+<p>This is a two-day conference for people from research, pharma, hospitals and government. The dates are Tue 9 Feb and Wed 10 Feb at Meet Ullevaal in Oslo. It is free. Register in advance.</p>
+<a href="https://www.uio.no/english/research/strategic-research-areas/life-science/norway-life-science-conference/" aria-label="Event page: Norway Life Science 2027">Event page</a>
 </li>
 <li data-last="2027-02-11">
-<h3><time datetime="2027-02-09">Tue 9 Feb 2027</time>, <time datetime="2027-02-10">Wed 10 Feb 2027</time>, <time datetime="2027-02-11">Thu 11 Feb 2027</time>: Simulering</h3>
-<p>Oslo University Hospital is running Train-the-Trainer, a three-day basic course for health personnel who want to lead simulation training (you practise the facilitator role yourself), 12–24 places, at Oslo University Hospital in Oslo, Tue 9 Feb, Wed 10 Feb and Thu 11 Feb 8–16, price not stated, sign up in advance by email</p>
-<a href="https://www.oslo-universitetssykehus.no/fag-og-forskning/nasjonale-og-regionale-tjenester/koordinerende-enhet-for-medisinsk-simulering-i-helse-sor-ost-regsim-sor-ost/train-the-trainer-i-helsefaglig-simulering-9-februar27/" aria-label="Event page: Simulering">Event page</a>
+<h3>Train-the-Trainer in simulation, February</h3>
+<p class="when"><time datetime="2027-02-09">Tue 9 Feb 2027</time>, <time datetime="2027-02-10">Wed 10 Feb 2027</time>, <time datetime="2027-02-11">Thu 11 Feb 2027</time></p>
+<p>Oslo University Hospital runs a three-day basic course for health personnel who want to lead simulation training, and you practise the facilitator role yourself. The dates are Tue 9 Feb, Wed 10 Feb and Thu 11 Feb 8–16 at Oslo University Hospital in Oslo, with 12–24 places. The organiser has not stated a price. Sign up in advance by email.</p>
+<a href="https://www.oslo-universitetssykehus.no/fag-og-forskning/nasjonale-og-regionale-tjenester/koordinerende-enhet-for-medisinsk-simulering-i-helse-sor-ost-regsim-sor-ost/train-the-trainer-i-helsefaglig-simulering-9-februar27/" aria-label="Event page: Train-the-Trainer in simulation, February">Event page</a>
 </li>
 <li data-last="2027-02-10">
-<h3><time datetime="2027-02-10">Wed 10 Feb 2027</time>: Bioteknologidagen</h3>
-<p>The Norwegian Biotechnology Advisory Board is hosting Bioteknologidagen, a free evening on stem cells, gene-edited plants and AI-designed viruses, at Domus Bibliotheca in central Oslo (also streamed), Wed 10 Feb 17–18:30, in Norwegian, open to all, sign up in advance</p>
+<h3>Bioteknologidagen</h3>
+<p class="when"><time datetime="2027-02-10">Wed 10 Feb 2027</time></p>
+<p>The Norwegian Biotechnology Advisory Board holds an evening on stem cells, gene-edited plants and AI-designed viruses. It is on Wed 10 Feb 17–18:30 at Domus Bibliotheca in central Oslo (also streamed), in Norwegian. It is free and open to all. Sign up in advance.</p>
 <a href="https://www.uio.no/forskning/scene-domus-bibliotheca/arrangementer/2027/bioteknologi-2027.html" aria-label="Event page: Bioteknologidagen">Event page</a>
 </li>
 <li data-last="2027-02-12">
-<h3><time datetime="2027-02-11">Thu 11 Feb 2027</time>, <time datetime="2027-02-12">Fri 12 Feb 2027</time>: Allmennsykepleie</h3>
-<p>Sign up by <time datetime="2027-01-07">Thu 7 Jan 2027</time></p>
-<p>The Norwegian Nurses Organisation&#x27;s group for advanced general nursing is holding a two-day conference (new nursing roles, task sharing, geriatrics, use of many medicines), for nurses, leaders, educators and researchers, at Quality Hotel Hasle Linie in Oslo, Thu 11 Feb and Fri 12 Feb, NOK 6442 for non-members with lunch (one day NOK 5162), sign up by 7 Jan</p>
-<a href="https://www.nsf.no/fg/allmennsykepleierne-nsf/nyheter/nasjonal-konferanse-2027" aria-label="Event page: Allmennsykepleie">Event page</a>
+<h3>National conference on advanced general nursing</h3>
+<p class="when"><time datetime="2027-02-11">Thu 11 Feb 2027</time>, <time datetime="2027-02-12">Fri 12 Feb 2027</time></p>
+<p>The Norwegian Nurses Organisation&#x27;s group for the field covers new nursing roles, task sharing, geriatrics and patients who use many medicines. It is for nurses, leaders, educators and researchers. The dates are Thu 11 Feb and Fri 12 Feb at Quality Hotel Hasle Linie in Oslo. Non-members pay NOK 6442 with lunch, or NOK 5162 for one day. Sign up by 7 Jan.</p>
+<a href="https://www.nsf.no/fg/allmennsykepleierne-nsf/nyheter/nasjonal-konferanse-2027" aria-label="Event page: National conference on advanced general nursing">Event page</a>
 </li>
 <li data-last="2027-02-12">
-<h3><time datetime="2027-02-11">Thu 11 Feb 2027</time>, <time datetime="2027-02-12">Fri 12 Feb 2027</time>: Barnemedisin<span class=pick>Top pick</span></h3>
-<p>Sign up by <time datetime="2027-01-10">Sun 10 Jan 2027</time></p>
-<p>Nordic PharmaTrain, the Medicines for Children Network and the hospital pharmacies are holding a two-day seminar on medicines for children (patient safety, new ways to make age-appropriate medicines), with an optional tour of the new Life Science Building, at Oslo Science Park (Forskningsparken) in Oslo, Thu 11 Feb and Fri 12 Feb, in English, price not stated (optional meal package NOK 1000), sign up by 10 Jan</p>
-<a href="https://www.uu.se/en/department/medicinal-chemistry/faculty-of-pharmacy/nordicpharmatrain/events/archive/2027-02-11-seminar-medicines-for-children---challenges-and-opportunities" aria-label="Event page: Barnemedisin">Event page</a>
+<h3>Medicines for children<span class=pick>Top pick</span></h3>
+<p class="when"><time datetime="2027-02-11">Thu 11 Feb 2027</time>, <time datetime="2027-02-12">Fri 12 Feb 2027</time></p>
+<p>Nordic PharmaTrain, the Medicines for Children Network and the hospital pharmacies hold a two-day seminar on patient safety and new ways to make medicines that suit a child&#x27;s age. The dates are Thu 11 Feb and Fri 12 Feb at Oslo Science Park (Forskningsparken) in Oslo, in English. You can also join a tour of the new Life Science Building. The organiser has not stated a price, but an optional meal package costs NOK 1000. Sign up by 10 Jan.</p>
+<a href="https://www.uu.se/en/department/medicinal-chemistry/faculty-of-pharmacy/nordicpharmatrain/events/archive/2027-02-11-seminar-medicines-for-children---challenges-and-opportunities" aria-label="Event page: Medicines for children">Event page</a>
 </li>
 <li data-last="2027-02-16">
-<h3><time datetime="2027-02-15">Mon 15 Feb 2027</time>, <time datetime="2027-02-16">Tue 16 Feb 2027</time>: Organchip<span class=pick>Top pick</span></h3>
-<p>Sign up by <time datetime="2026-12-31">Thu 31 Dec 2026</time></p>
-<p>UiO&#x27;s Hybrid Technology Hub is hosting NOR-MPS, a two-day symposium on organoids and organ-on-chip systems that brings academia and industry together (keynotes, AI and technology sessions, posters), at Oslo Science Park (Forskningsparken) in Oslo, Mon 15 Feb and Tue 16 Feb 9–18, NOK 2000, limited places, sign up by 31 Dec</p>
-<a href="https://www.med.uio.no/hth/english/news-and-events/events/2027/nor-mps-2027/2027_NOR_MPS_conference" aria-label="Event page: Organchip">Event page</a>
+<h3>NOR-MPS symposium on organoids and organ-on-chip<span class=pick>Top pick</span></h3>
+<p class="when"><time datetime="2027-02-15">Mon 15 Feb 2027</time>, <time datetime="2027-02-16">Tue 16 Feb 2027</time></p>
+<p>UiO&#x27;s Hybrid Technology Hub gathers academia and industry for two days of keynotes, posters, and sessions on AI and technology. The dates are Mon 15 Feb and Tue 16 Feb 9–18 at Oslo Science Park (Forskningsparken) in Oslo. The price is NOK 2000, and places are limited. Sign up by 31 Dec.</p>
+<a href="https://www.med.uio.no/hth/english/news-and-events/events/2027/nor-mps-2027/2027_NOR_MPS_conference" aria-label="Event page: NOR-MPS symposium on organoids and organ-on-chip">Event page</a>
 </li>
 <li data-last="2027-02-17">
-<h3><time datetime="2027-02-16">Tue 16 Feb 2027</time>, <time datetime="2027-02-17">Wed 17 Feb 2027</time>: Pasientkommunikasjon</h3>
-<p>Sign up by <time datetime="2027-02-08">Mon 8 Feb 2027</time></p>
-<p>Diakonhjemmet hospital is running a two-day course in clinical communication for health personnel with direct patient contact (better patient conversations, theory and skills practice), at Diakonhjemmet Sykehus in Oslo, Tue 16 Feb and Wed 17 Feb 9–16, NOK 2800 with lunch, sign up by 8 Feb</p>
-<a href="https://www.kompetansebroen.no/kurs/tverrfaglig-kurs-i-klinisk-kommunikasjon-2" aria-label="Event page: Pasientkommunikasjon">Event page</a>
+<h3>Clinical communication</h3>
+<p class="when"><time datetime="2027-02-16">Tue 16 Feb 2027</time>, <time datetime="2027-02-17">Wed 17 Feb 2027</time></p>
+<p>Diakonhjemmet hospital runs a two-day course on better conversations with patients, with theory and practice. It is for health personnel who meet patients. The dates are Tue 16 Feb and Wed 17 Feb 9–16 at Diakonhjemmet Sykehus in Oslo. The price is NOK 2800 with lunch. Sign up by 8 Feb.</p>
+<a href="https://www.kompetansebroen.no/kurs/tverrfaglig-kurs-i-klinisk-kommunikasjon-2" aria-label="Event page: Clinical communication">Event page</a>
 </li>
 <li data-last="2027-02-17">
-<h3><time datetime="2027-02-16">Tue 16 Feb 2027</time>, <time datetime="2027-02-17">Wed 17 Feb 2027</time>: Personsentrert</h3>
-<p>Sign up by <time datetime="2027-01-06">Wed 6 Jan 2027</time></p>
-<p>The Norwegian National Centre for Ageing and Health is running a two-day course that trains people to teach the VIPS practice model, a method for person-centred care in municipal health services, in Oslo (venue not stated), Tue 16 Feb and Wed 17 Feb 8:30–15:30, NOK 4800, sign up by 6 Jan</p>
-<a href="https://butikk.aldringoghelse.no/vaar-2027/vpm-vips-praksismodell-kursholderkurs" aria-label="Event page: Personsentrert">Event page</a>
+<h3>Learn to teach the VIPS practice model</h3>
+<p class="when"><time datetime="2027-02-16">Tue 16 Feb 2027</time>, <time datetime="2027-02-17">Wed 17 Feb 2027</time></p>
+<p>The Norwegian National Centre for Ageing and Health trains course leaders in this method for person-centred care in municipal health services. The dates are Tue 16 Feb and Wed 17 Feb 8:30–15:30 in Oslo, but the venue is not stated. The price is NOK 4800. Sign up by 6 Jan.</p>
+<a href="https://butikk.aldringoghelse.no/vaar-2027/vpm-vips-praksismodell-kursholderkurs" aria-label="Event page: Learn to teach the VIPS practice model">Event page</a>
 </li>
 <li data-last="2027-02-16">
-<h3><time datetime="2027-02-16">Tue 16 Feb 2027</time>: Tysklandsmarked</h3>
-<p>Norway Health Tech and Forvis Mazars are running a workshop on Germany&#x27;s 2027 healthcare reforms and what they mean for Norwegian medtech and health-tech companies, with a networking lunch, at Health2B, Oslo Science Park in Oslo, Tue 16 Feb 8:30–13, price not stated, sign up in advance</p>
-<a href="https://www.norwayhealthtech.com/events/germany-s-healthcare-market-in-2027-germany-is-rewriting-the-rules-be-ready-to-play" aria-label="Event page: Tysklandsmarked">Event page</a>
+<h3>Germany&#x27;s healthcare market in 2027</h3>
+<p class="when"><time datetime="2027-02-16">Tue 16 Feb 2027</time></p>
+<p>Norway Health Tech and Forvis Mazars hold a workshop on what the German healthcare reforms mean for Norwegian medtech and health-tech companies. It is on Tue 16 Feb 8:30–13 at Health2B, Oslo Science Park in Oslo, with lunch. The organiser has not stated a price. Sign up in advance.</p>
+<a href="https://www.norwayhealthtech.com/events/germany-s-healthcare-market-in-2027-germany-is-rewriting-the-rules-be-ready-to-play" aria-label="Event page: Germany&#x27;s healthcare market in 2027">Event page</a>
 </li>
 <li data-last="2027-02-17">
-<h3><time datetime="2027-02-17">Wed 17 Feb 2027</time>: Eldrehelse</h3>
-<p>Sign up by <time datetime="2027-02-10">Wed 10 Feb 2027</time></p>
-<p>Møteplass Oslo is an evening course on frailty in older people (clinical frailty scale, fracture risk, osteoporosis treatment), for doctors and health workers of all professions in hospitals and the municipality, at Ullevål hospital in Oslo, Wed 17 Feb 16:30–20, free with food, sign up by 10 Feb</p>
-<a href="https://www.kompetansebroen.no/kurs/gratis-kurs-moteplass-oslo-eldre-med-skropelighet-klinisk-skropelighetsskala-cfs-frax-og-zoledronsyrepoliklinikk-zol-pol-i-oslo" aria-label="Event page: Eldrehelse">Event page</a>
+<h3>Møteplass Oslo on frailty in older people</h3>
+<p class="when"><time datetime="2027-02-17">Wed 17 Feb 2027</time></p>
+<p>This evening course covers the clinical frailty scale, fracture risk and osteoporosis treatment. It is for doctors and other health workers in hospitals and the municipality. It is on Wed 17 Feb 16:30–20 at Ullevål hospital in Oslo. It is free, with food. Sign up by 10 Feb.</p>
+<a href="https://www.kompetansebroen.no/kurs/gratis-kurs-moteplass-oslo-eldre-med-skropelighet-klinisk-skropelighetsskala-cfs-frax-og-zoledronsyrepoliklinikk-zol-pol-i-oslo" aria-label="Event page: Møteplass Oslo on frailty in older people">Event page</a>
 </li>
 <li data-last="2027-02-17">
-<h3><time datetime="2027-02-17">Wed 17 Feb 2027</time>: Organoidkurs</h3>
-<p>Sign up by <time datetime="2026-12-31">Thu 31 Dec 2026</time></p>
-<p>UiO&#x27;s Hybrid Technology Hub is running a hands-on lab workshop for researchers, students and lab professionals (organ-on-chip platform, 3D organoid culture, automation and imaging), at Domus Medica in Oslo, Wed 17 Feb 9–14, max 30 places, price not stated, sign up by 31 Dec</p>
-<a href="https://www.med.uio.no/hth/english/news-and-events/events/2027/nor-mps-2027/2027_NOR_MPS_workshop" aria-label="Event page: Organoidkurs">Event page</a>
+<h3>NOR-MPS lab workshop</h3>
+<p class="when"><time datetime="2027-02-17">Wed 17 Feb 2027</time></p>
+<p>Researchers, students and lab professionals try an organ-on-chip platform, 3D organoid culture, automation and imaging at UiO&#x27;s Hybrid Technology Hub. It is on Wed 17 Feb 9–14 at Domus Medica in Oslo, with at most 30 places. The organiser has not stated a price. Sign up by 31 Dec.</p>
+<a href="https://www.med.uio.no/hth/english/news-and-events/events/2027/nor-mps-2027/2027_NOR_MPS_workshop" aria-label="Event page: NOR-MPS lab workshop">Event page</a>
 </li>
 <li data-last="2027-02-18">
-<h3><time datetime="2027-02-17">Wed 17 Feb 2027</time>, <time datetime="2027-02-18">Thu 18 Feb 2027</time>: Sykepleieteknologi</h3>
-<p>The Norwegian Nurses Organisation (NSF) is holding a two-day e-health conference on how technology changes nursing and health services, open to non-members, at Thon Hotel Storo in Oslo, Wed 17 Feb and Thu 18 Feb, NOK 2800 (NSF members NOK 800) plus NOK 1910 for the hotel day package, sign up in advance</p>
-<a href="https://www.nsf.no/fg/e-helse-nsf/nyheter/na-kan-du-melde-deg-pa-nsfs-e-helsekonferanse-2027" aria-label="Event page: Sykepleieteknologi">Event page</a>
+<h3>National e-health conference for nurses</h3>
+<p class="when"><time datetime="2027-02-17">Wed 17 Feb 2027</time>, <time datetime="2027-02-18">Thu 18 Feb 2027</time></p>
+<p>The Norwegian Nurses Organisation (NSF) covers how technology changes nursing and health services. The dates are Wed 17 Feb and Thu 18 Feb at Thon Hotel Storo in Oslo. Non-members can come and pay NOK 2800, and NSF members pay NOK 800. The hotel day package is NOK 1910 on top. Sign up in advance.</p>
+<a href="https://www.nsf.no/fg/e-helse-nsf/nyheter/na-kan-du-melde-deg-pa-nsfs-e-helsekonferanse-2027" aria-label="Event page: National e-health conference for nurses">Event page</a>
 </li>
 <li data-last="2027-02-17">
-<h3><time datetime="2027-02-17">Wed 17 Feb 2027</time>: Verdighet</h3>
-<p>UiO&#x27;s Department of Psychology is hosting an open lecture by a doctor and clinical psychologist on humiliation, dignity and peace, based on five decades of research, at Harald Schjelderups hus, Forskningsveien 3A in Oslo (also streamed), Wed 17 Feb 15–17, price not stated, sign up in advance</p>
-<a href="https://www.sv.uio.no/psi/english/research/news-and-events/events/guest-lectures-and-seminars/2027/lindner-from-humiliation-to-dignity-is-there-hope" aria-label="Event page: Verdighet">Event page</a>
+<h3>From humiliation to dignity</h3>
+<p class="when"><time datetime="2027-02-17">Wed 17 Feb 2027</time></p>
+<p>A doctor and clinical psychologist gives an open lecture on humiliation, dignity and peace, based on five decades of research. It is on Wed 17 Feb 15–17 at UiO&#x27;s Department of Psychology, Harald Schjelderups hus, Forskningsveien 3A in Oslo (also streamed). The organiser has not stated a price. Sign up in advance.</p>
+<a href="https://www.sv.uio.no/psi/english/research/news-and-events/events/guest-lectures-and-seminars/2027/lindner-from-humiliation-to-dignity-is-there-hope" aria-label="Event page: From humiliation to dignity">Event page</a>
 </li>
 <li data-last="2027-02-19">
-<h3><time datetime="2027-02-18">Thu 18 Feb 2027</time>, <time datetime="2027-02-19">Fri 19 Feb 2027</time>: Hjerneslag</h3>
-<p>Hjertet og Hjernen is a two-day national conference on heart and brain disease (stroke care, heart failure, rehabilitation, migraine, AI in the clinic), at Oslo Kongressenter in Oslo, Thu 18 Feb and Fri 19 Feb, in Norwegian, NOK 2900 until mid-January, then NOK 3600 (students NOK 2100), plus NOK 825 per day for meals, sign up in advance</p>
-<a href="https://hjertetoghjernen.no/" aria-label="Event page: Hjerneslag">Event page</a>
+<h3>Hjertet og Hjernen 2027</h3>
+<p class="when"><time datetime="2027-02-18">Thu 18 Feb 2027</time>, <time datetime="2027-02-19">Fri 19 Feb 2027</time></p>
+<p>This national conference on heart and brain disease covers stroke care, heart failure, rehabilitation, migraine and AI in the clinic. The dates are Thu 18 Feb and Fri 19 Feb at Oslo Kongressenter in Oslo, in Norwegian. The price is NOK 2900 until mid-January, then NOK 3600. Students pay NOK 2100. Meals cost NOK 825 per day on top. Sign up in advance.</p>
+<a href="https://hjertetoghjernen.no/" aria-label="Event page: Hjertet og Hjernen 2027">Event page</a>
 </li>
 <li data-last="2027-02-18">
-<h3><time datetime="2027-02-18">Thu 18 Feb 2027</time>: Lungekreft</h3>
-<p>Sign up by <time datetime="2027-02-18">Thu 18 Feb 2027</time></p>
-<p>Dagens Medisin is hosting an evening seminar on lung cancer (new treatments, immunotherapy, antibody-drug conjugates, screening), at Nationaltheatret Konferansesenter in Oslo, Thu 18 Feb 16–19:30 with food from 16:00, free for health personnel, health service and public employees and organisations, sign up by 18 Feb</p>
-<a href="https://www.dagensmedisin.no/dmarena/dm-arena-lungekreft/785819" aria-label="Event page: Lungekreft">Event page</a>
+<h3>DM Arena on lung cancer</h3>
+<p class="when"><time datetime="2027-02-18">Thu 18 Feb 2027</time></p>
+<p>Dagens Medisin holds an evening seminar on new treatments, immunotherapy, antibody-drug conjugates and screening. It is on Thu 18 Feb 16–19:30 at Nationaltheatret Konferansesenter in Oslo, with food from 16:00. It is free for health personnel, organisations, and health service and public employees. Sign up by 18 Feb.</p>
+<a href="https://www.dagensmedisin.no/dmarena/dm-arena-lungekreft/785819" aria-label="Event page: DM Arena on lung cancer">Event page</a>
 </li>
 <li data-last="2027-02-19">
-<h3><time datetime="2027-02-18">Thu 18 Feb 2027</time>, <time datetime="2027-02-19">Fri 19 Feb 2027</time>: Smertebehandling</h3>
-<p>Sign up by <time datetime="2027-02-04">Thu 4 Feb 2027</time></p>
-<p>Oslo University Hospital is running a two-day course on teamwork between professions in pain treatment, for doctors, psychologists, nurses and physiotherapists, at the pain clinic at Ullevål hospital in Oslo, Thu 18 Feb and Fri 19 Feb 9–16, NOK 5300 with food, sign up by 4 Feb</p>
-<a href="https://www.kompetansebroen.no/kurs/tverrprofesjonell-samhandling-i-smertebehandling-klinisk-emnekurs-2" aria-label="Event page: Smertebehandling">Event page</a>
+<h3>Teamwork in pain treatment</h3>
+<p class="when"><time datetime="2027-02-18">Thu 18 Feb 2027</time>, <time datetime="2027-02-19">Fri 19 Feb 2027</time></p>
+<p>Oslo University Hospital runs a two-day course for doctors, psychologists, nurses and physiotherapists. The dates are Thu 18 Feb and Fri 19 Feb 9–16 at the pain clinic at Ullevål hospital in Oslo. The price is NOK 5300 with food. Sign up by 4 Feb.</p>
+<a href="https://www.kompetansebroen.no/kurs/tverrprofesjonell-samhandling-i-smertebehandling-klinisk-emnekurs-2" aria-label="Event page: Teamwork in pain treatment">Event page</a>
 </li>
 <li data-last="2027-03-02">
-<h3><time datetime="2027-03-01">Mon 1 Mar 2027</time>, <time datetime="2027-03-02">Tue 2 Mar 2027</time>: Datavalidering</h3>
-<p>Sign up by <time datetime="2027-01-15">Fri 15 Jan 2027</time></p>
-<p>The Norwegian Pharmaceutical Society (NFS) is running a two-day course on validating IT systems in medicine production (GAMP 5, Annex 11, data integrity, cybersecurity), with case workshops, at Thon Hotel Opera in Oslo, Mon 1 Mar and Tue 2 Mar 9–16, in Norwegian, NOK 16500, 20 places, sign up by 15 Jan</p>
-<a href="https://www.nfs.no/kurs-aktiviteter/validering-av-it-systemer/" aria-label="Event page: Datavalidering">Event page</a>
+<h3>Validating IT systems in medicine production</h3>
+<p class="when"><time datetime="2027-03-01">Mon 1 Mar 2027</time>, <time datetime="2027-03-02">Tue 2 Mar 2027</time></p>
+<p>The Norwegian Pharmaceutical Society (NFS) runs a two-day course with case workshops on GAMP 5, Annex 11, data integrity and cybersecurity. The dates are Mon 1 Mar and Tue 2 Mar 9–16 at Thon Hotel Opera in Oslo, in Norwegian. The price is NOK 16500, and there are 20 places. Sign up by 15 Jan.</p>
+<a href="https://www.nfs.no/kurs-aktiviteter/validering-av-it-systemer/" aria-label="Event page: Validating IT systems in medicine production">Event page</a>
 </li>
 <li data-last="2027-03-08">
-<h3><time datetime="2027-03-08">Mon 8 Mar 2027</time>: Skrivekveld</h3>
-<p>UiO Library&#x27;s Life Science Writing Club (Shut Up &amp; Write) has its March session for researchers, PhD candidates and postdocs in the life sciences, with a light meal, at the Life Science Building in Gaustad in Oslo, Mon 8 Mar 16–19:30, price not stated, no sign-up needed (first come, first served)</p>
-<a href="https://www.ub.uio.no/english/courses-guidance/courses/life-science-writing-club/2027/lswc-2027-03-08.html" aria-label="Event page: Skrivekveld">Event page</a>
+<h3>Life Science Writing Club, March</h3>
+<p class="when"><time datetime="2027-03-08">Mon 8 Mar 2027</time></p>
+<p>UiO Library invites researchers, PhD candidates and postdocs in the life sciences to write together (Shut Up &amp; Write), with a light meal. It is on Mon 8 Mar 16–19:30 at the Life Science Building in Gaustad in Oslo. The organiser has not stated a price. There is no sign-up needed, so come early to get a place.</p>
+<a href="https://www.ub.uio.no/english/courses-guidance/courses/life-science-writing-club/2027/lswc-2027-03-08.html" aria-label="Event page: Life Science Writing Club, March">Event page</a>
 </li>
 <li data-last="2027-03-10">
-<h3><time datetime="2027-03-09">Tue 9 Mar 2027</time>, <time datetime="2027-03-10">Wed 10 Mar 2027</time>: Cellegift</h3>
-<p>Sign up by <time datetime="2027-02-23">Tue 23 Feb 2027</time></p>
-<p>Oslo University Hospital is running a two-day course with a written test on giving cancer drugs, for nurses with some cancer care experience and other professions who handle these drugs, at Radiumhospitalet in Oslo, Tue 9 Mar and Wed 10 Mar 8:30–16, NOK 4950 with lunch, sign up by 23 Feb</p>
-<a href="https://www.kompetansebroen.no/kurs/kompetansegivende-kurs-for-medikamentell-kreftbehandling-sykepleiere-4" aria-label="Event page: Cellegift">Event page</a>
+<h3>Giving cancer drugs</h3>
+<p class="when"><time datetime="2027-03-09">Tue 9 Mar 2027</time>, <time datetime="2027-03-10">Wed 10 Mar 2027</time></p>
+<p>Oslo University Hospital runs a two-day course with a written test, for nurses with some cancer care experience and others who handle these drugs. The dates are Tue 9 Mar and Wed 10 Mar 8:30–16 at Radiumhospitalet in Oslo. The price is NOK 4950 with lunch. Sign up by 23 Feb.</p>
+<a href="https://www.kompetansebroen.no/kurs/kompetansegivende-kurs-for-medikamentell-kreftbehandling-sykepleiere-4" aria-label="Event page: Giving cancer drugs">Event page</a>
 </li>
 <li data-last="2027-03-16">
-<h3><time datetime="2027-03-15">Mon 15 Mar 2027</time>, <time datetime="2027-03-16">Tue 16 Mar 2027</time>: Legemiddeltransport</h3>
-<p>Sign up by <time datetime="2027-02-01">Mon 1 Feb 2027</time></p>
-<p>The Norwegian Pharmaceutical Society (NFS) is running an advanced two-day course in GDP, the rules for storing and transporting medicines (risk assessment, supplier approval, temperature mapping), for people who know the basic rules, at Thon Hotel Opera in Oslo, Mon 15 Mar and Tue 16 Mar, NOK 16000, 30 places, sign up by 1 Feb</p>
-<a href="https://www.nfs.no/kurs-aktiviteter/gdp-ii-for-viderekommende-2/" aria-label="Event page: Legemiddeltransport">Event page</a>
+<h3>GDP advanced course</h3>
+<p class="when"><time datetime="2027-03-15">Mon 15 Mar 2027</time>, <time datetime="2027-03-16">Tue 16 Mar 2027</time></p>
+<p>The Norwegian Pharmaceutical Society (NFS) goes deeper into the rules for storing and transporting medicines, with risk assessment, supplier approval and temperature mapping. It is for people who know the basic rules. The dates are Mon 15 Mar and Tue 16 Mar at Thon Hotel Opera in Oslo. The price is NOK 16000, and there are 30 places. Sign up by 1 Feb.</p>
+<a href="https://www.nfs.no/kurs-aktiviteter/gdp-ii-for-viderekommende-2/" aria-label="Event page: GDP advanced course">Event page</a>
 </li>
 <li data-last="2027-03-17">
-<h3><time datetime="2027-03-16">Tue 16 Mar 2027</time>, <time datetime="2027-03-17">Wed 17 Mar 2027</time>: Demensteam</h3>
-<p>Sign up by <time datetime="2027-02-26">Fri 26 Feb 2027</time></p>
-<p>The Norwegian National Centre for Ageing and Health is holding a two-day conference on dementia assessment and follow-up of people who live at home, for memory teams, doctors and others in dementia care, at Radisson Blu Scandinavia Hotel in Oslo (also streamed), Tue 16 Mar and Wed 17 Mar 9–16, NOK 5900 (NOK 4900 for early sign-up in the first days of January), sign up by 26 Feb</p>
-<a href="https://butikk.aldringoghelse.no/vaar-2027/hukommelsesteamkonferansen-2027" aria-label="Event page: Demensteam">Event page</a>
+<h3>Conference for memory teams</h3>
+<p class="when"><time datetime="2027-03-16">Tue 16 Mar 2027</time>, <time datetime="2027-03-17">Wed 17 Mar 2027</time></p>
+<p>The Norwegian National Centre for Ageing and Health covers how to assess and follow up people with dementia who live at home. It is for memory teams, doctors and others in dementia care. The dates are Tue 16 Mar and Wed 17 Mar 9–16 at Radisson Blu Scandinavia Hotel in Oslo (also streamed). The price is NOK 5900, or NOK 4900 if you sign up in the first days of January. Sign up by 26 Feb.</p>
+<a href="https://butikk.aldringoghelse.no/vaar-2027/hukommelsesteamkonferansen-2027" aria-label="Event page: Conference for memory teams">Event page</a>
 </li>
 <li data-last="2027-03-18">
-<h3><time datetime="2027-03-17">Wed 17 Mar 2027</time>, <time datetime="2027-03-18">Thu 18 Mar 2027</time>: Legemiddeldistribusjon</h3>
-<p>Sign up by <time datetime="2027-02-01">Mon 1 Feb 2027</time></p>
-<p>The Norwegian Pharmaceutical Society (NFS) is running a two-day basic course in GDP, the rules for storing and transporting medicines (quality systems, recalls, falsified medicines), at Thon Hotel Opera in Oslo, Wed 17 Mar and Thu 18 Mar, in Norwegian, NOK 17000, 30 places, sign up by 1 Feb</p>
-<a href="https://www.nfs.no/kurs-aktiviteter/gdp-i-basis-2/" aria-label="Event page: Legemiddeldistribusjon">Event page</a>
+<h3>GDP basic course</h3>
+<p class="when"><time datetime="2027-03-17">Wed 17 Mar 2027</time>, <time datetime="2027-03-18">Thu 18 Mar 2027</time></p>
+<p>The Norwegian Pharmaceutical Society (NFS) teaches the rules for storing and transporting medicines, with quality systems, recalls and falsified medicines. The dates are Wed 17 Mar and Thu 18 Mar at Thon Hotel Opera in Oslo, in Norwegian. The price is NOK 17000, and there are 30 places. Sign up by 1 Feb.</p>
+<a href="https://www.nfs.no/kurs-aktiviteter/gdp-i-basis-2/" aria-label="Event page: GDP basic course">Event page</a>
 </li>
 <li data-last="2027-03-18">
-<h3><time datetime="2027-03-18">Thu 18 Mar 2027</time>: Metabolsk<span class=pick>Top pick</span></h3>
-<p>Sign up by <time datetime="2027-03-18">Thu 18 Mar 2027</time></p>
-<p>Dagens Medisin is hosting an evening seminar on metabolic health across heart, hormone, kidney and gut medicine, for health staff, patient organisations and anyone interested in the topic, at Nationaltheatret Konferansesenter in Oslo, Thu 18 Mar 16–19:30 with food from 16:00, free for health personnel, health service and public employees and organisations, sign up by 18 Mar</p>
-<a href="https://www.dagensmedisin.no/dmarena/dm-arena-metabolsk-helse/790072" aria-label="Event page: Metabolsk">Event page</a>
+<h3>DM Arena on metabolic health<span class=pick>Top pick</span></h3>
+<p class="when"><time datetime="2027-03-18">Thu 18 Mar 2027</time></p>
+<p>Dagens Medisin holds an evening seminar on metabolic health in heart, hormone, kidney and gut medicine. It is for health staff, patient organisations and anyone interested. It is on Thu 18 Mar 16–19:30 at Nationaltheatret Konferansesenter in Oslo, with food from 16:00. It is free for health personnel, organisations, and health service and public employees. Sign up by 18 Mar.</p>
+<a href="https://www.dagensmedisin.no/dmarena/dm-arena-metabolsk-helse/790072" aria-label="Event page: DM Arena on metabolic health">Event page</a>
 </li>
 <li data-last="2027-04-06">
-<h3><time datetime="2027-04-05">Mon 5 Apr 2027</time>, <time datetime="2027-04-06">Tue 6 Apr 2027</time>: Rehabilitering</h3>
-<p>Sign up by <time datetime="2027-04-05">Mon 5 Apr 2027</time></p>
-<p>The Norwegian Hospital and Health Service Association (NSH) is holding a two-day conference on rehabilitation (public health, preparedness and lessons from Ukraine, rehabilitation at home, measuring results), at Oslo Kongressenter in Oslo, Mon 5 Apr and Tue 6 Apr, in Norwegian, NOK 8750 (members NOK 7750), sign up by 5 Apr</p>
-<a href="https://www.nsh.no/rehabiliteringskonferansen-2027-hvordan-bygger-vi-en-hverdagssterk-tjeneste.6739780-372304.html" aria-label="Event page: Rehabilitering">Event page</a>
+<h3>Rehabiliteringskonferansen 2027</h3>
+<p class="when"><time datetime="2027-04-05">Mon 5 Apr 2027</time>, <time datetime="2027-04-06">Tue 6 Apr 2027</time></p>
+<p>The Norwegian Hospital and Health Service Association (NSH) covers public health, rehabilitation at home, how to measure results, and preparedness with lessons from Ukraine. The dates are Mon 5 Apr and Tue 6 Apr at Oslo Kongressenter in Oslo, in Norwegian. The price is NOK 8750, or NOK 7750 for members. Sign up by 5 Apr.</p>
+<a href="https://www.nsh.no/rehabiliteringskonferansen-2027-hvordan-bygger-vi-en-hverdagssterk-tjeneste.6739780-372304.html" aria-label="Event page: Rehabiliteringskonferansen 2027">Event page</a>
 </li>
 <li data-last="2027-04-13">
-<h3><time datetime="2027-04-13">Tue 13 Apr 2027</time>: Migrene<span class=pick>Top pick</span></h3>
-<p>Sign up by <time datetime="2027-04-13">Tue 13 Apr 2027</time></p>
-<p>Dagens Medisin is hosting a breakfast seminar on headache and migraine for health staff, industry, health authorities and patient organisations, at Nationaltheatret Konferansesenter in Oslo, Tue 13 Apr 8–11 with breakfast from 8:00, free for health personnel, health service and public employees and organisations, limited places, sign up by 13 Apr</p>
-<a href="https://www.dagensmedisin.no/dmarena/dm-arena-hodepine-og-migrene/790211" aria-label="Event page: Migrene">Event page</a>
+<h3>DM Arena on headache and migraine<span class=pick>Top pick</span></h3>
+<p class="when"><time datetime="2027-04-13">Tue 13 Apr 2027</time></p>
+<p>Dagens Medisin holds a breakfast seminar for health staff, industry, health authorities and patient organisations. It is on Tue 13 Apr 8–11 at Nationaltheatret Konferansesenter in Oslo, with breakfast from 8:00. It is free for health personnel, organisations, and health service and public employees. Places are limited. Sign up by 13 Apr.</p>
+<a href="https://www.dagensmedisin.no/dmarena/dm-arena-hodepine-og-migrene/790211" aria-label="Event page: DM Arena on headache and migraine">Event page</a>
 </li>
 <li data-last="2027-04-14">
-<h3><time datetime="2027-04-14">Wed 14 Apr 2027</time>: Spiseforstyrrelser</h3>
-<p>Sign up by <time datetime="2027-04-07">Wed 7 Apr 2027</time></p>
-<p>Lovisenberg hospital is running a morning course on the main principles of treating eating disorders across professions, for health-sector staff who work with these patients, at Lovisenberggata 21 in Oslo, Wed 14 Apr 8:30–11:30, NOK 100, sign up by 7 Apr</p>
-<a href="https://www.kompetansebroen.no/kurs/behandling-av-spiseforstyrrelser-viktige-prinsipper" aria-label="Event page: Spiseforstyrrelser">Event page</a>
+<h3>Treating eating disorders</h3>
+<p class="when"><time datetime="2027-04-14">Wed 14 Apr 2027</time></p>
+<p>Lovisenberg hospital runs a morning course on the main principles, for health staff of all professions who work with these patients. It is on Wed 14 Apr 8:30–11:30 at Lovisenberggata 21 in Oslo. The price is NOK 100. Sign up by 7 Apr.</p>
+<a href="https://www.kompetansebroen.no/kurs/behandling-av-spiseforstyrrelser-viktige-prinsipper" aria-label="Event page: Treating eating disorders">Event page</a>
 </li>
 <li data-last="2027-04-22">
-<h3><time datetime="2027-04-20">Tue 20 Apr 2027</time>, <time datetime="2027-04-21">Wed 21 Apr 2027</time>, <time datetime="2027-04-22">Thu 22 Apr 2027</time>: Simuleringskurs</h3>
-<p>Oslo University Hospital is repeating Train-the-Trainer in April, a three-day basic course for health personnel who want to lead simulation training, 12–24 places, at Oslo University Hospital in Oslo, Tue 20 Apr, Wed 21 Apr and Thu 22 Apr 8–16, price not stated, sign up in advance by email</p>
-<a href="https://www.oslo-universitetssykehus.no/fag-og-forskning/nasjonale-og-regionale-tjenester/koordinerende-enhet-for-medisinsk-simulering-i-helse-sor-ost-regsim-sor-ost/train-the-trainer-i-helsefaglig-simulering-20-april27/" aria-label="Event page: Simuleringskurs">Event page</a>
+<h3>Train-the-Trainer in simulation, April</h3>
+<p class="when"><time datetime="2027-04-20">Tue 20 Apr 2027</time>, <time datetime="2027-04-21">Wed 21 Apr 2027</time>, <time datetime="2027-04-22">Thu 22 Apr 2027</time></p>
+<p>Oslo University Hospital runs a three-day basic course for health personnel who want to lead simulation training. The dates are Tue 20 Apr, Wed 21 Apr and Thu 22 Apr 8–16 at Oslo University Hospital in Oslo, with 12–24 places. The organiser has not stated a price. Sign up in advance by email.</p>
+<a href="https://www.oslo-universitetssykehus.no/fag-og-forskning/nasjonale-og-regionale-tjenester/koordinerende-enhet-for-medisinsk-simulering-i-helse-sor-ost-regsim-sor-ost/train-the-trainer-i-helsefaglig-simulering-20-april27/" aria-label="Event page: Train-the-Trainer in simulation, April">Event page</a>
 </li>
 <li data-last="2027-04-21">
-<h3><time datetime="2027-04-21">Wed 21 Apr 2027</time>: Nav samhandling</h3>
-<p>Sign up by <time datetime="2027-04-21">Wed 21 Apr 2027</time></p>
-<p>Møteplass Oslo is an evening course on how health services and NAV work together, for doctors, NAV staff and health workers of all professions in hospitals and the municipality, at Ullevål hospital in Oslo, Wed 21 Apr 16:30–20, free with food, sign up by 21 Apr</p>
-<a href="https://www.kompetansebroen.no/kurs/moteplass-oslo-samhandling-med-nav" aria-label="Event page: Nav samhandling">Event page</a>
+<h3>Møteplass Oslo on working with NAV</h3>
+<p class="when"><time datetime="2027-04-21">Wed 21 Apr 2027</time></p>
+<p>This evening course is about how health services and NAV work together. It is for doctors, NAV staff and other health workers in hospitals and the municipality. It is on Wed 21 Apr 16:30–20 at Ullevål hospital in Oslo. It is free, with food. Sign up by 21 Apr.</p>
+<a href="https://www.kompetansebroen.no/kurs/moteplass-oslo-samhandling-med-nav" aria-label="Event page: Møteplass Oslo on working with NAV">Event page</a>
 </li>
 </ol>
 </section>
