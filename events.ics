@@ -6,10 +6,10 @@ REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
 UID:20261022-hackathon-event-20261114@caritas-calendar
-DTSTAMP:20261022T000000Z
+DTSTAMP:20261022T112600Z
 DTSTART;VALUE=DATE:20261114
 DTEND;VALUE=DATE:20261115
-SUMMARY:Event: Hackathon
+SUMMARY:Hackathon
 DESCRIPTION:Nucleate is running a free one-day AI x Antibodies hackathon at
   Oslo Cancer Cluster Innovation Park on Sat 14 Nov\, in English\, open to 
  all backgrounds (no coding or biology needed\, solo entrants get matched i
@@ -20,10 +20,10 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:20261023-helseteknologi-event-20261104@caritas-calendar
-DTSTAMP:20261023T000000Z
+DTSTAMP:20261023T070349Z
 DTSTART;VALUE=DATE:20261104
 DTEND;VALUE=DATE:20261105
-SUMMARY:Event: Helseteknologi
+SUMMARY:Helseteknologi
 DESCRIPTION:Norway Health Tech's Health2B Open is a free afternoon meetup a
  t Forskningsparken on how hospitals can use AI (Helse Sør-Øst and health
  -tech suppliers)\, in Norwegian\, Wed 4 Nov 13–16: https://www.norwayhea
@@ -35,10 +35,10 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:20261027-biomarker-event-20261110@caritas-calendar
-DTSTAMP:20261027T000000Z
+DTSTAMP:20261027T080314Z
 DTSTART;VALUE=DATE:20261110
 DTEND;VALUE=DATE:20261111
-SUMMARY:Event: Biomarker
+SUMMARY:Biomarker
 DESCRIPTION:Meso Scale Discovery is running a free half-day protein biomark
  er roadshow (immunoassays\, translational research case studies) at Oslo S
  cience Park on Tue 10 Nov 9–14\, register in advance: https://www2.mesos
@@ -48,10 +48,10 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:20261029-antibiotikaresistens-event-20261106@caritas-calendar
-DTSTAMP:20261029T000000Z
+DTSTAMP:20261029T080432Z
 DTSTART;VALUE=DATE:20261106
 DTEND;VALUE=DATE:20261107
-SUMMARY:Event: Antibiotikaresistens
+SUMMARY:Antibiotikaresistens
 DESCRIPTION:UiO is hosting a free open symposium on antimicrobial resistanc
  e and One Health (antibiotic access\, infection prevention\, microbiota tr
  ansplantation\, policy) at Domus Bibliotheca\, Fri 6 Nov 10–15:30\, in E
@@ -63,10 +63,10 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:20261101-jahre-event-20261105@caritas-calendar
-DTSTAMP:20261101T000000Z
+DTSTAMP:20261101T080404Z
 DTSTART;VALUE=DATE:20261105
 DTEND;VALUE=DATE:20261106
-SUMMARY:Event: Jahre
+SUMMARY:Jahre
 DESCRIPTION:The Jahre Lectures 2026 are free public talks by this year's An
  ders Jahre medical research prize winners on cancer treatment resistance\,
   computational mapping of tumours\, and the brain circuits controlling mov
@@ -79,10 +79,10 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:20261103-helseinnovasjon-event-20261118@caritas-calendar
-DTSTAMP:20261103T000000Z
+DTSTAMP:20261103T080921Z
 DTSTART;VALUE=DATE:20261118
 DTEND;VALUE=DATE:20261119
-SUMMARY:Event: Helseinnovasjon
+SUMMARY:Helseinnovasjon
 DESCRIPTION:Free open seminar on turning health research into innovation an
  d companies (state secretaries\, Research Council\, Helse Sør-Øst\, four
   spin-off examples) at Domus Bibliotheca in central Oslo\, Wed 18 Nov 9–
@@ -95,10 +95,10 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:20261105-helseokosystem-event-20261112@caritas-calendar
-DTSTAMP:20261105T000000Z
+DTSTAMP:20261105T080251Z
 DTSTART;VALUE=DATE:20261112
 DTEND;VALUE=DATE:20261113
-SUMMARY:Event: Helseokosystem
+SUMMARY:Helseokosystem
 DESCRIPTION:Norway Health Tech is hosting an open morning meetup to meet th
  e Norwegian health innovation ecosystem (hospitals\, health-tech companies
  \, international delegates) at Oslo Science Park (Forskningsparken)\, Thu 
@@ -111,10 +111,10 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:20261107-spark-event-20261111@caritas-calendar
-DTSTAMP:20261107T000000Z
+DTSTAMP:20261107T080343Z
 DTSTART;VALUE=DATE:20261111
 DTEND;VALUE=DATE:20261112
-SUMMARY:Event: Spark
+SUMMARY:Spark
 DESCRIPTION:UiO's SPARK Norway is holding an open evening forum on funding 
  and partnerships for turning life-science research into a business (speake
  r from Hadean Ventures)\, Wed 11 Nov 17–19 at Forskningsparken\, sign up
@@ -126,10 +126,10 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:20261111-legemiddelberedskap-event-20261119@caritas-calendar
-DTSTAMP:20261111T000000Z
+DTSTAMP:20261111T080245Z
 DTSTART;VALUE=DATE:20261119
 DTEND;VALUE=DATE:20261120
-SUMMARY:Event: Legemiddelberedskap
+SUMMARY:Legemiddelberedskap
 DESCRIPTION:InLifeScience 2026 is a one-day life-science conference by The 
  Life Science Cluster and Tekna on medicine supply\, preparedness and inves
  tment (speakers from AstraZeneca\, Novartis\, Bayer\, AbbVie\, Thermo Fish
@@ -143,10 +143,10 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:20261111-legemiddelberedskap-signup-20261118@caritas-calendar
-DTSTAMP:20261111T000000Z
+DTSTAMP:20261111T080245Z
 DTSTART;VALUE=DATE:20261118
 DTEND;VALUE=DATE:20261119
-SUMMARY:Sign up by: Legemiddelberedskap
+SUMMARY:Sign up by today: Legemiddelberedskap
 DESCRIPTION:InLifeScience 2026 is a one-day life-science conference by The 
  Life Science Cluster and Tekna on medicine supply\, preparedness and inves
  tment (speakers from AstraZeneca\, Novartis\, Bayer\, AbbVie\, Thermo Fish
@@ -160,10 +160,10 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:20261115-skriveklubb-event-20261123@caritas-calendar
-DTSTAMP:20261115T000000Z
+DTSTAMP:20261115T125824Z
 DTSTART;VALUE=DATE:20261123
 DTEND;VALUE=DATE:20261124
-SUMMARY:Event: Skriveklubb
+SUMMARY:Skriveklubb
 DESCRIPTION:UiO Library runs a free Life Science Writing Club (Shut Up & Wr
  ite) for researchers\, PhD candidates and postdocs\, a chance to get writi
  ng done and meet people from other fields\, at the Life Science Building i
@@ -176,10 +176,10 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:20261118-medisinskutstyr-event-20261202@caritas-calendar
-DTSTAMP:20261118T000000Z
+DTSTAMP:20261118T151246Z
 DTSTART;VALUE=DATE:20261202
 DTEND;VALUE=DATE:20261203
-SUMMARY:Event: Medisinskutstyr
+SUMMARY:Medisinskutstyr
 DESCRIPTION:Norway Health Tech and the Norwegian Centre for Circular Econom
  y are running a workshop on circular design and the life cycle of medical 
  devices (MDR\, materials choice\, circular business models)\, at Health2B\
@@ -192,10 +192,10 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:20261121-beredskap-event-20261125@caritas-calendar
-DTSTAMP:20261121T000000Z
+DTSTAMP:20261121T080511Z
 DTSTART;VALUE=DATE:20261125
 DTEND;VALUE=DATE:20261126
-SUMMARY:Event: Beredskap
+SUMMARY:Beredskap
 DESCRIPTION:Health2B and Norsk Helsenett are running "Ready for Action"\, a
   full-day workshop on security and preparedness in health services\, a cha
  nce to meet people from hospitals and health-tech companies\, at Health2B\
@@ -207,10 +207,10 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:20261203-helsenorge-event-20261217@caritas-calendar
-DTSTAMP:20261203T000000Z
+DTSTAMP:20261203T080644Z
 DTSTART;VALUE=DATE:20261217
 DTEND;VALUE=DATE:20261218
-SUMMARY:Event: Helsenorge
+SUMMARY:Helsenorge
 DESCRIPTION:Health2B and Norsk helsenett are hosting Helsenorgedagen\, a fr
  ee day on making Helsenorge and digital health services more joined-up\, w
  ith talks from OUS\, SiO and health-tech companies\, group workshops and n
@@ -224,10 +224,10 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:20261203-helsenorge-signup-20261213@caritas-calendar
-DTSTAMP:20261203T000000Z
+DTSTAMP:20261203T080644Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
-SUMMARY:Sign up by: Helsenorge
+SUMMARY:Sign up by today: Helsenorge
 DESCRIPTION:Health2B and Norsk helsenett are hosting Helsenorgedagen\, a fr
  ee day on making Helsenorge and digital health services more joined-up\, w
  ith talks from OUS\, SiO and health-tech companies\, group workshops and n
@@ -241,10 +241,10 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:20261207-kreftklynge-event-20261210@caritas-calendar
-DTSTAMP:20261207T000000Z
+DTSTAMP:20261207T080405Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
-SUMMARY:Event: Kreftklynge
+SUMMARY:Kreftklynge
 DESCRIPTION:Oslo Cancer Cluster is hosting a Christmas social for its 20th 
  anniversary\, informal networking with people from cancer research\, healt
  hcare and biotech\, open to professionals in the field\, at Oslo Cancer Cl
@@ -256,10 +256,10 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:20261209-jobbpitch-event-20261216@caritas-calendar
-DTSTAMP:20261209T000000Z
+DTSTAMP:20261209T080124Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
-SUMMARY:Event: Jobbpitch
+SUMMARY:Jobbpitch
 DESCRIPTION:Oslo&Co is running a free masterclass for international job see
  kers in Oslo on pitching yourself\, transferable skills and networking in 
  the Oslo job market\, at Mesh Youngstorget\, Wed 16 Dec 9–10:30 (doors 8
@@ -270,10 +270,10 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:20261215-kreftkonferanse-event-20270114@caritas-calendar
-DTSTAMP:20261215T000000Z
+DTSTAMP:20261225T123043Z
 DTSTART;VALUE=DATE:20270114
 DTEND;VALUE=DATE:20270115
-SUMMARY:Event: Kreftkonferanse
+SUMMARY:Cancer Crosslinks 2027
 DESCRIPTION:Cancer Crosslinks 2027. Oslo Cancer Cluster and Bristol Myers S
  quibb hold a full-day conference for people from hospitals\, research and 
  pharma. The topics are cancer innovation\, clinical AI\, real-world eviden
@@ -286,10 +286,10 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:20261219-fredagskaffe-event-20270108@caritas-calendar
-DTSTAMP:20261219T000000Z
+DTSTAMP:20261225T123043Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
-SUMMARY:Event: Fredagskaffe
+SUMMARY:First Friday Coffee at Oslo Science Park
 DESCRIPTION:First Friday Coffee at Oslo Science Park. Companies based in th
  e park give short talks\, and there is free coffee and cinnamon rolls. It 
  is on Fri 8 Jan 8:30–9 at Parken Bakeri\, Forskningsparken: https://www.
@@ -299,10 +299,10 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:20261220-bioteknologidagen-event-20270210@caritas-calendar
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261225T123043Z
 DTSTART;VALUE=DATE:20270210
 DTEND;VALUE=DATE:20270211
-SUMMARY:Event: Bioteknologidagen
+SUMMARY:Bioteknologidagen
 DESCRIPTION:Bioteknologidagen. The Norwegian Biotechnology Advisory Board h
  olds an evening on stem cells\, gene-edited plants and AI-designed viruses
  . It is on Wed 10 Feb 17–18:30 at Domus Bibliotheca in central Oslo (als
@@ -315,10 +315,10 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:20261220-helsetjenester-event-20270203@caritas-calendar
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261225T123043Z
 DTSTART;VALUE=DATE:20270203
 DTEND;VALUE=DATE:20270204
-SUMMARY:Event: Helsetjenester
+SUMMARY:The future of health and care services
 DESCRIPTION:The future of health and care services. OsloMet and Sunnaas hos
  pital hold a full-day conference on AI\, rehabilitation\, emergency care a
  nd digital health. It is on Wed 3 Feb 9–16 at Pilestredet 52 in Oslo. It
@@ -330,10 +330,10 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:20261220-helsetjenester-signup-20270116@caritas-calendar
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261225T123043Z
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
-SUMMARY:Sign up by: Helsetjenester
+SUMMARY:Sign up by today: The future of health and care services
 DESCRIPTION:The future of health and care services. OsloMet and Sunnaas hos
  pital hold a full-day conference on AI\, rehabilitation\, emergency care a
  nd digital health. It is on Wed 3 Feb 9–16 at Pilestredet 52 in Oslo. It
@@ -345,10 +345,10 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:20261220-kreftfrokost-event-20270204@caritas-calendar
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261225T123043Z
 DTSTART;VALUE=DATE:20270204
 DTEND;VALUE=DATE:20270205
-SUMMARY:Event: Kreftfrokost
+SUMMARY:Breakfast with Oslo Cancer Cluster's newest members
 DESCRIPTION:Breakfast with Oslo Cancer Cluster's newest members. Three comp
  anies present their work in life science consulting\, on-site DNA analysis
   and radioligand therapy. It is on Thu 4 Feb 9:30–11 at the Innovation P
@@ -361,25 +361,10 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:20261220-livsvitenskapskonferanse-event-20270209@caritas-calendar
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261225T123043Z
 DTSTART;VALUE=DATE:20270209
-DTEND;VALUE=DATE:20270210
-SUMMARY:Event: Livsvitenskapskonferanse
-DESCRIPTION:Norway Life Science 2027. This is a two-day conference for peop
- le from research\, pharma\, hospitals and government. The dates are Tue 9 
- Feb and Wed 10 Feb at Meet Ullevaal in Oslo. It is free. Register in advan
- ce: https://www.uio.no/english/research/strategic-research-areas/life-scie
- nce/norway-life-science-conference/
-URL:https://www.uio.no/english/research/strategic-research-areas/life-scien
- ce/norway-life-science-conference/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:20261220-livsvitenskapskonferanse-event-20270210@caritas-calendar
-DTSTAMP:20261220T000000Z
-DTSTART;VALUE=DATE:20270210
 DTEND;VALUE=DATE:20270211
-SUMMARY:Event: Livsvitenskapskonferanse
+SUMMARY:Norway Life Science 2027
 DESCRIPTION:Norway Life Science 2027. This is a two-day conference for peop
  le from research\, pharma\, hospitals and government. The dates are Tue 9 
  Feb and Wed 10 Feb at Meet Ullevaal in Oslo. It is free. Register in advan
@@ -391,10 +376,10 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:20261220-medtech-event-20270119@caritas-calendar
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261225T123043Z
 DTSTART;VALUE=DATE:20270119
 DTEND;VALUE=DATE:20270120
-SUMMARY:Event: Medtech
+SUMMARY:Speeding up medical device development
 DESCRIPTION:Speeding up medical device development. The health startup incu
  bator Aleap holds a breakfast seminar on Tue 19 Jan 8:30–10:45 at Oslo S
  cience Park (Forskningsparken). The organiser has not stated a price. Sign
@@ -407,10 +392,10 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:20261220-persontilpasset-event-20270120@caritas-calendar
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261225T123043Z
 DTSTART;VALUE=DATE:20270120
 DTEND;VALUE=DATE:20270121
-SUMMARY:Event: Persontilpasset
+SUMMARY:Why medicines work differently from person to person
 DESCRIPTION:Why medicines work differently from person to person. UiO holds
   an evening of talks on personalised dosing\, drug testing on mini-organs 
  and gene therapy for brain disease. It is on Wed 20 Jan 18–19:30 at Domu
@@ -423,10 +408,10 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:20261220-skriving-event-20270118@caritas-calendar
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261225T123043Z
 DTSTART;VALUE=DATE:20270118
 DTEND;VALUE=DATE:20270119
-SUMMARY:Event: Skriving
+SUMMARY:Life Science Writing Club\, January
 DESCRIPTION:Life Science Writing Club\, January. UiO Library invites resear
  chers\, PhD candidates and postdocs in the life sciences to write together
   (Shut Up & Write)\, with a light meal. It is on Mon 18 Jan 16–19:30 at 
@@ -439,10 +424,10 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:20261220-sparkforum-event-20270203@caritas-calendar
-DTSTAMP:20261220T000000Z
+DTSTAMP:20261225T123043Z
 DTSTART;VALUE=DATE:20270203
 DTEND;VALUE=DATE:20270204
-SUMMARY:Event: Sparkforum
+SUMMARY:SPARK Norway forum\, February
 DESCRIPTION:SPARK Norway forum\, February. UiO's SPARK Norway holds an open
   evening on turning life science research into products and companies. It 
  is on Wed 3 Feb 17–19 at Forskningsparken. The programme is not out yet\
@@ -455,10 +440,10 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:20261223-traumer-event-20270112@caritas-calendar
-DTSTAMP:20261223T000000Z
+DTSTAMP:20261225T123043Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
-SUMMARY:Event: Traumer
+SUMMARY:Supporting male survivors of sexual violence in war
 DESCRIPTION:Supporting male survivors of sexual violence in war. Mental Hea
  lth and Human Rights Info presents a new training manual for helpers\, fol
  lowed by a panel. It is on Tue 12 Jan 14–16 at Domus Bibliotheca in cent
@@ -471,27 +456,10 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:20261225-allmennsykepleie-event-20270211@caritas-calendar
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261225T123043Z
 DTSTART;VALUE=DATE:20270211
-DTEND;VALUE=DATE:20270212
-SUMMARY:Event: Allmennsykepleie
-DESCRIPTION:National conference on advanced general nursing. The Norwegian 
- Nurses Organisation's group for the field covers new nursing roles\, task 
- sharing\, geriatrics and patients who use many medicines. It is for nurses
- \, leaders\, educators and researchers. The dates are Thu 11 Feb and Fri 1
- 2 Feb at Quality Hotel Hasle Linie in Oslo. Non-members pay NOK 6442 with 
- lunch\, or NOK 5162 for one day. Sign up by 7 Jan: https://www.nsf.no/fg/a
- llmennsykepleierne-nsf/nyheter/nasjonal-konferanse-2027
-URL:https://www.nsf.no/fg/allmennsykepleierne-nsf/nyheter/nasjonal-konferan
- se-2027
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:20261225-allmennsykepleie-event-20270212@caritas-calendar
-DTSTAMP:20261225T000000Z
-DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270213
-SUMMARY:Event: Allmennsykepleie
+SUMMARY:National conference on advanced general nursing
 DESCRIPTION:National conference on advanced general nursing. The Norwegian 
  Nurses Organisation's group for the field covers new nursing roles\, task 
  sharing\, geriatrics and patients who use many medicines. It is for nurses
@@ -505,10 +473,10 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:20261225-allmennsykepleie-signup-20270107@caritas-calendar
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261225T123043Z
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
-SUMMARY:Sign up by: Allmennsykepleie
+SUMMARY:Sign up by today: National conference on advanced general nursing
 DESCRIPTION:National conference on advanced general nursing. The Norwegian 
  Nurses Organisation's group for the field covers new nursing roles\, task 
  sharing\, geriatrics and patients who use many medicines. It is for nurses
@@ -522,31 +490,10 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:20261225-barnemedisin-event-20270211@caritas-calendar
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261225T123044Z
 DTSTART;VALUE=DATE:20270211
-DTEND;VALUE=DATE:20270212
-SUMMARY:★ Event: Barnemedisin
-DESCRIPTION:Top pick: Medicines for children. Nordic PharmaTrain\, the Medi
- cines for Children Network and the hospital pharmacies hold a two-day semi
- nar on patient safety and new ways to make medicines that suit a child's a
- ge. The dates are Thu 11 Feb and Fri 12 Feb at Oslo Science Park (Forsknin
- gsparken) in Oslo\, in English. You can also join a tour of the new Life S
- cience Building. The organiser has not stated a price\, but an optional me
- al package costs NOK 1000. Sign up by 10 Jan: https://www.uu.se/en/departm
- ent/medicinal-chemistry/faculty-of-pharmacy/nordicpharmatrain/events/archi
- ve/2027-02-11-seminar-medicines-for-children---challenges-and-opportunitie
- s
-URL:https://www.uu.se/en/department/medicinal-chemistry/faculty-of-pharmacy
- /nordicpharmatrain/events/archive/2027-02-11-seminar-medicines-for-childre
- n---challenges-and-opportunities
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:20261225-barnemedisin-event-20270212@caritas-calendar
-DTSTAMP:20261225T000000Z
-DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270213
-SUMMARY:★ Event: Barnemedisin
+SUMMARY:★ Medicines for children
 DESCRIPTION:Top pick: Medicines for children. Nordic PharmaTrain\, the Medi
  cines for Children Network and the hospital pharmacies hold a two-day semi
  nar on patient safety and new ways to make medicines that suit a child's a
@@ -564,10 +511,10 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:20261225-barnemedisin-signup-20270110@caritas-calendar
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261225T123044Z
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
-SUMMARY:★ Sign up by: Barnemedisin
+SUMMARY:★ Sign up by today: Medicines for children
 DESCRIPTION:Top pick: Medicines for children. Nordic PharmaTrain\, the Medi
  cines for Children Network and the hospital pharmacies hold a two-day semi
  nar on patient safety and new ways to make medicines that suit a child's a
@@ -585,10 +532,10 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:20261225-buildathon-event-20270123@caritas-calendar
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261225T123044Z
 DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270124
-SUMMARY:Event: Buildathon
+SUMMARY:Leyr x Lovable Buildathon
 DESCRIPTION:Leyr x Lovable Buildathon. At this small event you build a bett
  er booking page for clinics\, and you do not need to code. It is mainly fo
  r GPs\, physios\, chiropractors and clinic staff\, but healthcare builders
@@ -600,26 +547,10 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:20261225-cellegift-event-20270309@caritas-calendar
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261225T123044Z
 DTSTART;VALUE=DATE:20270309
-DTEND;VALUE=DATE:20270310
-SUMMARY:Event: Cellegift
-DESCRIPTION:Giving cancer drugs. Oslo University Hospital runs a two-day co
- urse with a written test\, for nurses with some cancer care experience and
-  others who handle these drugs. The dates are Tue 9 Mar and Wed 10 Mar 8:3
- 0–16 at Radiumhospitalet in Oslo. The price is NOK 4950 with lunch. Sign
-  up by 23 Feb: https://www.kompetansebroen.no/kurs/kompetansegivende-kurs-
- for-medikamentell-kreftbehandling-sykepleiere-4
-URL:https://www.kompetansebroen.no/kurs/kompetansegivende-kurs-for-medikame
- ntell-kreftbehandling-sykepleiere-4
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:20261225-cellegift-event-20270310@caritas-calendar
-DTSTAMP:20261225T000000Z
-DTSTART;VALUE=DATE:20270310
 DTEND;VALUE=DATE:20270311
-SUMMARY:Event: Cellegift
+SUMMARY:Giving cancer drugs
 DESCRIPTION:Giving cancer drugs. Oslo University Hospital runs a two-day co
  urse with a written test\, for nurses with some cancer care experience and
   others who handle these drugs. The dates are Tue 9 Mar and Wed 10 Mar 8:3
@@ -632,10 +563,10 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:20261225-cellegift-signup-20270223@caritas-calendar
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261225T123044Z
 DTSTART;VALUE=DATE:20270223
 DTEND;VALUE=DATE:20270224
-SUMMARY:Sign up by: Cellegift
+SUMMARY:Sign up by today: Giving cancer drugs
 DESCRIPTION:Giving cancer drugs. Oslo University Hospital runs a two-day co
  urse with a written test\, for nurses with some cancer care experience and
   others who handle these drugs. The dates are Tue 9 Mar and Wed 10 Mar 8:3
@@ -648,25 +579,10 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:20261225-datavalidering-event-20270301@caritas-calendar
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261225T123044Z
 DTSTART;VALUE=DATE:20270301
-DTEND;VALUE=DATE:20270302
-SUMMARY:Event: Datavalidering
-DESCRIPTION:Validating IT systems in medicine production. The Norwegian Pha
- rmaceutical Society (NFS) runs a two-day course with case workshops on GAM
- P 5\, Annex 11\, data integrity and cybersecurity. The dates are Mon 1 Mar
-  and Tue 2 Mar 9–16 at Thon Hotel Opera in Oslo\, in Norwegian. The pric
- e is NOK 16500\, and there are 20 places. Sign up by 15 Jan: https://www.n
- fs.no/kurs-aktiviteter/validering-av-it-systemer/
-URL:https://www.nfs.no/kurs-aktiviteter/validering-av-it-systemer/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:20261225-datavalidering-event-20270302@caritas-calendar
-DTSTAMP:20261225T000000Z
-DTSTART;VALUE=DATE:20270302
 DTEND;VALUE=DATE:20270303
-SUMMARY:Event: Datavalidering
+SUMMARY:Validating IT systems in medicine production
 DESCRIPTION:Validating IT systems in medicine production. The Norwegian Pha
  rmaceutical Society (NFS) runs a two-day course with case workshops on GAM
  P 5\, Annex 11\, data integrity and cybersecurity. The dates are Mon 1 Mar
@@ -678,10 +594,10 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:20261225-datavalidering-signup-20270115@caritas-calendar
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261225T123044Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
-SUMMARY:Sign up by: Datavalidering
+SUMMARY:Sign up by today: Validating IT systems in medicine production
 DESCRIPTION:Validating IT systems in medicine production. The Norwegian Pha
  rmaceutical Society (NFS) runs a two-day course with case workshops on GAM
  P 5\, Annex 11\, data integrity and cybersecurity. The dates are Mon 1 Mar
@@ -693,27 +609,10 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:20261225-demensteam-event-20270316@caritas-calendar
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261225T123044Z
 DTSTART;VALUE=DATE:20270316
-DTEND;VALUE=DATE:20270317
-SUMMARY:Event: Demensteam
-DESCRIPTION:Conference for memory teams. The Norwegian National Centre for 
- Ageing and Health covers how to assess and follow up people with dementia 
- who live at home. It is for memory teams\, doctors and others in dementia 
- care. The dates are Tue 16 Mar and Wed 17 Mar 9–16 at Radisson Blu Scand
- inavia Hotel in Oslo (also streamed). The price is NOK 5900\, or NOK 4900 
- if you sign up in the first days of January. Sign up by 26 Feb: https://bu
- tikk.aldringoghelse.no/vaar-2027/hukommelsesteamkonferansen-2027
-URL:https://butikk.aldringoghelse.no/vaar-2027/hukommelsesteamkonferansen-2
- 027
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:20261225-demensteam-event-20270317@caritas-calendar
-DTSTAMP:20261225T000000Z
-DTSTART;VALUE=DATE:20270317
 DTEND;VALUE=DATE:20270318
-SUMMARY:Event: Demensteam
+SUMMARY:Conference for memory teams
 DESCRIPTION:Conference for memory teams. The Norwegian National Centre for 
  Ageing and Health covers how to assess and follow up people with dementia 
  who live at home. It is for memory teams\, doctors and others in dementia 
@@ -727,10 +626,10 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:20261225-demensteam-signup-20270226@caritas-calendar
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261225T123044Z
 DTSTART;VALUE=DATE:20270226
 DTEND;VALUE=DATE:20270227
-SUMMARY:Sign up by: Demensteam
+SUMMARY:Sign up by today: Conference for memory teams
 DESCRIPTION:Conference for memory teams. The Norwegian National Centre for 
  Ageing and Health covers how to assess and follow up people with dementia 
  who live at home. It is for memory teams\, doctors and others in dementia 
@@ -744,10 +643,10 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:20261225-eldrehelse-event-20270217@caritas-calendar
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261225T123044Z
 DTSTART;VALUE=DATE:20270217
 DTEND;VALUE=DATE:20270218
-SUMMARY:Event: Eldrehelse
+SUMMARY:Møteplass Oslo on frailty in older people
 DESCRIPTION:Møteplass Oslo on frailty in older people. This evening course
   covers the clinical frailty scale\, fracture risk and osteoporosis treatm
  ent. It is for doctors and other health workers in hospitals and the munic
@@ -762,10 +661,10 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:20261225-eldrehelse-signup-20270210@caritas-calendar
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261225T123044Z
 DTSTART;VALUE=DATE:20270210
 DTEND;VALUE=DATE:20270211
-SUMMARY:Sign up by: Eldrehelse
+SUMMARY:Sign up by today: Møteplass Oslo on frailty in older people
 DESCRIPTION:Møteplass Oslo on frailty in older people. This evening course
   covers the clinical frailty scale\, fracture risk and osteoporosis treatm
  ent. It is for doctors and other health workers in hospitals and the munic
@@ -780,44 +679,10 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:20261225-embryomodeller-event-20270208@caritas-calendar
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261225T123044Z
 DTSTART;VALUE=DATE:20270208
-DTEND;VALUE=DATE:20270209
-SUMMARY:Event: Embryomodeller
-DESCRIPTION:SUMO symposium on embryo models. UiO's Hybrid Technology Hub ho
- lds three days of talks\, posters and a round table on stem-cell models of
-  early embryo development. The dates are Mon 8 Feb\, Tue 9 Feb and Wed 10 
- Feb at Oslo Science Park (Forskningsparken) in Oslo\, and starts at 13:30 
- on the first day. The price is NOK 2300\, and places are limited. Sign up 
- by 31 Dec: https://www.med.uio.no/hth/english/news-and-events/events/2027/
- SUMO-2027/2027-SUMO-Symposium
-URL:https://www.med.uio.no/hth/english/news-and-events/events/2027/SUMO-202
- 7/2027-SUMO-Symposium
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:20261225-embryomodeller-event-20270209@caritas-calendar
-DTSTAMP:20261225T000000Z
-DTSTART;VALUE=DATE:20270209
-DTEND;VALUE=DATE:20270210
-SUMMARY:Event: Embryomodeller
-DESCRIPTION:SUMO symposium on embryo models. UiO's Hybrid Technology Hub ho
- lds three days of talks\, posters and a round table on stem-cell models of
-  early embryo development. The dates are Mon 8 Feb\, Tue 9 Feb and Wed 10 
- Feb at Oslo Science Park (Forskningsparken) in Oslo\, and starts at 13:30 
- on the first day. The price is NOK 2300\, and places are limited. Sign up 
- by 31 Dec: https://www.med.uio.no/hth/english/news-and-events/events/2027/
- SUMO-2027/2027-SUMO-Symposium
-URL:https://www.med.uio.no/hth/english/news-and-events/events/2027/SUMO-202
- 7/2027-SUMO-Symposium
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:20261225-embryomodeller-event-20270210@caritas-calendar
-DTSTAMP:20261225T000000Z
-DTSTART;VALUE=DATE:20270210
 DTEND;VALUE=DATE:20270211
-SUMMARY:Event: Embryomodeller
+SUMMARY:SUMO symposium on embryo models
 DESCRIPTION:SUMO symposium on embryo models. UiO's Hybrid Technology Hub ho
  lds three days of talks\, posters and a round table on stem-cell models of
   early embryo development. The dates are Mon 8 Feb\, Tue 9 Feb and Wed 10 
@@ -831,10 +696,10 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:20261225-embryomodeller-signup-20261231@caritas-calendar
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261225T123044Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
-SUMMARY:Sign up by: Embryomodeller
+SUMMARY:Sign up by today: SUMO symposium on embryo models
 DESCRIPTION:SUMO symposium on embryo models. UiO's Hybrid Technology Hub ho
  lds three days of talks\, posters and a round table on stem-cell models of
   early embryo development. The dates are Mon 8 Feb\, Tue 9 Feb and Wed 10 
@@ -848,10 +713,10 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:20261225-farmasi-event-20270112@caritas-calendar
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261225T123139Z
 DTSTART;VALUE=DATE:20270112
 DTEND;VALUE=DATE:20270113
-SUMMARY:Event: Farmasi
+SUMMARY:New Year meeting for pharmacists
 DESCRIPTION:New Year meeting for pharmacists. The Norwegian Pharmaceutical 
  Society (NFS) holds an evening on ethics in pharmacy\, with food and cake.
   It is on Tue 12 Jan from 19:00 at DNT Sørenga in Oslo\, in Norwegian. NF
@@ -862,10 +727,10 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:20261225-farmasi-signup-20270106@caritas-calendar
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261225T123139Z
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
-SUMMARY:Sign up by: Farmasi
+SUMMARY:Sign up by today: New Year meeting for pharmacists
 DESCRIPTION:New Year meeting for pharmacists. The Norwegian Pharmaceutical 
  Society (NFS) holds an evening on ethics in pharmacy\, with food and cake.
   It is on Tue 12 Jan from 19:00 at DNT Sørenga in Oslo\, in Norwegian. NF
@@ -876,10 +741,10 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:20261225-helseforskning-event-20270119@caritas-calendar
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261225T123044Z
 DTSTART;VALUE=DATE:20270119
 DTEND;VALUE=DATE:20270120
-SUMMARY:Event: Helseforskning
+SUMMARY:Ten years of Norwegian health research
 DESCRIPTION:Ten years of Norwegian health research. The Research Council of
   Norway asks if the research matches the disease burden\, and how patients
   are involved. Speakers come from the Ministry of Health\, FHI and NIFU. I
@@ -894,10 +759,10 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:20261225-helseforskning-signup-20270115@caritas-calendar
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261225T123044Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
-SUMMARY:Sign up by: Helseforskning
+SUMMARY:Sign up by today: Ten years of Norwegian health research
 DESCRIPTION:Ten years of Norwegian health research. The Research Council of
   Norway asks if the research matches the disease burden\, and how patients
   are involved. Speakers come from the Ministry of Health\, FHI and NIFU. I
@@ -912,42 +777,10 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:20261225-helseokonomi-event-20270118@caritas-calendar
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261225T123044Z
 DTSTART;VALUE=DATE:20270118
-DTEND;VALUE=DATE:20270119
-SUMMARY:Event: Helseokonomi
-DESCRIPTION:Health economics course. UiO teaches how Norway decides which m
- edicines and health technologies to fund\, with decision models and exerci
- ses. You do not need to know the subject. The dates are Mon 18 Jan\, Tue 1
- 9 Jan and Wed 20 Jan 9–16 at UiO in Oslo. The price is NOK 12000. Sign u
- p by 4 Jan: https://www.med.uio.no/helsam/studier/evu/evu-helseokonomi-og-
- okonomisk-evaluering/evu-helseokonomi-og-okonomisk-evaluering.html
-URL:https://www.med.uio.no/helsam/studier/evu/evu-helseokonomi-og-okonomisk
- -evaluering/evu-helseokonomi-og-okonomisk-evaluering.html
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:20261225-helseokonomi-event-20270119@caritas-calendar
-DTSTAMP:20261225T000000Z
-DTSTART;VALUE=DATE:20270119
-DTEND;VALUE=DATE:20270120
-SUMMARY:Event: Helseokonomi
-DESCRIPTION:Health economics course. UiO teaches how Norway decides which m
- edicines and health technologies to fund\, with decision models and exerci
- ses. You do not need to know the subject. The dates are Mon 18 Jan\, Tue 1
- 9 Jan and Wed 20 Jan 9–16 at UiO in Oslo. The price is NOK 12000. Sign u
- p by 4 Jan: https://www.med.uio.no/helsam/studier/evu/evu-helseokonomi-og-
- okonomisk-evaluering/evu-helseokonomi-og-okonomisk-evaluering.html
-URL:https://www.med.uio.no/helsam/studier/evu/evu-helseokonomi-og-okonomisk
- -evaluering/evu-helseokonomi-og-okonomisk-evaluering.html
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:20261225-helseokonomi-event-20270120@caritas-calendar
-DTSTAMP:20261225T000000Z
-DTSTART;VALUE=DATE:20270120
 DTEND;VALUE=DATE:20270121
-SUMMARY:Event: Helseokonomi
+SUMMARY:Health economics course
 DESCRIPTION:Health economics course. UiO teaches how Norway decides which m
  edicines and health technologies to fund\, with decision models and exerci
  ses. You do not need to know the subject. The dates are Mon 18 Jan\, Tue 1
@@ -960,10 +793,10 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:20261225-helseokonomi-signup-20270104@caritas-calendar
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261225T123044Z
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
-SUMMARY:Sign up by: Helseokonomi
+SUMMARY:Sign up by today: Health economics course
 DESCRIPTION:Health economics course. UiO teaches how Norway decides which m
  edicines and health technologies to fund\, with decision models and exerci
  ses. You do not need to know the subject. The dates are Mon 18 Jan\, Tue 1
@@ -976,25 +809,10 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:20261225-hjerneslag-event-20270218@caritas-calendar
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261225T123044Z
 DTSTART;VALUE=DATE:20270218
-DTEND;VALUE=DATE:20270219
-SUMMARY:Event: Hjerneslag
-DESCRIPTION:Hjertet og Hjernen 2027. This national conference on heart and 
- brain disease covers stroke care\, heart failure\, rehabilitation\, migrai
- ne and AI in the clinic. The dates are Thu 18 Feb and Fri 19 Feb at Oslo K
- ongressenter in Oslo\, in Norwegian. The price is NOK 2900 until mid-Janua
- ry\, then NOK 3600. Students pay NOK 2100. Meals cost NOK 825 per day on t
- op. Sign up in advance: https://hjertetoghjernen.no/
-URL:https://hjertetoghjernen.no/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:20261225-hjerneslag-event-20270219@caritas-calendar
-DTSTAMP:20261225T000000Z
-DTSTART;VALUE=DATE:20270219
 DTEND;VALUE=DATE:20270220
-SUMMARY:Event: Hjerneslag
+SUMMARY:Hjertet og Hjernen 2027
 DESCRIPTION:Hjertet og Hjernen 2027. This national conference on heart and 
  brain disease covers stroke care\, heart failure\, rehabilitation\, migrai
  ne and AI in the clinic. The dates are Thu 18 Feb and Fri 19 Feb at Oslo K
@@ -1006,25 +824,10 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:20261225-kvinnehelse-event-20270206@caritas-calendar
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261225T123044Z
 DTSTART;VALUE=DATE:20270206
-DTEND;VALUE=DATE:20270207
-SUMMARY:Event: Kvinnehelse
-DESCRIPTION:Kvinnehelsekonferansen. This women's health conference covers h
- ormones\, menopause\, migraine\, concussion and exercise. It is for doctor
- s\, physiotherapists and others who treat women. The dates are Sat 6 Feb a
- nd Sun 7 Feb at Thon Hotel Storo in Oslo. The price is NOK 5995 for both d
- ays or NOK 3495 for one\, and less for full-time students. Sign up in adva
- nce: https://www.kongresspartner.no/no/kvinnehelsekonferansen-2027
-URL:https://www.kongresspartner.no/no/kvinnehelsekonferansen-2027
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:20261225-kvinnehelse-event-20270207@caritas-calendar
-DTSTAMP:20261225T000000Z
-DTSTART;VALUE=DATE:20270207
 DTEND;VALUE=DATE:20270208
-SUMMARY:Event: Kvinnehelse
+SUMMARY:Kvinnehelsekonferansen
 DESCRIPTION:Kvinnehelsekonferansen. This women's health conference covers h
  ormones\, menopause\, migraine\, concussion and exercise. It is for doctor
  s\, physiotherapists and others who treat women. The dates are Sat 6 Feb a
@@ -1036,25 +839,10 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:20261225-legemiddeldistribusjon-event-20270317@caritas-calendar
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261225T123044Z
 DTSTART;VALUE=DATE:20270317
-DTEND;VALUE=DATE:20270318
-SUMMARY:Event: Legemiddeldistribusjon
-DESCRIPTION:GDP basic course. The Norwegian Pharmaceutical Society (NFS) te
- aches the rules for storing and transporting medicines\, with quality syst
- ems\, recalls and falsified medicines. The dates are Wed 17 Mar and Thu 18
-  Mar at Thon Hotel Opera in Oslo\, in Norwegian. The price is NOK 17000\, 
- and there are 30 places. Sign up by 1 Feb: https://www.nfs.no/kurs-aktivit
- eter/gdp-i-basis-2/
-URL:https://www.nfs.no/kurs-aktiviteter/gdp-i-basis-2/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:20261225-legemiddeldistribusjon-event-20270318@caritas-calendar
-DTSTAMP:20261225T000000Z
-DTSTART;VALUE=DATE:20270318
 DTEND;VALUE=DATE:20270319
-SUMMARY:Event: Legemiddeldistribusjon
+SUMMARY:GDP basic course
 DESCRIPTION:GDP basic course. The Norwegian Pharmaceutical Society (NFS) te
  aches the rules for storing and transporting medicines\, with quality syst
  ems\, recalls and falsified medicines. The dates are Wed 17 Mar and Thu 18
@@ -1066,10 +854,10 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:20261225-legemiddeldistribusjon-signup-20270201@caritas-calendar
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261225T123044Z
 DTSTART;VALUE=DATE:20270201
 DTEND;VALUE=DATE:20270202
-SUMMARY:Sign up by: Legemiddeldistribusjon
+SUMMARY:Sign up by today: GDP basic course
 DESCRIPTION:GDP basic course. The Norwegian Pharmaceutical Society (NFS) te
  aches the rules for storing and transporting medicines\, with quality syst
  ems\, recalls and falsified medicines. The dates are Wed 17 Mar and Thu 18
@@ -1081,26 +869,10 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:20261225-legemiddeltransport-event-20270315@caritas-calendar
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261225T123044Z
 DTSTART;VALUE=DATE:20270315
-DTEND;VALUE=DATE:20270316
-SUMMARY:Event: Legemiddeltransport
-DESCRIPTION:GDP advanced course. The Norwegian Pharmaceutical Society (NFS)
-  goes deeper into the rules for storing and transporting medicines\, with 
- risk assessment\, supplier approval and temperature mapping. It is for peo
- ple who know the basic rules. The dates are Mon 15 Mar and Tue 16 Mar at T
- hon Hotel Opera in Oslo. The price is NOK 16000\, and there are 30 places.
-  Sign up by 1 Feb: https://www.nfs.no/kurs-aktiviteter/gdp-ii-for-videreko
- mmende-2/
-URL:https://www.nfs.no/kurs-aktiviteter/gdp-ii-for-viderekommende-2/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:20261225-legemiddeltransport-event-20270316@caritas-calendar
-DTSTAMP:20261225T000000Z
-DTSTART;VALUE=DATE:20270316
 DTEND;VALUE=DATE:20270317
-SUMMARY:Event: Legemiddeltransport
+SUMMARY:GDP advanced course
 DESCRIPTION:GDP advanced course. The Norwegian Pharmaceutical Society (NFS)
   goes deeper into the rules for storing and transporting medicines\, with 
  risk assessment\, supplier approval and temperature mapping. It is for peo
@@ -1113,10 +885,10 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:20261225-legemiddeltransport-signup-20270201@caritas-calendar
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261225T123044Z
 DTSTART;VALUE=DATE:20270201
 DTEND;VALUE=DATE:20270202
-SUMMARY:Sign up by: Legemiddeltransport
+SUMMARY:Sign up by today: GDP advanced course
 DESCRIPTION:GDP advanced course. The Norwegian Pharmaceutical Society (NFS)
   goes deeper into the rules for storing and transporting medicines\, with 
  risk assessment\, supplier approval and temperature mapping. It is for peo
@@ -1129,25 +901,10 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:20261225-lungekreft-event-20270218@caritas-calendar
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261225T123044Z
 DTSTART;VALUE=DATE:20270218
 DTEND;VALUE=DATE:20270219
-SUMMARY:Event: Lungekreft
-DESCRIPTION:DM Arena on lung cancer. Dagens Medisin holds an evening semina
- r on new treatments\, immunotherapy\, antibody-drug conjugates and screeni
- ng. It is on Thu 18 Feb 16–19:30 at Nationaltheatret Konferansesenter in
-  Oslo\, with food from 16:00. It is free for health personnel\, organisati
- ons\, and health service and public employees. Sign up by 18 Feb: https://
- www.dagensmedisin.no/dmarena/dm-arena-lungekreft/785819
-URL:https://www.dagensmedisin.no/dmarena/dm-arena-lungekreft/785819
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:20261225-lungekreft-signup-20270218@caritas-calendar
-DTSTAMP:20261225T000000Z
-DTSTART;VALUE=DATE:20270218
-DTEND;VALUE=DATE:20270219
-SUMMARY:Sign up by: Lungekreft
+SUMMARY:DM Arena on lung cancer
 DESCRIPTION:DM Arena on lung cancer. Dagens Medisin holds an evening semina
  r on new treatments\, immunotherapy\, antibody-drug conjugates and screeni
  ng. It is on Thu 18 Feb 16–19:30 at Nationaltheatret Konferansesenter in
@@ -1159,44 +916,10 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:20261225-mentalisering-event-20270128@caritas-calendar
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261225T123044Z
 DTSTART;VALUE=DATE:20270128
-DTEND;VALUE=DATE:20270129
-SUMMARY:Event: Mentalisering
-DESCRIPTION:Introduction to mentalization-based therapy (MBT). Institutt fo
- r mentalisering runs a three-day course for people who work in mental heal
- th care. The dates are Thu 28 Jan\, Fri 29 Jan and Sat 30 Jan at Holbergs 
- Terrasse in Oslo. The price is NOK 8250 with lunch\, or NOK 7500 if you si
- gn up before January. There are 60 places. Sign up in advance: https://www
- .mentalisering.no/vare-kurs-/introduksjonskurs-i-mentalisering-og-mentalis
- eringsbasert-terapi-mbt
-URL:https://www.mentalisering.no/vare-kurs-/introduksjonskurs-i-mentaliseri
- ng-og-mentaliseringsbasert-terapi-mbt
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:20261225-mentalisering-event-20270129@caritas-calendar
-DTSTAMP:20261225T000000Z
-DTSTART;VALUE=DATE:20270129
-DTEND;VALUE=DATE:20270130
-SUMMARY:Event: Mentalisering
-DESCRIPTION:Introduction to mentalization-based therapy (MBT). Institutt fo
- r mentalisering runs a three-day course for people who work in mental heal
- th care. The dates are Thu 28 Jan\, Fri 29 Jan and Sat 30 Jan at Holbergs 
- Terrasse in Oslo. The price is NOK 8250 with lunch\, or NOK 7500 if you si
- gn up before January. There are 60 places. Sign up in advance: https://www
- .mentalisering.no/vare-kurs-/introduksjonskurs-i-mentalisering-og-mentalis
- eringsbasert-terapi-mbt
-URL:https://www.mentalisering.no/vare-kurs-/introduksjonskurs-i-mentaliseri
- ng-og-mentaliseringsbasert-terapi-mbt
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:20261225-mentalisering-event-20270130@caritas-calendar
-DTSTAMP:20261225T000000Z
-DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
-SUMMARY:Event: Mentalisering
+SUMMARY:Introduction to mentalization-based therapy (MBT)
 DESCRIPTION:Introduction to mentalization-based therapy (MBT). Institutt fo
  r mentalisering runs a three-day course for people who work in mental heal
  th care. The dates are Thu 28 Jan\, Fri 29 Jan and Sat 30 Jan at Holbergs 
@@ -1210,26 +933,10 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:20261225-metabolsk-event-20270318@caritas-calendar
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261225T123044Z
 DTSTART;VALUE=DATE:20270318
 DTEND;VALUE=DATE:20270319
-SUMMARY:★ Event: Metabolsk
-DESCRIPTION:Top pick: DM Arena on metabolic health. Dagens Medisin holds an
-  evening seminar on metabolic health in heart\, hormone\, kidney and gut m
- edicine. It is for health staff\, patient organisations and anyone interes
- ted. It is on Thu 18 Mar 16–19:30 at Nationaltheatret Konferansesenter i
- n Oslo\, with food from 16:00. It is free for health personnel\, organisat
- ions\, and health service and public employees. Sign up by 18 Mar: https:/
- /www.dagensmedisin.no/dmarena/dm-arena-metabolsk-helse/790072
-URL:https://www.dagensmedisin.no/dmarena/dm-arena-metabolsk-helse/790072
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:20261225-metabolsk-signup-20270318@caritas-calendar
-DTSTAMP:20261225T000000Z
-DTSTART;VALUE=DATE:20270318
-DTEND;VALUE=DATE:20270319
-SUMMARY:★ Sign up by: Metabolsk
+SUMMARY:★ DM Arena on metabolic health
 DESCRIPTION:Top pick: DM Arena on metabolic health. Dagens Medisin holds an
   evening seminar on metabolic health in heart\, hormone\, kidney and gut m
  edicine. It is for health staff\, patient organisations and anyone interes
@@ -1242,27 +949,10 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:20261225-migrene-event-20270413@caritas-calendar
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261225T123044Z
 DTSTART;VALUE=DATE:20270413
 DTEND;VALUE=DATE:20270414
-SUMMARY:★ Event: Migrene
-DESCRIPTION:Top pick: DM Arena on headache and migraine. Dagens Medisin hol
- ds a breakfast seminar for health staff\, industry\, health authorities an
- d patient organisations. It is on Tue 13 Apr 8–11 at Nationaltheatret Ko
- nferansesenter in Oslo\, with breakfast from 8:00. It is free for health p
- ersonnel\, organisations\, and health service and public employees. Places
-  are limited. Sign up by 13 Apr: https://www.dagensmedisin.no/dmarena/dm-a
- rena-hodepine-og-migrene/790211
-URL:https://www.dagensmedisin.no/dmarena/dm-arena-hodepine-og-migrene/79021
- 1
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:20261225-migrene-signup-20270413@caritas-calendar
-DTSTAMP:20261225T000000Z
-DTSTART;VALUE=DATE:20270413
-DTEND;VALUE=DATE:20270414
-SUMMARY:★ Sign up by: Migrene
+SUMMARY:★ DM Arena on headache and migraine
 DESCRIPTION:Top pick: DM Arena on headache and migraine. Dagens Medisin hol
  ds a breakfast seminar for health staff\, industry\, health authorities an
  d patient organisations. It is on Tue 13 Apr 8–11 at Nationaltheatret Ko
@@ -1276,25 +966,10 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:20261225-nakkesmerter-event-20270121@caritas-calendar
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261225T123044Z
 DTSTART;VALUE=DATE:20270121
-DTEND;VALUE=DATE:20270122
-SUMMARY:Event: Nakkesmerter
-DESCRIPTION:Neck pain conference. Volvat Nimi holds two days on neck pain\,
-  headache\, dizziness and recovery after trauma. It is for doctors\, physi
- otherapists\, chiropractors and other health personnel. The dates are Thu 
- 21 Jan and Fri 22 Jan at Meet Ullevaal in Oslo (also streamed). The price 
- is NOK 5950. Sign up by 17 Jan: https://www.nimi.no/tjenester/kurs/nakke20
- 27/
-URL:https://www.nimi.no/tjenester/kurs/nakke2027/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:20261225-nakkesmerter-event-20270122@caritas-calendar
-DTSTAMP:20261225T000000Z
-DTSTART;VALUE=DATE:20270122
 DTEND;VALUE=DATE:20270123
-SUMMARY:Event: Nakkesmerter
+SUMMARY:Neck pain conference
 DESCRIPTION:Neck pain conference. Volvat Nimi holds two days on neck pain\,
   headache\, dizziness and recovery after trauma. It is for doctors\, physi
  otherapists\, chiropractors and other health personnel. The dates are Thu 
@@ -1306,10 +981,10 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:20261225-nakkesmerter-signup-20270117@caritas-calendar
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261225T123044Z
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
-SUMMARY:Sign up by: Nakkesmerter
+SUMMARY:Sign up by today: Neck pain conference
 DESCRIPTION:Neck pain conference. Volvat Nimi holds two days on neck pain\,
   headache\, dizziness and recovery after trauma. It is for doctors\, physi
  otherapists\, chiropractors and other health personnel. The dates are Thu 
@@ -1321,25 +996,10 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:20261225-nav-samhandling-event-20270421@caritas-calendar
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261225T123045Z
 DTSTART;VALUE=DATE:20270421
 DTEND;VALUE=DATE:20270422
-SUMMARY:Event: Nav-samhandling
-DESCRIPTION:Møteplass Oslo on working with NAV. This evening course is abo
- ut how health services and NAV work together. It is for doctors\, NAV staf
- f and other health workers in hospitals and the municipality. It is on Wed
-  21 Apr 16:30–20 at Ullevål hospital in Oslo. It is free\, with food. S
- ign up by 21 Apr: https://www.kompetansebroen.no/kurs/moteplass-oslo-samha
- ndling-med-nav
-URL:https://www.kompetansebroen.no/kurs/moteplass-oslo-samhandling-med-nav
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:20261225-nav-samhandling-signup-20270421@caritas-calendar
-DTSTAMP:20261225T000000Z
-DTSTART;VALUE=DATE:20270421
-DTEND;VALUE=DATE:20270422
-SUMMARY:Sign up by: Nav-samhandling
+SUMMARY:Møteplass Oslo on working with NAV
 DESCRIPTION:Møteplass Oslo on working with NAV. This evening course is abo
  ut how health services and NAV work together. It is for doctors\, NAV staf
  f and other health workers in hospitals and the municipality. It is on Wed
@@ -1351,27 +1011,10 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:20261225-organchip-event-20270215@caritas-calendar
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261225T123045Z
 DTSTART;VALUE=DATE:20270215
-DTEND;VALUE=DATE:20270216
-SUMMARY:★ Event: Organchip
-DESCRIPTION:Top pick: NOR-MPS symposium on organoids and organ-on-chip. UiO
- 's Hybrid Technology Hub gathers academia and industry for two days of key
- notes\, posters\, and sessions on AI and technology. The dates are Mon 15 
- Feb and Tue 16 Feb 9–18 at Oslo Science Park (Forskningsparken) in Oslo.
-  The price is NOK 2000\, and places are limited. Sign up by 31 Dec: https:
- //www.med.uio.no/hth/english/news-and-events/events/2027/nor-mps-2027/2027
- _NOR_MPS_conference
-URL:https://www.med.uio.no/hth/english/news-and-events/events/2027/nor-mps-
- 2027/2027_NOR_MPS_conference
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:20261225-organchip-event-20270216@caritas-calendar
-DTSTAMP:20261225T000000Z
-DTSTART;VALUE=DATE:20270216
 DTEND;VALUE=DATE:20270217
-SUMMARY:★ Event: Organchip
+SUMMARY:★ NOR-MPS symposium on organoids and organ-on-chip
 DESCRIPTION:Top pick: NOR-MPS symposium on organoids and organ-on-chip. UiO
  's Hybrid Technology Hub gathers academia and industry for two days of key
  notes\, posters\, and sessions on AI and technology. The dates are Mon 15 
@@ -1385,10 +1028,11 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:20261225-organchip-signup-20261231@caritas-calendar
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261225T123045Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
-SUMMARY:★ Sign up by: Organchip
+SUMMARY:★ Sign up by today: NOR-MPS symposium on organoids and organ-on-c
+ hip
 DESCRIPTION:Top pick: NOR-MPS symposium on organoids and organ-on-chip. UiO
  's Hybrid Technology Hub gathers academia and industry for two days of key
  notes\, posters\, and sessions on AI and technology. The dates are Mon 15 
@@ -1402,10 +1046,10 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:20261225-organoidkurs-event-20270217@caritas-calendar
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261225T123045Z
 DTSTART;VALUE=DATE:20270217
 DTEND;VALUE=DATE:20270218
-SUMMARY:Event: Organoidkurs
+SUMMARY:NOR-MPS lab workshop
 DESCRIPTION:NOR-MPS lab workshop. Researchers\, students and lab profession
  als try an organ-on-chip platform\, 3D organoid culture\, automation and i
  maging at UiO's Hybrid Technology Hub. It is on Wed 17 Feb 9–14 at Domus
@@ -1418,10 +1062,10 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:20261225-organoidkurs-signup-20261231@caritas-calendar
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261225T123045Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
-SUMMARY:Sign up by: Organoidkurs
+SUMMARY:Sign up by today: NOR-MPS lab workshop
 DESCRIPTION:NOR-MPS lab workshop. Researchers\, students and lab profession
  als try an organ-on-chip platform\, 3D organoid culture\, automation and i
  maging at UiO's Hybrid Technology Hub. It is on Wed 17 Feb 9–14 at Domus
@@ -1434,10 +1078,10 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:20261225-osteoporose-event-20270119@caritas-calendar
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261225T123045Z
 DTSTART;VALUE=DATE:20270119
 DTEND;VALUE=DATE:20270120
-SUMMARY:Event: Osteoporose
+SUMMARY:Osteoporosis course (1 of 2)
 DESCRIPTION:Osteoporosis course. Diakonhjemmet hospital teaches diagnosis\,
   risk factors and treatment to GPs\, nurses\, physiotherapists and occupat
  ional therapists. The dates are Tue 19 Jan and Tue 26 Jan 8:30–15:30 at 
@@ -1450,10 +1094,10 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:20261225-osteoporose-event-20270126@caritas-calendar
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261225T123045Z
 DTSTART;VALUE=DATE:20270126
 DTEND;VALUE=DATE:20270127
-SUMMARY:Event: Osteoporose
+SUMMARY:Osteoporosis course (2 of 2)
 DESCRIPTION:Osteoporosis course. Diakonhjemmet hospital teaches diagnosis\,
   risk factors and treatment to GPs\, nurses\, physiotherapists and occupat
  ional therapists. The dates are Tue 19 Jan and Tue 26 Jan 8:30–15:30 at 
@@ -1466,10 +1110,10 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:20261225-osteoporose-signup-20270105@caritas-calendar
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261225T123045Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
-SUMMARY:Sign up by: Osteoporose
+SUMMARY:Sign up by today: Osteoporosis course
 DESCRIPTION:Osteoporosis course. Diakonhjemmet hospital teaches diagnosis\,
   risk factors and treatment to GPs\, nurses\, physiotherapists and occupat
  ional therapists. The dates are Tue 19 Jan and Tue 26 Jan 8:30–15:30 at 
@@ -1482,26 +1126,10 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:20261225-pasientkommunikasjon-event-20270216@caritas-calendar
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261225T123045Z
 DTSTART;VALUE=DATE:20270216
-DTEND;VALUE=DATE:20270217
-SUMMARY:Event: Pasientkommunikasjon
-DESCRIPTION:Clinical communication. Diakonhjemmet hospital runs a two-day c
- ourse on better conversations with patients\, with theory and practice. It
-  is for health personnel who meet patients. The dates are Tue 16 Feb and W
- ed 17 Feb 9–16 at Diakonhjemmet Sykehus in Oslo. The price is NOK 2800 w
- ith lunch. Sign up by 8 Feb: https://www.kompetansebroen.no/kurs/tverrfagl
- ig-kurs-i-klinisk-kommunikasjon-2
-URL:https://www.kompetansebroen.no/kurs/tverrfaglig-kurs-i-klinisk-kommunik
- asjon-2
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:20261225-pasientkommunikasjon-event-20270217@caritas-calendar
-DTSTAMP:20261225T000000Z
-DTSTART;VALUE=DATE:20270217
 DTEND;VALUE=DATE:20270218
-SUMMARY:Event: Pasientkommunikasjon
+SUMMARY:Clinical communication
 DESCRIPTION:Clinical communication. Diakonhjemmet hospital runs a two-day c
  ourse on better conversations with patients\, with theory and practice. It
   is for health personnel who meet patients. The dates are Tue 16 Feb and W
@@ -1514,10 +1142,10 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:20261225-pasientkommunikasjon-signup-20270208@caritas-calendar
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261225T123045Z
 DTSTART;VALUE=DATE:20270208
 DTEND;VALUE=DATE:20270209
-SUMMARY:Sign up by: Pasientkommunikasjon
+SUMMARY:Sign up by today: Clinical communication
 DESCRIPTION:Clinical communication. Diakonhjemmet hospital runs a two-day c
  ourse on better conversations with patients\, with theory and practice. It
   is for health personnel who meet patients. The dates are Tue 16 Feb and W
@@ -1530,26 +1158,10 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:20261225-personsentrert-event-20270216@caritas-calendar
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261225T123045Z
 DTSTART;VALUE=DATE:20270216
-DTEND;VALUE=DATE:20270217
-SUMMARY:Event: Personsentrert
-DESCRIPTION:Learn to teach the VIPS practice model. The Norwegian National 
- Centre for Ageing and Health trains course leaders in this method for pers
- on-centred care in municipal health services. The dates are Tue 16 Feb and
-  Wed 17 Feb 8:30–15:30 in Oslo\, but the venue is not stated. The price 
- is NOK 4800. Sign up by 6 Jan: https://butikk.aldringoghelse.no/vaar-2027/
- vpm-vips-praksismodell-kursholderkurs
-URL:https://butikk.aldringoghelse.no/vaar-2027/vpm-vips-praksismodell-kursh
- olderkurs
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:20261225-personsentrert-event-20270217@caritas-calendar
-DTSTAMP:20261225T000000Z
-DTSTART;VALUE=DATE:20270217
 DTEND;VALUE=DATE:20270218
-SUMMARY:Event: Personsentrert
+SUMMARY:Learn to teach the VIPS practice model
 DESCRIPTION:Learn to teach the VIPS practice model. The Norwegian National 
  Centre for Ageing and Health trains course leaders in this method for pers
  on-centred care in municipal health services. The dates are Tue 16 Feb and
@@ -1562,10 +1174,10 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:20261225-personsentrert-signup-20270106@caritas-calendar
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261225T123045Z
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
-SUMMARY:Sign up by: Personsentrert
+SUMMARY:Sign up by today: Learn to teach the VIPS practice model
 DESCRIPTION:Learn to teach the VIPS practice model. The Norwegian National 
  Centre for Ageing and Health trains course leaders in this method for pers
  on-centred care in municipal health services. The dates are Tue 16 Feb and
@@ -1578,27 +1190,10 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:20261225-publisering-event-20270201@caritas-calendar
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261225T123045Z
 DTSTART;VALUE=DATE:20270201
-DTEND;VALUE=DATE:20270202
-SUMMARY:Event: Publisering
-DESCRIPTION:Scientific writing in medicine. UiO and Oslo University Hospita
- l run a two-day course where you get feedback on your own abstract. The te
- achers come from the New England Journal of Medicine and Annals of Interna
- l Medicine. The dates are Mon 1 Feb and Tue 2 Feb 8:30–16 at Legenes hus
-  in Oslo\, in English. The price is NOK 7300 with lunch\, and places are l
- imited. Sign up in advance: https://www.med.uio.no/helsam/english/research
- /groups/clinical-effectiveness/events/2025/course-medical-publishing.html
-URL:https://www.med.uio.no/helsam/english/research/groups/clinical-effectiv
- eness/events/2025/course-medical-publishing.html
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:20261225-publisering-event-20270202@caritas-calendar
-DTSTAMP:20261225T000000Z
-DTSTART;VALUE=DATE:20270202
 DTEND;VALUE=DATE:20270203
-SUMMARY:Event: Publisering
+SUMMARY:Scientific writing in medicine
 DESCRIPTION:Scientific writing in medicine. UiO and Oslo University Hospita
  l run a two-day course where you get feedback on your own abstract. The te
  achers come from the New England Journal of Medicine and Annals of Interna
@@ -1612,44 +1207,10 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:20261225-rehabilitering-event-20270405@caritas-calendar
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261225T123045Z
 DTSTART;VALUE=DATE:20270405
-DTEND;VALUE=DATE:20270406
-SUMMARY:Event: Rehabilitering
-DESCRIPTION:Rehabiliteringskonferansen 2027. The Norwegian Hospital and Hea
- lth Service Association (NSH) covers public health\, rehabilitation at hom
- e\, how to measure results\, and preparedness with lessons from Ukraine. T
- he dates are Mon 5 Apr and Tue 6 Apr at Oslo Kongressenter in Oslo\, in No
- rwegian. The price is NOK 8750\, or NOK 7750 for members. Sign up by 5 Apr
- : https://www.nsh.no/rehabiliteringskonferansen-2027-hvordan-bygger-vi-en-
- hverdagssterk-tjeneste.6739780-372304.html
-URL:https://www.nsh.no/rehabiliteringskonferansen-2027-hvordan-bygger-vi-en
- -hverdagssterk-tjeneste.6739780-372304.html
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:20261225-rehabilitering-event-20270406@caritas-calendar
-DTSTAMP:20261225T000000Z
-DTSTART;VALUE=DATE:20270406
 DTEND;VALUE=DATE:20270407
-SUMMARY:Event: Rehabilitering
-DESCRIPTION:Rehabiliteringskonferansen 2027. The Norwegian Hospital and Hea
- lth Service Association (NSH) covers public health\, rehabilitation at hom
- e\, how to measure results\, and preparedness with lessons from Ukraine. T
- he dates are Mon 5 Apr and Tue 6 Apr at Oslo Kongressenter in Oslo\, in No
- rwegian. The price is NOK 8750\, or NOK 7750 for members. Sign up by 5 Apr
- : https://www.nsh.no/rehabiliteringskonferansen-2027-hvordan-bygger-vi-en-
- hverdagssterk-tjeneste.6739780-372304.html
-URL:https://www.nsh.no/rehabiliteringskonferansen-2027-hvordan-bygger-vi-en
- -hverdagssterk-tjeneste.6739780-372304.html
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:20261225-rehabilitering-signup-20270405@caritas-calendar
-DTSTAMP:20261225T000000Z
-DTSTART;VALUE=DATE:20270405
-DTEND;VALUE=DATE:20270406
-SUMMARY:Sign up by: Rehabilitering
+SUMMARY:Rehabiliteringskonferansen 2027
 DESCRIPTION:Rehabiliteringskonferansen 2027. The Norwegian Hospital and Hea
  lth Service Association (NSH) covers public health\, rehabilitation at hom
  e\, how to measure results\, and preparedness with lessons from Ukraine. T
@@ -1663,24 +1224,10 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:20261225-saarbehandling-event-20270204@caritas-calendar
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261225T123045Z
 DTSTART;VALUE=DATE:20270204
-DTEND;VALUE=DATE:20270205
-SUMMARY:Event: Saarbehandling
-DESCRIPTION:NIFS wound care congress. The association covers venous wounds 
- and wounds that need surgery\, with compression\, biopsy\, skin grafts and
-  advanced wound care. The dates are Thu 4 Feb and Fri 5 Feb at Clarion Hot
- el The Hub in Oslo\, in Norwegian. The price is NOK 5000\, and from NOK 40
- 00 for members. Sign up in advance: https://www.nifs-saar.no/oslo-2027
-URL:https://www.nifs-saar.no/oslo-2027
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:20261225-saarbehandling-event-20270205@caritas-calendar
-DTSTAMP:20261225T000000Z
-DTSTART;VALUE=DATE:20270205
 DTEND;VALUE=DATE:20270206
-SUMMARY:Event: Saarbehandling
+SUMMARY:NIFS wound care congress
 DESCRIPTION:NIFS wound care congress. The association covers venous wounds 
  and wounds that need surgery\, with compression\, biopsy\, skin grafts and
   advanced wound care. The dates are Thu 4 Feb and Fri 5 Feb at Clarion Hot
@@ -1691,52 +1238,10 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:20261225-simulering-event-20270209@caritas-calendar
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261225T123045Z
 DTSTART;VALUE=DATE:20270209
-DTEND;VALUE=DATE:20270210
-SUMMARY:Event: Simulering
-DESCRIPTION:Train-the-Trainer in simulation\, February. Oslo University Hos
- pital runs a three-day basic course for health personnel who want to lead 
- simulation training\, and you practise the facilitator role yourself. The 
- dates are Tue 9 Feb\, Wed 10 Feb and Thu 11 Feb 8–16 at Oslo University 
- Hospital in Oslo\, with 12–24 places. The organiser has not stated a pri
- ce. Sign up in advance by email: https://www.oslo-universitetssykehus.no/f
- ag-og-forskning/nasjonale-og-regionale-tjenester/koordinerende-enhet-for-m
- edisinsk-simulering-i-helse-sor-ost-regsim-sor-ost/train-the-trainer-i-hel
- sefaglig-simulering-9-februar27/
-URL:https://www.oslo-universitetssykehus.no/fag-og-forskning/nasjonale-og-r
- egionale-tjenester/koordinerende-enhet-for-medisinsk-simulering-i-helse-so
- r-ost-regsim-sor-ost/train-the-trainer-i-helsefaglig-simulering-9-februar2
- 7/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:20261225-simulering-event-20270210@caritas-calendar
-DTSTAMP:20261225T000000Z
-DTSTART;VALUE=DATE:20270210
-DTEND;VALUE=DATE:20270211
-SUMMARY:Event: Simulering
-DESCRIPTION:Train-the-Trainer in simulation\, February. Oslo University Hos
- pital runs a three-day basic course for health personnel who want to lead 
- simulation training\, and you practise the facilitator role yourself. The 
- dates are Tue 9 Feb\, Wed 10 Feb and Thu 11 Feb 8–16 at Oslo University 
- Hospital in Oslo\, with 12–24 places. The organiser has not stated a pri
- ce. Sign up in advance by email: https://www.oslo-universitetssykehus.no/f
- ag-og-forskning/nasjonale-og-regionale-tjenester/koordinerende-enhet-for-m
- edisinsk-simulering-i-helse-sor-ost-regsim-sor-ost/train-the-trainer-i-hel
- sefaglig-simulering-9-februar27/
-URL:https://www.oslo-universitetssykehus.no/fag-og-forskning/nasjonale-og-r
- egionale-tjenester/koordinerende-enhet-for-medisinsk-simulering-i-helse-so
- r-ost-regsim-sor-ost/train-the-trainer-i-helsefaglig-simulering-9-februar2
- 7/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:20261225-simulering-event-20270211@caritas-calendar
-DTSTAMP:20261225T000000Z
-DTSTART;VALUE=DATE:20270211
 DTEND;VALUE=DATE:20270212
-SUMMARY:Event: Simulering
+SUMMARY:Train-the-Trainer in simulation\, February
 DESCRIPTION:Train-the-Trainer in simulation\, February. Oslo University Hos
  pital runs a three-day basic course for health personnel who want to lead 
  simulation training\, and you practise the facilitator role yourself. The 
@@ -1754,50 +1259,10 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:20261225-simuleringskurs-event-20270420@caritas-calendar
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261225T123045Z
 DTSTART;VALUE=DATE:20270420
-DTEND;VALUE=DATE:20270421
-SUMMARY:Event: Simuleringskurs
-DESCRIPTION:Train-the-Trainer in simulation\, April. Oslo University Hospit
- al runs a three-day basic course for health personnel who want to lead sim
- ulation training. The dates are Tue 20 Apr\, Wed 21 Apr and Thu 22 Apr 8
- –16 at Oslo University Hospital in Oslo\, with 12–24 places. The organ
- iser has not stated a price. Sign up in advance by email: https://www.oslo
- -universitetssykehus.no/fag-og-forskning/nasjonale-og-regionale-tjenester/
- koordinerende-enhet-for-medisinsk-simulering-i-helse-sor-ost-regsim-sor-os
- t/train-the-trainer-i-helsefaglig-simulering-20-april27/
-URL:https://www.oslo-universitetssykehus.no/fag-og-forskning/nasjonale-og-r
- egionale-tjenester/koordinerende-enhet-for-medisinsk-simulering-i-helse-so
- r-ost-regsim-sor-ost/train-the-trainer-i-helsefaglig-simulering-20-april27
- /
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:20261225-simuleringskurs-event-20270421@caritas-calendar
-DTSTAMP:20261225T000000Z
-DTSTART;VALUE=DATE:20270421
-DTEND;VALUE=DATE:20270422
-SUMMARY:Event: Simuleringskurs
-DESCRIPTION:Train-the-Trainer in simulation\, April. Oslo University Hospit
- al runs a three-day basic course for health personnel who want to lead sim
- ulation training. The dates are Tue 20 Apr\, Wed 21 Apr and Thu 22 Apr 8
- –16 at Oslo University Hospital in Oslo\, with 12–24 places. The organ
- iser has not stated a price. Sign up in advance by email: https://www.oslo
- -universitetssykehus.no/fag-og-forskning/nasjonale-og-regionale-tjenester/
- koordinerende-enhet-for-medisinsk-simulering-i-helse-sor-ost-regsim-sor-os
- t/train-the-trainer-i-helsefaglig-simulering-20-april27/
-URL:https://www.oslo-universitetssykehus.no/fag-og-forskning/nasjonale-og-r
- egionale-tjenester/koordinerende-enhet-for-medisinsk-simulering-i-helse-so
- r-ost-regsim-sor-ost/train-the-trainer-i-helsefaglig-simulering-20-april27
- /
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:20261225-simuleringskurs-event-20270422@caritas-calendar
-DTSTAMP:20261225T000000Z
-DTSTART;VALUE=DATE:20270422
 DTEND;VALUE=DATE:20270423
-SUMMARY:Event: Simuleringskurs
+SUMMARY:Train-the-Trainer in simulation\, April
 DESCRIPTION:Train-the-Trainer in simulation\, April. Oslo University Hospit
  al runs a three-day basic course for health personnel who want to lead sim
  ulation training. The dates are Tue 20 Apr\, Wed 21 Apr and Thu 22 Apr 8
@@ -1814,10 +1279,10 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:20261225-skrivekveld-event-20270308@caritas-calendar
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261225T123045Z
 DTSTART;VALUE=DATE:20270308
 DTEND;VALUE=DATE:20270309
-SUMMARY:Event: Skrivekveld
+SUMMARY:Life Science Writing Club\, March
 DESCRIPTION:Life Science Writing Club\, March. UiO Library invites research
  ers\, PhD candidates and postdocs in the life sciences to write together (
  Shut Up & Write)\, with a light meal. It is on Mon 8 Mar 16–19:30 at the
@@ -1831,10 +1296,10 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:20261225-skrivetid-event-20270208@caritas-calendar
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261225T123045Z
 DTSTART;VALUE=DATE:20270208
 DTEND;VALUE=DATE:20270209
-SUMMARY:Event: Skrivetid
+SUMMARY:Life Science Writing Club\, February
 DESCRIPTION:Life Science Writing Club\, February. UiO Library invites resea
  rchers\, PhD candidates and postdocs in the life sciences to write togethe
  r (Shut Up & Write)\, with a light meal. It is on Mon 8 Feb 16–19:30 at 
@@ -1848,26 +1313,10 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:20261225-smertebehandling-event-20270218@caritas-calendar
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261225T123045Z
 DTSTART;VALUE=DATE:20270218
-DTEND;VALUE=DATE:20270219
-SUMMARY:Event: Smertebehandling
-DESCRIPTION:Teamwork in pain treatment. Oslo University Hospital runs a two
- -day course for doctors\, psychologists\, nurses and physiotherapists. The
-  dates are Thu 18 Feb and Fri 19 Feb 9–16 at the pain clinic at Ullevål
-  hospital in Oslo. The price is NOK 5300 with food. Sign up by 4 Feb: http
- s://www.kompetansebroen.no/kurs/tverrprofesjonell-samhandling-i-smertebeha
- ndling-klinisk-emnekurs-2
-URL:https://www.kompetansebroen.no/kurs/tverrprofesjonell-samhandling-i-sme
- rtebehandling-klinisk-emnekurs-2
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:20261225-smertebehandling-event-20270219@caritas-calendar
-DTSTAMP:20261225T000000Z
-DTSTART;VALUE=DATE:20270219
 DTEND;VALUE=DATE:20270220
-SUMMARY:Event: Smertebehandling
+SUMMARY:Teamwork in pain treatment
 DESCRIPTION:Teamwork in pain treatment. Oslo University Hospital runs a two
  -day course for doctors\, psychologists\, nurses and physiotherapists. The
   dates are Thu 18 Feb and Fri 19 Feb 9–16 at the pain clinic at Ullevål
@@ -1880,10 +1329,10 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:20261225-smertebehandling-signup-20270204@caritas-calendar
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261225T123045Z
 DTSTART;VALUE=DATE:20270204
 DTEND;VALUE=DATE:20270205
-SUMMARY:Sign up by: Smertebehandling
+SUMMARY:Sign up by today: Teamwork in pain treatment
 DESCRIPTION:Teamwork in pain treatment. Oslo University Hospital runs a two
  -day course for doctors\, psychologists\, nurses and physiotherapists. The
   dates are Thu 18 Feb and Fri 19 Feb 9–16 at the pain clinic at Ullevål
@@ -1896,10 +1345,10 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:20261225-spiseforstyrrelser-event-20270414@caritas-calendar
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261225T123045Z
 DTSTART;VALUE=DATE:20270414
 DTEND;VALUE=DATE:20270415
-SUMMARY:Event: Spiseforstyrrelser
+SUMMARY:Treating eating disorders
 DESCRIPTION:Treating eating disorders. Lovisenberg hospital runs a morning 
  course on the main principles\, for health staff of all professions who wo
  rk with these patients. It is on Wed 14 Apr 8:30–11:30 at Lovisenberggat
@@ -1911,10 +1360,10 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:20261225-spiseforstyrrelser-signup-20270407@caritas-calendar
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261225T123045Z
 DTSTART;VALUE=DATE:20270407
 DTEND;VALUE=DATE:20270408
-SUMMARY:Sign up by: Spiseforstyrrelser
+SUMMARY:Sign up by today: Treating eating disorders
 DESCRIPTION:Treating eating disorders. Lovisenberg hospital runs a morning 
  course on the main principles\, for health staff of all professions who wo
  rk with these patients. It is on Wed 14 Apr 8:30–11:30 at Lovisenberggat
@@ -1926,42 +1375,10 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:20261225-sykehusledelse-event-20270204@caritas-calendar
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261225T123045Z
 DTSTART;VALUE=DATE:20270204
-DTEND;VALUE=DATE:20270205
-SUMMARY:Event: Sykehusledelse
-DESCRIPTION:Lederkonferansen 2027. The Norwegian Hospital and Health Servic
- e Association (NSH) holds two days on change\, politics and AI for leaders
-  in the health services. The dates are Thu 4 Feb and Fri 5 Feb at Oslo Kon
- gressenter in Oslo\, mostly in Norwegian. The price is NOK 9500\, or NOK 8
- 500 for members. Sign up by 4 Feb: https://www.nsh.no/lederkonferansen-202
- 7-fremtidens-ledelse.6752331-375023.html
-URL:https://www.nsh.no/lederkonferansen-2027-fremtidens-ledelse.6752331-375
- 023.html
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:20261225-sykehusledelse-event-20270205@caritas-calendar
-DTSTAMP:20261225T000000Z
-DTSTART;VALUE=DATE:20270205
 DTEND;VALUE=DATE:20270206
-SUMMARY:Event: Sykehusledelse
-DESCRIPTION:Lederkonferansen 2027. The Norwegian Hospital and Health Servic
- e Association (NSH) holds two days on change\, politics and AI for leaders
-  in the health services. The dates are Thu 4 Feb and Fri 5 Feb at Oslo Kon
- gressenter in Oslo\, mostly in Norwegian. The price is NOK 9500\, or NOK 8
- 500 for members. Sign up by 4 Feb: https://www.nsh.no/lederkonferansen-202
- 7-fremtidens-ledelse.6752331-375023.html
-URL:https://www.nsh.no/lederkonferansen-2027-fremtidens-ledelse.6752331-375
- 023.html
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:20261225-sykehusledelse-signup-20270204@caritas-calendar
-DTSTAMP:20261225T000000Z
-DTSTART;VALUE=DATE:20270204
-DTEND;VALUE=DATE:20270205
-SUMMARY:Sign up by: Sykehusledelse
+SUMMARY:Lederkonferansen 2027
 DESCRIPTION:Lederkonferansen 2027. The Norwegian Hospital and Health Servic
  e Association (NSH) holds two days on change\, politics and AI for leaders
   in the health services. The dates are Thu 4 Feb and Fri 5 Feb at Oslo Kon
@@ -1974,26 +1391,10 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:20261225-sykepleieteknologi-event-20270217@caritas-calendar
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261225T123045Z
 DTSTART;VALUE=DATE:20270217
-DTEND;VALUE=DATE:20270218
-SUMMARY:Event: Sykepleieteknologi
-DESCRIPTION:National e-health conference for nurses. The Norwegian Nurses O
- rganisation (NSF) covers how technology changes nursing and health service
- s. The dates are Wed 17 Feb and Thu 18 Feb at Thon Hotel Storo in Oslo. No
- n-members can come and pay NOK 2800\, and NSF members pay NOK 800. The hot
- el day package is NOK 1910 on top. Sign up in advance: https://www.nsf.no/
- fg/e-helse-nsf/nyheter/na-kan-du-melde-deg-pa-nsfs-e-helsekonferanse-2027
-URL:https://www.nsf.no/fg/e-helse-nsf/nyheter/na-kan-du-melde-deg-pa-nsfs-e
- -helsekonferanse-2027
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:20261225-sykepleieteknologi-event-20270218@caritas-calendar
-DTSTAMP:20261225T000000Z
-DTSTART;VALUE=DATE:20270218
 DTEND;VALUE=DATE:20270219
-SUMMARY:Event: Sykepleieteknologi
+SUMMARY:National e-health conference for nurses
 DESCRIPTION:National e-health conference for nurses. The Norwegian Nurses O
  rganisation (NSF) covers how technology changes nursing and health service
  s. The dates are Wed 17 Feb and Thu 18 Feb at Thon Hotel Storo in Oslo. No
@@ -2006,10 +1407,10 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:20261225-tysklandsmarked-event-20270216@caritas-calendar
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261225T123045Z
 DTSTART;VALUE=DATE:20270216
 DTEND;VALUE=DATE:20270217
-SUMMARY:Event: Tysklandsmarked
+SUMMARY:Germany's healthcare market in 2027
 DESCRIPTION:Germany's healthcare market in 2027. Norway Health Tech and For
  vis Mazars hold a workshop on what the German healthcare reforms mean for 
  Norwegian medtech and health-tech companies. It is on Tue 16 Feb 8:30–13
@@ -2023,10 +1424,10 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:20261225-verdighet-event-20270217@caritas-calendar
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261225T123045Z
 DTSTART;VALUE=DATE:20270217
 DTEND;VALUE=DATE:20270218
-SUMMARY:Event: Verdighet
+SUMMARY:From humiliation to dignity
 DESCRIPTION:From humiliation to dignity. A doctor and clinical psychologist
   gives an open lecture on humiliation\, dignity and peace\, based on five 
  decades of research. It is on Wed 17 Feb 15–17 at UiO's Department of Ps
