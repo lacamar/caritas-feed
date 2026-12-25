@@ -945,4 +945,19 @@ DESCRIPTION:The Norwegian Medical Association (Legeforeningen\, central Osl
 URL:https://www.finn.no/job/ad/482545859
 TRANSP:TRANSPARENT
 END:VEVENT
+BEGIN:VEVENT
+UID:20261225-globalhelse-deadline-20270111@caritas-calendar
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270112
+SUMMARY:Deadline: Globalhelse
+DESCRIPTION:Save the Children Norway (Redd Barna\, Oslo) is hiring a senior
+  adviser in global health and nutrition (policy\, advocacy and programme s
+ upport\, including maternal\, child and reproductive health)\, permanent f
+ ull-time\, master's plus experience in international development work on g
+ lobal health\, very good Norwegian and English\, deadline Mon 11 Jan: http
+ s://www.finn.no/job/ad/483029326
+URL:https://www.finn.no/job/ad/483029326
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR
