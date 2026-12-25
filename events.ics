@@ -864,6 +864,36 @@ URL:https://hjertetoghjernen.no/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:20261225-kvinnehelse-event-20270206@caritas-calendar
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+SUMMARY:Event: Kvinnehelse
+DESCRIPTION:Kvinnehelsekonferansen is a two-day conference on women's healt
+ h (hormones\, menopause\, migraine\, concussion\, exercise) for doctors\, 
+ physiotherapists and others who treat women\, at Thon Hotel Storo in Oslo\
+ , Sat 6 Feb and Sun 7 Feb\, NOK 5995 for both days or NOK 3495 for one day
+  (cheaper for full-time students)\, sign up in advance: https://www.kongre
+ sspartner.no/no/kvinnehelsekonferansen-2027
+URL:https://www.kongresspartner.no/no/kvinnehelsekonferansen-2027
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261225-kvinnehelse-event-20270207@caritas-calendar
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270207
+DTEND;VALUE=DATE:20270208
+SUMMARY:Event: Kvinnehelse
+DESCRIPTION:Kvinnehelsekonferansen is a two-day conference on women's healt
+ h (hormones\, menopause\, migraine\, concussion\, exercise) for doctors\, 
+ physiotherapists and others who treat women\, at Thon Hotel Storo in Oslo\
+ , Sat 6 Feb and Sun 7 Feb\, NOK 5995 for both days or NOK 3495 for one day
+  (cheaper for full-time students)\, sign up in advance: https://www.kongre
+ sspartner.no/no/kvinnehelsekonferansen-2027
+URL:https://www.kongresspartner.no/no/kvinnehelsekonferansen-2027
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:20261225-legemiddeldistribusjon-event-20270317@caritas-calendar
 DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20270317
@@ -981,6 +1011,54 @@ URL:https://www.dagensmedisin.no/dmarena/dm-arena-lungekreft/785819
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:20261225-mentalisering-event-20270128@caritas-calendar
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270129
+SUMMARY:Event: Mentalisering
+DESCRIPTION:Institutt for mentalisering is running an introductory course i
+ n mentalization-based therapy (MBT) for people who work in mental health c
+ are\, at Holbergs Terrasse in Oslo\, Thu 28 Jan\, Fri 29 Jan and Sat 30 Ja
+ n\, NOK 8250 from January with lunch (NOK 7500 before that)\, 60 places\, 
+ sign up in advance: https://www.mentalisering.no/vare-kurs-/introduksjonsk
+ urs-i-mentalisering-og-mentaliseringsbasert-terapi-mbt
+URL:https://www.mentalisering.no/vare-kurs-/introduksjonskurs-i-mentaliseri
+ ng-og-mentaliseringsbasert-terapi-mbt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261225-mentalisering-event-20270129@caritas-calendar
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:Event: Mentalisering
+DESCRIPTION:Institutt for mentalisering is running an introductory course i
+ n mentalization-based therapy (MBT) for people who work in mental health c
+ are\, at Holbergs Terrasse in Oslo\, Thu 28 Jan\, Fri 29 Jan and Sat 30 Ja
+ n\, NOK 8250 from January with lunch (NOK 7500 before that)\, 60 places\, 
+ sign up in advance: https://www.mentalisering.no/vare-kurs-/introduksjonsk
+ urs-i-mentalisering-og-mentaliseringsbasert-terapi-mbt
+URL:https://www.mentalisering.no/vare-kurs-/introduksjonskurs-i-mentaliseri
+ ng-og-mentaliseringsbasert-terapi-mbt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261225-mentalisering-event-20270130@caritas-calendar
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:Event: Mentalisering
+DESCRIPTION:Institutt for mentalisering is running an introductory course i
+ n mentalization-based therapy (MBT) for people who work in mental health c
+ are\, at Holbergs Terrasse in Oslo\, Thu 28 Jan\, Fri 29 Jan and Sat 30 Ja
+ n\, NOK 8250 from January with lunch (NOK 7500 before that)\, 60 places\, 
+ sign up in advance: https://www.mentalisering.no/vare-kurs-/introduksjonsk
+ urs-i-mentalisering-og-mentaliseringsbasert-terapi-mbt
+URL:https://www.mentalisering.no/vare-kurs-/introduksjonskurs-i-mentaliseri
+ ng-og-mentaliseringsbasert-terapi-mbt
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:20261225-metabolsk-event-20270318@caritas-calendar
 DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20270318
@@ -1044,6 +1122,48 @@ DESCRIPTION:Top pick: Dagens Medisin is hosting a breakfast seminar on head
  ne/790211
 URL:https://www.dagensmedisin.no/dmarena/dm-arena-hodepine-og-migrene/79021
  1
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261225-nakkesmerter-event-20270121@caritas-calendar
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270122
+SUMMARY:Event: Nakkesmerter
+DESCRIPTION:Volvat Nimi is holding a two-day conference on neck pain\, head
+ ache\, dizziness and recovery after trauma\, for health personnel (doctors
+ \, physiotherapists\, chiropractors and others)\, at Meet Ullevaal in Oslo
+  (also streamed)\, Thu 21 Jan and Fri 22 Jan\, NOK 5950\, sign up by 17 Ja
+ n: https://www.nimi.no/tjenester/kurs/nakke2027/
+URL:https://www.nimi.no/tjenester/kurs/nakke2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261225-nakkesmerter-event-20270122@caritas-calendar
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+SUMMARY:Event: Nakkesmerter
+DESCRIPTION:Volvat Nimi is holding a two-day conference on neck pain\, head
+ ache\, dizziness and recovery after trauma\, for health personnel (doctors
+ \, physiotherapists\, chiropractors and others)\, at Meet Ullevaal in Oslo
+  (also streamed)\, Thu 21 Jan and Fri 22 Jan\, NOK 5950\, sign up by 17 Ja
+ n: https://www.nimi.no/tjenester/kurs/nakke2027/
+URL:https://www.nimi.no/tjenester/kurs/nakke2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261225-nakkesmerter-signup-20270117@caritas-calendar
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:Sign up by: Nakkesmerter
+DESCRIPTION:Volvat Nimi is holding a two-day conference on neck pain\, head
+ ache\, dizziness and recovery after trauma\, for health personnel (doctors
+ \, physiotherapists\, chiropractors and others)\, at Meet Ullevaal in Oslo
+  (also streamed)\, Thu 21 Jan and Fri 22 Jan\, NOK 5950\, sign up by 17 Ja
+ n: https://www.nimi.no/tjenester/kurs/nakke2027/
+URL:https://www.nimi.no/tjenester/kurs/nakke2027/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -1237,6 +1357,66 @@ DESCRIPTION:The wound-care association NIFS is holding a two-day congress o
  eb and Fri 5 Feb\, in Norwegian\, NOK 5000 (members from NOK 4000)\, sign 
  up in advance: https://www.nifs-saar.no/oslo-2027
 URL:https://www.nifs-saar.no/oslo-2027
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261225-simulering-event-20270209@caritas-calendar
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270209
+DTEND;VALUE=DATE:20270210
+SUMMARY:Event: Simulering
+DESCRIPTION:Oslo University Hospital is running Train-the-Trainer\, a three
+ -day basic course for health personnel who want to lead simulation trainin
+ g (you practise the facilitator role yourself)\, 12–24 places\, at Oslo 
+ University Hospital in Oslo\, Tue 9 Feb\, Wed 10 Feb and Thu 11 Feb 8–16
+ \, price not stated\, sign up in advance by email: https://www.oslo-univer
+ sitetssykehus.no/fag-og-forskning/nasjonale-og-regionale-tjenester/koordin
+ erende-enhet-for-medisinsk-simulering-i-helse-sor-ost-regsim-sor-ost/train
+ -the-trainer-i-helsefaglig-simulering-9-februar27/
+URL:https://www.oslo-universitetssykehus.no/fag-og-forskning/nasjonale-og-r
+ egionale-tjenester/koordinerende-enhet-for-medisinsk-simulering-i-helse-so
+ r-ost-regsim-sor-ost/train-the-trainer-i-helsefaglig-simulering-9-februar2
+ 7/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261225-simulering-event-20270210@caritas-calendar
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270210
+DTEND;VALUE=DATE:20270211
+SUMMARY:Event: Simulering
+DESCRIPTION:Oslo University Hospital is running Train-the-Trainer\, a three
+ -day basic course for health personnel who want to lead simulation trainin
+ g (you practise the facilitator role yourself)\, 12–24 places\, at Oslo 
+ University Hospital in Oslo\, Tue 9 Feb\, Wed 10 Feb and Thu 11 Feb 8–16
+ \, price not stated\, sign up in advance by email: https://www.oslo-univer
+ sitetssykehus.no/fag-og-forskning/nasjonale-og-regionale-tjenester/koordin
+ erende-enhet-for-medisinsk-simulering-i-helse-sor-ost-regsim-sor-ost/train
+ -the-trainer-i-helsefaglig-simulering-9-februar27/
+URL:https://www.oslo-universitetssykehus.no/fag-og-forskning/nasjonale-og-r
+ egionale-tjenester/koordinerende-enhet-for-medisinsk-simulering-i-helse-so
+ r-ost-regsim-sor-ost/train-the-trainer-i-helsefaglig-simulering-9-februar2
+ 7/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261225-simulering-event-20270211@caritas-calendar
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270211
+DTEND;VALUE=DATE:20270212
+SUMMARY:Event: Simulering
+DESCRIPTION:Oslo University Hospital is running Train-the-Trainer\, a three
+ -day basic course for health personnel who want to lead simulation trainin
+ g (you practise the facilitator role yourself)\, 12–24 places\, at Oslo 
+ University Hospital in Oslo\, Tue 9 Feb\, Wed 10 Feb and Thu 11 Feb 8–16
+ \, price not stated\, sign up in advance by email: https://www.oslo-univer
+ sitetssykehus.no/fag-og-forskning/nasjonale-og-regionale-tjenester/koordin
+ erende-enhet-for-medisinsk-simulering-i-helse-sor-ost-regsim-sor-ost/train
+ -the-trainer-i-helsefaglig-simulering-9-februar27/
+URL:https://www.oslo-universitetssykehus.no/fag-og-forskning/nasjonale-og-r
+ egionale-tjenester/koordinerende-enhet-for-medisinsk-simulering-i-helse-so
+ r-ost-regsim-sor-ost/train-the-trainer-i-helsefaglig-simulering-9-februar2
+ 7/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
