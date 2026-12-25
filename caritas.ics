@@ -1032,6 +1032,42 @@ URL:https://arbeidsplassen.nav.no/stillinger/stilling/c9393374-633e-4d09-88
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:20261225-enzymdesign-deadline-20270124@caritas-calendar
+DTSTAMP:20261225T165021Z
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+SUMMARY:Deadline: PhD on the design of copper enzymes\, NMBU
+DESCRIPTION:PhD on the design of copper enzymes\, NMBU. The Norwegian Unive
+ rsity of Life Sciences (NMBU\, Ås) has a 3-year PhD fellowship in enzyme 
+ design. You clone\, produce and purify enzymes\, and test them on tough ma
+ terials such as nylon. You also learn to use AI tools for protein design. 
+ You need a master's in chemistry\, biochemistry or biotechnology\, with gr
+ ade B or better\, and good English. Lab experience with cloning and protei
+ n purification helps. Deadline Sun 24 Jan: https://arbeidsplassen.nav.no/s
+ tillinger/stilling/83f2b076-5fc1-45d7-bb70-494e01039dc8
+URL:https://arbeidsplassen.nav.no/stillinger/stilling/83f2b076-5fc1-45d7-bb
+ 70-494e01039dc8
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261225-fluidmekanikk-deadline-20270111@caritas-calendar
+DTSTAMP:20261225T165025Z
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270112
+SUMMARY:Deadline: PhD in fluid mechanics of droplets\, UiO
+DESCRIPTION:PhD in fluid mechanics of droplets\, UiO. UiO's Department of M
+ athematics has one or two 3-year PhD fellowships on how droplets move on t
+ wisted fibres. You do experiments\, or build theory and computer models. O
+ ne use is nets that collect water from fog. You need a master's in mechani
+ cs\, fluid mechanics\, physics or applied mathematics\, with grade B or be
+ tter. Experience with programming or experiments helps. The job is in Engl
+ ish\, at Blindern in Oslo. Deadline Mon 11 Jan: https://arbeidsplassen.nav
+ .no/stillinger/stilling/75797a05-f54d-4df5-a0e0-514f15717f69
+URL:https://arbeidsplassen.nav.no/stillinger/stilling/75797a05-f54d-4df5-a0
+ e0-514f15717f69
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:20261225-forskningsprogramvare-deadline-20270115@caritas-calendar
 DTSTAMP:20261225T165008Z
 DTSTART;VALUE=DATE:20270115
@@ -1165,6 +1201,25 @@ URL:https://arbeidsplassen.nav.no/stillinger/stilling/ccf2f34b-3934-4c99-b6
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:20261225-laksefysiologi-deadline-20270120@caritas-calendar
+DTSTAMP:20261225T165019Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+SUMMARY:Deadline: PhD on the physiology and development of salmon\, NMBU
+DESCRIPTION:PhD on the physiology and development of salmon\, NMBU. The Nor
+ wegian University of Life Sciences (NMBU\, Ås) has a 3-year PhD fellowshi
+ p on Atlantic salmon. You study how conditions early in life affect the he
+ alth of the fish later. The work includes experiments\, sampling\, lab ana
+ lyses and statistics. You need a master's in biology\, molecular biology\,
+  physiology or similar\, or a degree in veterinary medicine. Experience wi
+ th fish\, RNA sequencing or histology helps. You need good English. Deadli
+ ne Wed 20 Jan: https://arbeidsplassen.nav.no/stillinger/stilling/ad000e6d-
+ 6b12-4679-8aca-f1a4d8d08927
+URL:https://arbeidsplassen.nav.no/stillinger/stilling/ad000e6d-6b12-4679-8a
+ ca-f1a4d8d08927
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:20261225-lipider-deadline-20270117@caritas-calendar
 DTSTAMP:20261225T165011Z
 DTSTART;VALUE=DATE:20270117
@@ -1287,6 +1342,25 @@ DESCRIPTION:Mental health therapist\, 50%\, Vestby municipality. Vestby mun
  -562db5700f83
 URL:https://arbeidsplassen.nav.no/stillinger/stilling/17574301-d6cf-44e0-9d
  98-562db5700f83
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261225-smertemaling-deadline-20270129@caritas-calendar
+DTSTAMP:20261225T165023Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+SUMMARY:Deadline: PhD on machine learning to measure pain\, Kristiania
+DESCRIPTION:PhD on machine learning to measure pain\, Kristiania. Kristiani
+ a University of Applied Sciences in Oslo has a 3-year PhD fellowship that 
+ starts in September. You build models that predict pain from brain signals
+ \, body signals and facial behaviour. You also run a lab experiment with E
+ EG and eye tracking. You need a master's in informatics\, computer science
+  or similar\, good programming skills\, and a solid base in machine learni
+ ng and statistics. The job is in English. Deadline Fri 29 Jan: https://arb
+ eidsplassen.nav.no/stillinger/stilling/76fdc93f-7f81-43b1-9f96-2371d8f43df
+ 5
+URL:https://arbeidsplassen.nav.no/stillinger/stilling/76fdc93f-7f81-43b1-9f
+ 96-2371d8f43df5
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
