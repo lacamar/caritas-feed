@@ -2295,4 +2295,20 @@ URL:https://www.sv.uio.no/psi/english/research/news-and-events/events/guest
  ope
 TRANSP:TRANSPARENT
 END:VEVENT
+BEGIN:VEVENT
+UID:20261225-virus-deadline-20270111@caritas-calendar
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270112
+SUMMARY:Deadline: Virus
+DESCRIPTION:UiO has a 3-year PhD fellowship on how viruses reshape cell mem
+ branes when they copy themselves (mathematical models and computer simulat
+ ions)\, open to a master's in mechanics\, fluid mechanics\, biophysics\, p
+ hysics or applied mathematics\, at Blindern in Oslo\, in English\, deadlin
+ e Mon 11 Jan: https://arbeidsplassen.nav.no/stillinger/stilling/9f1c34c8-6
+ 189-463a-989b-a35cc4f52e7e
+URL:https://arbeidsplassen.nav.no/stillinger/stilling/9f1c34c8-6189-463a-98
+ 9b-a35cc4f52e7e
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR
