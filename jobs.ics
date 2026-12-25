@@ -341,17 +341,17 @@ URL:https://arbeidsplassen.nav.no/stillinger/stilling/1c1aa048-5c03-44c9-88
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:20261115-depresjon-deadline-20261211@caritas-calendar
-DTSTAMP:20261115T125821Z
-DTSTART;VALUE=DATE:20261211
-DTEND;VALUE=DATE:20261212
-SUMMARY:Deadline: Depresjon
-DESCRIPTION:UiO's Department of Psychology has a 3-year PhD fellowship on h
- ow personality and depression develop across the lifespan (Depression Rese
- arch Initiative)\, open to a psychology master's or cand.psychol. plus sta
- tistics experience\, in Norwegian or English\, deadline 11 Dec: https://ar
- beidsplassen.nav.no/stillinger/stilling/3d5b9711-d046-451c-ac25-de1962a25f
- 77
+UID:20261115-depresjon-deadline-20270111@caritas-calendar
+DTSTAMP:20261225T165316Z
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270112
+SUMMARY:Deadline: PhD on personality and depression\, UiO
+DESCRIPTION:PhD on personality and depression\, UiO. UiO's Department of Ps
+ ychology has a 3-year PhD fellowship on how personality and depression dev
+ elop across the lifespan (Depression Research Initiative). You need a mast
+ er's in psychology or a cand.psychol. degree\, and experience with statist
+ ics. The job is in Norwegian or English. Deadline 11 Jan: https://arbeidsp
+ lassen.nav.no/stillinger/stilling/3d5b9711-d046-451c-ac25-de1962a25f77
 URL:https://arbeidsplassen.nav.no/stillinger/stilling/3d5b9711-d046-451c-ac
  25-de1962a25f77
 TRANSP:TRANSPARENT
@@ -1142,6 +1142,20 @@ URL:https://arbeidsplassen.nav.no/stillinger/stilling/107d1fcc-43d9-4ef6-b7
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:20261225-kjemikalier-deadline-20270117@caritas-calendar
+DTSTAMP:20261225T165316Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:Deadline: Engineer in chemicals regulation\, Miljødirektoratet
+DESCRIPTION:Engineer in chemicals regulation\, Miljødirektoratet. The Norw
+ egian Environment Agency is hiring a temporary engineer to work on the reg
+ ulation of chemicals. It is full-time\, in Oslo. The requirements are in t
+ he job advert. Deadline Sun 17 Jan: https://www.jobbnorge.no/ledige-stilli
+ nger/stilling/313483
+URL:https://www.jobbnorge.no/ledige-stillinger/stilling/313483
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:20261225-kliniskesystemer-deadline-20270103@caritas-calendar
 DTSTAMP:20261225T164546Z
 DTSTART;VALUE=DATE:20270103
@@ -1179,6 +1193,20 @@ DESCRIPTION:Therapist in short-term mental health care\, Nordre Follo munic
  802-93d3-4120-8134-b6b8e6b94b5f
 URL:https://arbeidsplassen.nav.no/stillinger/stilling/da3d3802-93d3-4120-81
  34-b6b8e6b94b5f
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261225-kreftimmunterapi-deadline-20270205@caritas-calendar
+DTSTAMP:20261225T165316Z
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270206
+SUMMARY:Deadline: Postdoc in cancer immunotherapy\, UiO
+DESCRIPTION:Postdoc in cancer immunotherapy\, UiO. UiO's Institute of Clini
+ cal Medicine has a 3-year postdoc position in the Laboratory of Immunoregu
+ lation and T cell biology. It is full-time\, in Oslo. The requirements are
+  in the job advert. Deadline Fri 5 Feb: https://www.jobbnorge.no/ledige-st
+ illinger/stilling/312212
+URL:https://www.jobbnorge.no/ledige-stillinger/stilling/312212
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -1294,6 +1322,19 @@ URL:https://arbeidsplassen.nav.no/stillinger/stilling/35047f77-72ef-41fd-81
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:20261225-protonterapi-phd-deadline-20261231@caritas-calendar
+DTSTAMP:20261225T165316Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:Deadline: PhD in experimental proton therapy\, UiO
+DESCRIPTION:PhD in experimental proton therapy\, UiO. UiO's Department of P
+ hysics has a three-year PhD fellowship in experimental proton therapy. It 
+ is full-time\, in Oslo. The requirements are in the job advert. Deadline T
+ hu 31 Dec: https://www.jobbnorge.no/ledige-stillinger/stilling/311986
+URL:https://www.jobbnorge.no/ledige-stillinger/stilling/311986
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:20261225-rnamodifikasjon-deadline-20270107@caritas-calendar
 DTSTAMP:20261225T164549Z
 DTSTART;VALUE=DATE:20270107
@@ -1400,6 +1441,20 @@ DESCRIPTION:Adviser in health service development\, Bærum municipality. Th
  /622ba18a-0001-43f8-8ebd-806b90d7be1f
 URL:https://arbeidsplassen.nav.no/stillinger/stilling/622ba18a-0001-43f8-8e
  bd-806b90d7be1f
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261225-systemnevrovitenskap-deadline-20270131@caritas-calendar
+DTSTAMP:20261225T165316Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:Deadline: Postdoc in systems neuroscience\, UiO
+DESCRIPTION:Postdoc in systems neuroscience\, UiO. The Norwegian Centre for
+  Molecular Biosciences and Medicine has a 3-year postdoc fellowship in the
+  NORPOD programme\, for an interdisciplinary project. It is full-time\, in
+  Oslo. The requirements are in the job advert. Deadline Sun 31 Jan: https:
+ //www.jobbnorge.no/ledige-stillinger/stilling/313125
+URL:https://www.jobbnorge.no/ledige-stillinger/stilling/313125
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
