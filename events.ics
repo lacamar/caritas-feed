@@ -468,4 +468,38 @@ URL:https://www.uio.no/english/research/domus-bibliotheca/events/2027/suppo
  rting-male-survivors-of-sexual-violence
 TRANSP:TRANSPARENT
 END:VEVENT
+BEGIN:VEVENT
+UID:20261225-helseforskning-event-20270119@caritas-calendar
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270119
+DTEND;VALUE=DATE:20270120
+SUMMARY:Event: Helseforskning
+DESCRIPTION:The Research Council of Norway is hosting a breakfast seminar o
+ n ten years of Norwegian health research and innovation (does the research
+  match the disease burden\, and how are patients involved)\, with speakers
+  from the Ministry of Health\, FHI and NIFU\, at Forskningsrådet\, Dramme
+ nsveien 288 in Oslo (also streamed)\, Tue 19 Jan 9–10\, breakfast from 8
+ :30\, in Norwegian\, sign up by 15 Jan: https://www.forskningsradet.no/arr
+ angementer/2026/vet-nok-a-prioritere-riktig-helseomsorg21-monitoren-10-ar/
+URL:https://www.forskningsradet.no/arrangementer/2026/vet-nok-a-prioritere-
+ riktig-helseomsorg21-monitoren-10-ar/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261225-helseforskning-signup-20270115@caritas-calendar
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Sign up by: Helseforskning
+DESCRIPTION:The Research Council of Norway is hosting a breakfast seminar o
+ n ten years of Norwegian health research and innovation (does the research
+  match the disease burden\, and how are patients involved)\, with speakers
+  from the Ministry of Health\, FHI and NIFU\, at Forskningsrådet\, Dramme
+ nsveien 288 in Oslo (also streamed)\, Tue 19 Jan 9–10\, breakfast from 8
+ :30\, in Norwegian\, sign up by 15 Jan: https://www.forskningsradet.no/arr
+ angementer/2026/vet-nok-a-prioritere-riktig-helseomsorg21-monitoren-10-ar/
+URL:https://www.forskningsradet.no/arrangementer/2026/vet-nok-a-prioritere-
+ riktig-helseomsorg21-monitoren-10-ar/
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR
