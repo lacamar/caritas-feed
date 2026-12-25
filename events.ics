@@ -1302,6 +1302,34 @@ URL:https://www.nimi.no/tjenester/kurs/nakke2027/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:20261225-nav-samhandling-event-20270421@caritas-calendar
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270421
+DTEND;VALUE=DATE:20270422
+SUMMARY:Event: Nav-samhandling
+DESCRIPTION:Møteplass Oslo is an evening course on how health services and
+  NAV work together\, for doctors\, NAV staff and health workers of all pro
+ fessions in hospitals and the municipality\, at Ullevål hospital in Oslo\
+ , Wed 21 Apr 16:30–20\, free with food\, sign up by 21 Apr: https://www.
+ kompetansebroen.no/kurs/moteplass-oslo-samhandling-med-nav
+URL:https://www.kompetansebroen.no/kurs/moteplass-oslo-samhandling-med-nav
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261225-nav-samhandling-signup-20270421@caritas-calendar
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270421
+DTEND;VALUE=DATE:20270422
+SUMMARY:Sign up by: Nav-samhandling
+DESCRIPTION:Møteplass Oslo is an evening course on how health services and
+  NAV work together\, for doctors\, NAV staff and health workers of all pro
+ fessions in hospitals and the municipality\, at Ullevål hospital in Oslo\
+ , Wed 21 Apr 16:30–20\, free with food\, sign up by 21 Apr: https://www.
+ kompetansebroen.no/kurs/moteplass-oslo-samhandling-med-nav
+URL:https://www.kompetansebroen.no/kurs/moteplass-oslo-samhandling-med-nav
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:20261225-organchip-event-20270215@caritas-calendar
 DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20270215
