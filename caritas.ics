@@ -390,17 +390,17 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:20261118-pasienttilgang-deadline-20270105@caritas-calendar
-DTSTAMP:20261225T123043Z
+DTSTAMP:20261225T164057Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
-SUMMARY:Deadline: Pasienttilgang
-DESCRIPTION:The Norwegian pharmaceutical industry association (LMI\, Majors
- tuen) is hiring a patient access adviser. You work on access to and fundin
- g of new medicines and Nye metoder\, with contact with the health authorit
- ies. It is permanent and full-time. You need a degree in health science\, 
- pharmacy\, economics or social science and 3 years' experience. The job is
-  in Norwegian. Applications are reviewed as they come in\, with deadline 5
-  Jan: https://www.finn.no/job/ad/481259044
+SUMMARY:Deadline: Patient access adviser\, LMI
+DESCRIPTION:Patient access adviser\, LMI. The Norwegian pharmaceutical indu
+ stry association (LMI\, Majorstuen) is hiring a patient access adviser. Yo
+ u work on access to and funding of new medicines and Nye metoder\, with co
+ ntact with the health authorities. It is permanent and full-time. You need
+  a degree in health science\, pharmacy\, economics or social science and 3
+  years' experience. The job is in Norwegian. Applications are reviewed as 
+ they come in\, with deadline 5 Jan: https://www.finn.no/job/ad/481259044
 URL:https://www.finn.no/job/ad/481259044
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -569,17 +569,18 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:20261203-forebygging-deadline-20261230@caritas-calendar
-DTSTAMP:20261225T123043Z
+DTSTAMP:20261225T164057Z
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
-SUMMARY:Deadline: Forebygging
-DESCRIPTION:Livity\, a digital doctor service for preventive health\, has a
-  paid internship in business development from January to April 2027. You f
- ind company clients\, contact them by phone\, email and LinkedIn\, and joi
- n client meetings. No experience is needed\, but an interest in preventive
-  health helps. It is at least 60%\, at Karl Johans gate with some home off
- ice. You need Norwegian and English. Deadline Wed 30 Dec: https://arbeidsp
- lassen.nav.no/stillinger/stilling/a5177c27-0748-4ee7-8b30-26deaaa9bab2
+SUMMARY:Deadline: Business development internship\, Livity
+DESCRIPTION:Business development internship\, Livity. Livity\, a digital do
+ ctor service for preventive health\, has a paid internship in business dev
+ elopment from January to April 2027. You find company clients\, contact th
+ em by phone\, email and LinkedIn\, and join client meetings. No experience
+  is needed\, but an interest in preventive health helps. It is at least 60
+ %\, at Karl Johans gate with some home office. You need Norwegian and Engl
+ ish. Deadline Wed 30 Dec: https://arbeidsplassen.nav.no/stillinger/stillin
+ g/a5177c27-0748-4ee7-8b30-26deaaa9bab2
 URL:https://arbeidsplassen.nav.no/stillinger/stilling/a5177c27-0748-4ee7-8b
  30-26deaaa9bab2
 TRANSP:TRANSPARENT
@@ -633,16 +634,16 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:20261207-e-helse-deadline-20270103@caritas-calendar
-DTSTAMP:20261225T123043Z
+DTSTAMP:20261225T164057Z
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
-SUMMARY:Deadline: E helse
-DESCRIPTION:Rælingen municipality (Fjerdingby\, Akershus) is hiring a perm
- anent adviser in digital health services. You work with health tech and a 
- new patient record system\, and link clinical staff with technology. You n
- eed relevant higher education. The job is in Norwegian. Deadline Sun 3 Jan
- : https://arbeidsplassen.nav.no/stillinger/stilling/d462df51-c374-44bb-8c7
- 9-6ddac6de4fa5
+SUMMARY:Deadline: Digital health adviser\, Rælingen municipality
+DESCRIPTION:Digital health adviser\, Rælingen municipality. Rælingen muni
+ cipality (Fjerdingby\, Akershus) is hiring a permanent adviser in digital 
+ health services. You work with health tech and a new patient record system
+ \, and link clinical staff with technology. You need relevant higher educa
+ tion. The job is in Norwegian. Deadline Sun 3 Jan: https://arbeidsplassen.
+ nav.no/stillinger/stilling/d462df51-c374-44bb-8c79-6ddac6de4fa5
 URL:https://arbeidsplassen.nav.no/stillinger/stilling/d462df51-c374-44bb-8c
  79-6ddac6de4fa5
 TRANSP:TRANSPARENT
@@ -664,401 +665,419 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:20261211-forskningsadministrasjon-deadline-20261231@caritas-calendar
-DTSTAMP:20261225T123043Z
+DTSTAMP:20261225T164057Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
-SUMMARY:Deadline: Helse Sør-Øst RHF is hiring a permanent research admini
- stration adviser in Oslo
-DESCRIPTION:Helse Sør-Øst RHF is hiring a permanent research administrati
- on adviser in Oslo. You work on KLINBEFORSK\, the national programme for c
- linical treatment research\, with user involvement\, research committees\,
-  reports and analyses. You need relevant higher education\, and knowledge 
- of clinical research helps. The job is in Norwegian or English. Deadline T
- hu 31 Dec: https://arbeidsplassen.nav.no/stillinger/stilling/6d22a5c0-38f6
- -4d3c-9e21-4bd906167dda
+SUMMARY:Deadline: Research administration adviser\, Helse Sør-Øst
+DESCRIPTION:Research administration adviser\, Helse Sør-Øst. Helse Sør-
+ Øst RHF is hiring a permanent research administration adviser in Oslo. Yo
+ u work on KLINBEFORSK\, the national programme for clinical treatment rese
+ arch\, with user involvement\, research committees\, reports and analyses.
+  You need relevant higher education\, and knowledge of clinical research h
+ elps. The job is in Norwegian or English. Deadline Thu 31 Dec: https://arb
+ eidsplassen.nav.no/stillinger/stilling/6d22a5c0-38f6-4d3c-9e21-4bd906167dd
+ a
 URL:https://arbeidsplassen.nav.no/stillinger/stilling/6d22a5c0-38f6-4d3c-9e
  21-4bd906167dda
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:20261211-rusforskning-deadline-20270117@caritas-calendar
-DTSTAMP:20261225T123043Z
+DTSTAMP:20261225T164057Z
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
-SUMMARY:Deadline: Rusforskning
-DESCRIPTION:Oslo University Hospital (RusForsk\, Gaustad) has a 3-year PhD 
- fellowship on endocannabinoids\, alcohol use disorder and depression. You 
- work with clinical\, blood and genetic data and statistics. You need a mas
- ter's in psychology\, medicine\, epidemiology\, biology or similar\, and v
- ery good Norwegian and English. Deadline Sun 17 Jan: https://arbeidsplasse
- n.nav.no/stillinger/stilling/8efadd1b-29a4-4d80-a1f6-14635aede9e4
+SUMMARY:Deadline: PhD on alcohol use disorder and depression\, Oslo Univers
+ ity Hospital
+DESCRIPTION:PhD on alcohol use disorder and depression\, Oslo University Ho
+ spital. Oslo University Hospital (RusForsk\, Gaustad) has a 3-year PhD fel
+ lowship on endocannabinoids\, alcohol use disorder and depression. You wor
+ k with clinical\, blood and genetic data and statistics. You need a master
+ 's in psychology\, medicine\, epidemiology\, biology or similar\, and very
+  good Norwegian and English. Deadline Sun 17 Jan: https://arbeidsplassen.n
+ av.no/stillinger/stilling/8efadd1b-29a4-4d80-a1f6-14635aede9e4
 URL:https://arbeidsplassen.nav.no/stillinger/stilling/8efadd1b-29a4-4d80-a1
  f6-14635aede9e4
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:20261219-kunnskap-deadline-20270106@caritas-calendar
-DTSTAMP:20261225T123043Z
+DTSTAMP:20261225T164057Z
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
-SUMMARY:Deadline: Kunnskap
-DESCRIPTION:The Norwegian Cancer Society (Kreftforeningen\, central Oslo) i
- s hiring an adviser for 1 year\, full-time. You find\, assess and summaris
- e research on cancer\, prevention and health services. You need higher edu
- cation in health\, public health\, epidemiology or social science\, prefer
- ably a master's\, and experience with literature searches or analysis. The
-  job is in Norwegian. Deadline Wed 6 Jan: https://www.finn.no/job/ad/48260
- 4737
+SUMMARY:Deadline: Research summary adviser\, Norwegian Cancer Society
+DESCRIPTION:Research summary adviser\, Norwegian Cancer Society. The Norweg
+ ian Cancer Society (Kreftforeningen\, central Oslo) is hiring an adviser f
+ or 1 year\, full-time. You find\, assess and summarise research on cancer\
+ , prevention and health services. You need higher education in health\, pu
+ blic health\, epidemiology or social science\, preferably a master's\, and
+  experience with literature searches or analysis. The job is in Norwegian.
+  Deadline Wed 6 Jan: https://www.finn.no/job/ad/482604737
 URL:https://www.finn.no/job/ad/482604737
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:20261220-cytogenetikk-deadline-20270106@caritas-calendar
-DTSTAMP:20261225T123043Z
+DTSTAMP:20261225T164057Z
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
-SUMMARY:Deadline: Cytogenetikk
-DESCRIPTION:Oslo University Hospital (Radiumhospitalet) is hiring two speci
- alist engineers for cancer cytogenetics. You do diagnostics with cell cult
- ure\, FISH and aCGH\, and you get training. The jobs are permanent and ful
- l-time. You need a master's in molecular biology or genetics\, or a degree
-  in biomedical laboratory science. The job is in Norwegian. Deadline Wed 6
-  Jan: https://www.finn.no/job/ad/482909007
+SUMMARY:Deadline: Two engineers in cancer cytogenetics\, Oslo University Ho
+ spital
+DESCRIPTION:Two engineers in cancer cytogenetics\, Oslo University Hospital
+ . Oslo University Hospital (Radiumhospitalet) is hiring two specialist eng
+ ineers for cancer cytogenetics. You do diagnostics with cell culture\, FIS
+ H and aCGH\, and you get training. The jobs are permanent and full-time. Y
+ ou need a master's in molecular biology or genetics\, or a degree in biome
+ dical laboratory science. The job is in Norwegian. Deadline Wed 6 Jan: htt
+ ps://www.finn.no/job/ad/482909007
 URL:https://www.finn.no/job/ad/482909007
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:20261220-dyrehelse-deadline-20270103@caritas-calendar
-DTSTAMP:20261225T123043Z
+DTSTAMP:20261225T164057Z
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
-SUMMARY:Deadline: Dyrehelse
-DESCRIPTION:The Norwegian Food Safety Authority (Mattilsynet) is hiring a v
- et or scientist to work on animal health rules. The work covers infectious
-  disease\, antimicrobial resistance and the EU/EEA. It is permanent and fu
- ll-time\, in Oslo or Sandnes. You need a master's in science\, veterinary 
- medicine or agriculture\, and Norwegian and English. Deadline Sun 3 Jan: h
- ttps://www.finn.no/job/ad/482696392
+SUMMARY:Deadline: Animal health adviser\, Mattilsynet
+DESCRIPTION:Animal health adviser\, Mattilsynet. The Norwegian Food Safety 
+ Authority (Mattilsynet) is hiring a vet or scientist to work on animal hea
+ lth rules. The work covers infectious disease\, antimicrobial resistance a
+ nd the EU/EEA. It is permanent and full-time\, in Oslo or Sandnes. You nee
+ d a master's in science\, veterinary medicine or agriculture\, and Norwegi
+ an and English. Deadline Sun 3 Jan: https://www.finn.no/job/ad/482696392
 URL:https://www.finn.no/job/ad/482696392
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:20261220-endoskopi-deadline-20270104@caritas-calendar
-DTSTAMP:20261225T123043Z
+DTSTAMP:20261225T164057Z
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
-SUMMARY:Deadline: Endoskopi
-DESCRIPTION:Olympus is hiring a field service technician for endoscopy and 
- laser equipment in hospitals across Norway. Expect about 70 nights away a 
- year. It is permanent and full-time\, based in Asker\, with product traini
- ng. You need a bachelor's in medical technology\, electronics or similar\,
-  a driving licence\, and Norwegian and English. Deadline Mon 4 Jan: https:
- //www.finn.no/job/ad/482159021
+SUMMARY:Deadline: Field service technician for endoscopy\, Olympus
+DESCRIPTION:Field service technician for endoscopy\, Olympus. Olympus is hi
+ ring a field service technician for endoscopy and laser equipment in hospi
+ tals across Norway. Expect about 70 nights away a year. It is permanent an
+ d full-time\, based in Asker\, with product training. You need a bachelor'
+ s in medical technology\, electronics or similar\, a driving licence\, and
+  Norwegian and English. Deadline Mon 4 Jan: https://www.finn.no/job/ad/482
+ 159021
 URL:https://www.finn.no/job/ad/482159021
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:20261220-fingeravtrykk-deadline-20270107@caritas-calendar
-DTSTAMP:20261225T123043Z
+DTSTAMP:20261225T164057Z
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
-SUMMARY:Deadline: Fingeravtrykk
-DESCRIPTION:Kripos\, the national criminal investigation service\, is hirin
- g a fingerprint specialist for its forensic laboratory. It is permanent an
- d full-time. You need a bachelor's in science or forensics\, 3 years' rele
- vant experience\, and Norwegian and English. You must be able to get a sec
- urity clearance. Deadline Thu 7 Jan: https://www.finn.no/job/ad/482466692
+SUMMARY:Deadline: Fingerprint specialist\, Kripos
+DESCRIPTION:Fingerprint specialist\, Kripos. Kripos\, the national criminal
+  investigation service\, is hiring a fingerprint specialist for its forens
+ ic laboratory. It is permanent and full-time. You need a bachelor's in sci
+ ence or forensics\, 3 years' relevant experience\, and Norwegian and Engli
+ sh. You must be able to get a security clearance. Deadline Thu 7 Jan: http
+ s://www.finn.no/job/ad/482466692
 URL:https://www.finn.no/job/ad/482466692
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:20261220-froanalyse-deadline-20270104@caritas-calendar
-DTSTAMP:20261225T123043Z
+DTSTAMP:20261225T164057Z
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
-SUMMARY:Deadline: Kimen seed laboratory (Ski) is hiring two lab assistants 
- to test seed and grain
-DESCRIPTION:Kimen seed laboratory (Ski) is hiring two lab assistants to tes
- t seed and grain. You work with germination\, fungal disease and microscop
- y\, and you get training. The jobs are permanent and full-time. You need N
- orwegian or another Scandinavian language\, and English. Deadline Mon 4 Ja
- n: https://www.finn.no/job/ad/482601778
+SUMMARY:Deadline: Two lab assistants\, Kimen seed laboratory
+DESCRIPTION:Two lab assistants\, Kimen seed laboratory. Kimen seed laborato
+ ry (Ski) is hiring two lab assistants to test seed and grain. You work wit
+ h germination\, fungal disease and microscopy\, and you get training. The 
+ jobs are permanent and full-time. You need Norwegian or another Scandinavi
+ an language\, and English. Deadline Mon 4 Jan: https://www.finn.no/job/ad/
+ 482601778
 URL:https://www.finn.no/job/ad/482601778
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:20261220-fruktbarhet-deadline-20270107@caritas-calendar
-DTSTAMP:20261225T123043Z
+DTSTAMP:20261225T164057Z
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
-SUMMARY:Deadline: Fruktbarhet
-DESCRIPTION:UiO (CRESCO\, Centre for Embryology and Healthy Development) ha
- s a PhD fellowship in epigenetics and fertility preservation. You work wit
- h ChIP-seq\, RNA-seq\, stem cells and ovarian cells. You need a master's i
- n molecular biology\, reproductive biology or similar. The job is in Engli
- sh. Deadline Thu 7 Jan: https://www.finn.no/job/ad/483026008
+SUMMARY:Deadline: PhD in epigenetics and fertility\, UiO
+DESCRIPTION:PhD in epigenetics and fertility\, UiO. UiO (CRESCO\, Centre fo
+ r Embryology and Healthy Development) has a PhD fellowship in epigenetics 
+ and fertility preservation. You work with ChIP-seq\, RNA-seq\, stem cells 
+ and ovarian cells. You need a master's in molecular biology\, reproductive
+  biology or similar. The job is in English. Deadline Thu 7 Jan: https://ww
+ w.finn.no/job/ad/483026008
 URL:https://www.finn.no/job/ad/483026008
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:20261220-helseformidling-deadline-20261231@caritas-calendar
-DTSTAMP:20261225T123043Z
+DTSTAMP:20261225T164057Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
-SUMMARY:Deadline: Falck (Majorstuen) is hiring a temporary health adviser f
- or its phone service
-DESCRIPTION:Falck (Majorstuen) is hiring a temporary health adviser for its
-  phone service. You guide insurance customers and set up treatment. It is 
- full-time. You need a bachelor's in nursing\, physiotherapy or similar. Th
- e job is in Norwegian. Deadline Thu 31 Dec: https://www.finn.no/job/ad/482
- 122666
+SUMMARY:Deadline: Health adviser by phone\, Falck
+DESCRIPTION:Health adviser by phone\, Falck. Falck (Majorstuen) is hiring a
+  temporary health adviser for its phone service. You guide insurance custo
+ mers and set up treatment. It is full-time. You need a bachelor's in nursi
+ ng\, physiotherapy or similar. The job is in Norwegian. Deadline Thu 31 De
+ c: https://www.finn.no/job/ad/482122666
 URL:https://www.finn.no/job/ad/482122666
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:20261220-helseledelse-deadline-20270129@caritas-calendar
-DTSTAMP:20261225T123043Z
+DTSTAMP:20261225T164057Z
 DTSTART;VALUE=DATE:20270129
 DTEND;VALUE=DATE:20270130
-SUMMARY:Deadline: Helseledelse
-DESCRIPTION:Kristiania University of Applied Sciences has a PhD fellowship 
- with Innlandet Hospital on leadership and communication during change in t
- he health sector. You need a master's in social science or humanities with
-  grade B or better\, qualitative methods\, and Norwegian and English. Dead
- line Fri 29 Jan: https://www.finn.no/job/ad/483062072
+SUMMARY:Deadline: PhD on leadership in the health sector\, Kristiania
+DESCRIPTION:PhD on leadership in the health sector\, Kristiania. Kristiania
+  University of Applied Sciences has a PhD fellowship with Innlandet Hospit
+ al on leadership and communication during change in the health sector. You
+  need a master's in social science or humanities with grade B or better\, 
+ qualitative methods\, and Norwegian and English. Deadline Fri 29 Jan: http
+ s://www.finn.no/job/ad/483062072
 URL:https://www.finn.no/job/ad/483062072
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:20261220-kreftstudier-deadline-20270108@caritas-calendar
-DTSTAMP:20261225T123043Z
+DTSTAMP:20261225T164057Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
-SUMMARY:Deadline: Kreftstudier
-DESCRIPTION:Akershus University Hospital (Ahus\, Lørenskog) is hiring a pe
- rmanent research coordinator for clinical cancer trials. You plan and coor
- dinate trials and handle data and reporting. You need health education at 
- college level or higher\, and Norwegian and English. They want experience 
- with clinical studies and GCP. Deadline Fri 8 Jan: https://www.finn.no/job
- /ad/483058602
+SUMMARY:Deadline: Research coordinator for cancer trials\, Ahus
+DESCRIPTION:Research coordinator for cancer trials\, Ahus. Akershus Univers
+ ity Hospital (Ahus\, Lørenskog) is hiring a permanent research coordinato
+ r for clinical cancer trials. You plan and coordinate trials and handle da
+ ta and reporting. You need health education at college level or higher\, a
+ nd Norwegian and English. They want experience with clinical studies and G
+ CP. Deadline Fri 8 Jan: https://www.finn.no/job/ad/483058602
 URL:https://www.finn.no/job/ad/483058602
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:20261220-metodevurdering-deadline-20270117@caritas-calendar
-DTSTAMP:20261225T123043Z
+DTSTAMP:20261225T164057Z
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
-SUMMARY:Deadline: Metodevurdering
-DESCRIPTION:The Norwegian Medical Products Agency (DMP) is hiring two biost
- atisticians or epidemiologists to assess medicines and devices (health tec
- hnology assessment). The jobs are permanent and full-time. You need a mast
- er's in epidemiology\, biostatistics or statistics\, and Norwegian and Eng
- lish. Deadline Sun 17 Jan: https://www.finn.no/job/ad/483076285
+SUMMARY:Deadline: Two biostatisticians or epidemiologists\, DMP
+DESCRIPTION:Two biostatisticians or epidemiologists\, DMP. The Norwegian Me
+ dical Products Agency (DMP) is hiring two biostatisticians or epidemiologi
+ sts to assess medicines and devices (health technology assessment). The jo
+ bs are permanent and full-time. You need a master's in epidemiology\, bios
+ tatistics or statistics\, and Norwegian and English. Deadline Sun 17 Jan: 
+ https://www.finn.no/job/ad/483076285
 URL:https://www.finn.no/job/ad/483076285
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:20261220-psykose-deadline-20261228@caritas-calendar
-DTSTAMP:20261225T123043Z
+DTSTAMP:20261225T164057Z
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
-SUMMARY:Deadline: Psykose
-DESCRIPTION:Akershus University Hospital (Ahus\, Lørenskog) is hiring ten 
- weekend support workers for a psychosis ward. The jobs are permanent and p
- art-time\, and you get training in handling aggression. You need relevant 
- education\, finished or under way\, or other relevant experience. You also
-  need very good Norwegian. Deadline Mon 28 Dec: https://www.finn.no/job/ad
- /482695254
+SUMMARY:Deadline: Ten weekend support workers\, Ahus
+DESCRIPTION:Ten weekend support workers\, Ahus. Akershus University Hospita
+ l (Ahus\, Lørenskog) is hiring ten weekend support workers for a psychosi
+ s ward. The jobs are permanent and part-time\, and you get training in han
+ dling aggression. You need relevant education\, finished or under way\, or
+  other relevant experience. You also need very good Norwegian. Deadline Mo
+ n 28 Dec: https://www.finn.no/job/ad/482695254
 URL:https://www.finn.no/job/ad/482695254
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:20261220-radiofarmaka-deadline-20270105@caritas-calendar
-DTSTAMP:20261225T123043Z
+DTSTAMP:20261225T164057Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
-SUMMARY:Deadline: Radiofarmaka
-DESCRIPTION:Agilera Pharma (Kjeller) is hiring four production technicians 
- to make radioactive cancer medicines under GMP. The jobs are permanent and
-  full-time. You need a science or technical education\, but experience can
-  compensate. Cleanroom or aseptic experience helps. You need good Norwegia
- n. Deadline Tue 5 Jan: https://www.finn.no/job/ad/482540204
+SUMMARY:Deadline: Four production technicians\, Agilera Pharma
+DESCRIPTION:Four production technicians\, Agilera Pharma. Agilera Pharma (K
+ jeller) is hiring four production technicians to make radioactive cancer m
+ edicines under GMP. The jobs are permanent and full-time. You need a scien
+ ce or technical education\, but experience can compensate. Cleanroom or as
+ eptic experience helps. You need good Norwegian. Deadline Tue 5 Jan: https
+ ://www.finn.no/job/ad/482540204
 URL:https://www.finn.no/job/ad/482540204
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:20261220-rusforebygging-deadline-20261230@caritas-calendar
-DTSTAMP:20261225T123043Z
+DTSTAMP:20261225T164057Z
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
-SUMMARY:Deadline: Rusforebygging
-DESCRIPTION:Akan\, the workplace centre for alcohol\, drug and gambling pro
- blems\, is hiring an adviser in Oslo. You run courses and guide managers a
- nd HR one to one. It is permanent and full-time. You need education in hea
- lth\, social work\, psychology or HR\, and knowledge of prevention or addi
- ction. The job is in Norwegian. Deadline Wed 30 Dec: https://www.finn.no/j
- ob/ad/482111792
+SUMMARY:Deadline: Alcohol and drug prevention adviser\, Akan
+DESCRIPTION:Alcohol and drug prevention adviser\, Akan. Akan\, the workplac
+ e centre for alcohol\, drug and gambling problems\, is hiring an adviser i
+ n Oslo. You run courses and guide managers and HR one to one. It is perman
+ ent and full-time. You need education in health\, social work\, psychology
+  or HR\, and knowledge of prevention or addiction. The job is in Norwegian
+ . Deadline Wed 30 Dec: https://www.finn.no/job/ad/482111792
 URL:https://www.finn.no/job/ad/482111792
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:20261220-samfunnsplan-deadline-20270104@caritas-calendar
-DTSTAMP:20261225T123043Z
+DTSTAMP:20261225T164057Z
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
-SUMMARY:Deadline: Samfunnsplan
-DESCRIPTION:Ullensaker municipality (Jessheim) is hiring a senior adviser i
- n community planning and public health. It is permanent and full-time\, an
- d they also consider people at adviser level. You need a master's in publi
- c health\, social science\, planning or similar\, and experience with publ
- ic-sector planning. The job is in Norwegian. Deadline Mon 4 Jan: https://w
- ww.finn.no/job/ad/482578758
+SUMMARY:Deadline: Public health and planning adviser\, Ullensaker municipal
+ ity
+DESCRIPTION:Public health and planning adviser\, Ullensaker municipality. U
+ llensaker municipality (Jessheim) is hiring a senior adviser in community 
+ planning and public health. It is permanent and full-time\, and they also 
+ consider people at adviser level. You need a master's in public health\, s
+ ocial science\, planning or similar\, and experience with public-sector pl
+ anning. The job is in Norwegian. Deadline Mon 4 Jan: https://www.finn.no/j
+ ob/ad/482578758
 URL:https://www.finn.no/job/ad/482578758
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:20261220-utproving-deadline-20270117@caritas-calendar
-DTSTAMP:20261225T123043Z
+DTSTAMP:20261225T164057Z
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
-SUMMARY:Deadline: Utproving
-DESCRIPTION:The Norwegian Medical Products Agency (DMP) is hiring two advis
- ers to assess clinical investigations and documentation for medical device
- s. The jobs are permanent and full-time. You need a master's in science\, 
- experience with medical research\, devices or clinical studies\, and very 
- good Norwegian and English. A PhD helps. Deadline Sun 17 Jan: https://www.
- finn.no/job/ad/483079255
+SUMMARY:Deadline: Two advisers in clinical investigations of devices\, DMP
+DESCRIPTION:Two advisers in clinical investigations of devices\, DMP. The N
+ orwegian Medical Products Agency (DMP) is hiring two advisers to assess cl
+ inical investigations and documentation for medical devices. The jobs are 
+ permanent and full-time. You need a master's in science\, experience with 
+ medical research\, devices or clinical studies\, and very good Norwegian a
+ nd English. A PhD helps. Deadline Sun 17 Jan: https://www.finn.no/job/ad/4
+ 83079255
 URL:https://www.finn.no/job/ad/483079255
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:20261221-fiskehelse-deadline-20270110@caritas-calendar
-DTSTAMP:20261225T123043Z
+DTSTAMP:20261225T164057Z
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
-SUMMARY:Deadline: Fiskehelse
-DESCRIPTION:Pharmaq (Zoetis\, Ullern) is hiring a permanent scientist for c
- linical trials of fish medicines and vaccines. You write study protocols\,
-  follow GCP\, work in the lab and the field\, and report results. You need
-  a PhD or master's in fish health\, veterinary medicine or another natural
-  science\, a driving licence\, and Norwegian and English. Research or phar
- ma experience helps. Deadline Sun 10 Jan: https://www.finn.no/job/ad/48286
- 7445
+SUMMARY:Deadline: Clinical trial scientist in fish health\, Pharmaq
+DESCRIPTION:Clinical trial scientist in fish health\, Pharmaq. Pharmaq (Zoe
+ tis\, Ullern) is hiring a permanent scientist for clinical trials of fish 
+ medicines and vaccines. You write study protocols\, follow GCP\, work in t
+ he lab and the field\, and report results. You need a PhD or master's in f
+ ish health\, veterinary medicine or another natural science\, a driving li
+ cence\, and Norwegian and English. Research or pharma experience helps. De
+ adline Sun 10 Jan: https://www.finn.no/job/ad/482867445
 URL:https://www.finn.no/job/ad/482867445
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:20261221-helsepolitikk-deadline-20270110@caritas-calendar
-DTSTAMP:20261225T123043Z
+DTSTAMP:20261225T164057Z
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
-SUMMARY:Deadline: Helsepolitikk
-DESCRIPTION:The Norwegian Medical Association (Legeforeningen\, central Osl
- o) is hiring a health policy adviser for 1 year. You write policy notes an
- d consultation responses and join meetings. It suits people early in their
-  career. You need relevant higher education\, knowledge of the health serv
- ice and good written Norwegian. Deadline Sun 10 Jan: https://www.finn.no/j
- ob/ad/482545859
+SUMMARY:Deadline: Health policy adviser\, Norwegian Medical Association
+DESCRIPTION:Health policy adviser\, Norwegian Medical Association. The Norw
+ egian Medical Association (Legeforeningen\, central Oslo) is hiring a heal
+ th policy adviser for 1 year. You write policy notes and consultation resp
+ onses and join meetings. It suits people early in their career. You need r
+ elevant higher education\, knowledge of the health service and good writte
+ n Norwegian. Deadline Sun 10 Jan: https://www.finn.no/job/ad/482545859
 URL:https://www.finn.no/job/ad/482545859
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:20261225-embryo-deadline-20270107@caritas-calendar
-DTSTAMP:20261225T123044Z
+DTSTAMP:20261225T164057Z
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
-SUMMARY:Deadline: Embryo
-DESCRIPTION:UiO is hiring a postdoc for 3 years to develop RNA tests that a
- ssess human embryos without touching them. You work with RNA extraction\, 
- sequencing and biomarkers for fertility treatment. You need a PhD in molec
- ular biology\, cell biology\, biotechnology or similar\, and hands-on expe
- rience with RNA in the lab. The job is in English. Deadline Thu 7 Jan: htt
- ps://arbeidsplassen.nav.no/stillinger/stilling/37f1aef1-57a2-464d-a1d9-e16
- 477199912
+SUMMARY:Deadline: Postdoc on RNA tests for embryos\, UiO
+DESCRIPTION:Postdoc on RNA tests for embryos\, UiO. UiO is hiring a postdoc
+  for 3 years to develop RNA tests that assess human embryos without touchi
+ ng them. You work with RNA extraction\, sequencing and biomarkers for fert
+ ility treatment. You need a PhD in molecular biology\, cell biology\, biot
+ echnology or similar\, and hands-on experience with RNA in the lab. The jo
+ b is in English. Deadline Thu 7 Jan: https://arbeidsplassen.nav.no/stillin
+ ger/stilling/37f1aef1-57a2-464d-a1d9-e16477199912
 URL:https://arbeidsplassen.nav.no/stillinger/stilling/37f1aef1-57a2-464d-a1
  d9-e16477199912
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:20261225-globalhelse-deadline-20270111@caritas-calendar
-DTSTAMP:20261225T123044Z
+DTSTAMP:20261225T164057Z
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270112
-SUMMARY:Deadline: Globalhelse
-DESCRIPTION:Save the Children Norway (Redd Barna\, Oslo) is hiring a senior
-  adviser in global health and nutrition. You work on policy\, advocacy and
-  programme support\, including maternal\, child and reproductive health. I
- t is permanent and full-time. You need a master's\, experience with global
-  health in international development\, and very good Norwegian and English
- . Deadline Mon 11 Jan: https://www.finn.no/job/ad/483029326
+SUMMARY:Deadline: Senior adviser in global health\, Save the Children
+DESCRIPTION:Senior adviser in global health\, Save the Children. Save the C
+ hildren Norway (Redd Barna\, Oslo) is hiring a senior adviser in global he
+ alth and nutrition. You work on policy\, advocacy and programme support\, 
+ including maternal\, child and reproductive health. It is permanent and fu
+ ll-time. You need a master's\, experience with global health in internatio
+ nal development\, and very good Norwegian and English. Deadline Mon 11 Jan
+ : https://www.finn.no/job/ad/483029326
 URL:https://www.finn.no/job/ad/483029326
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:20261225-immunhistokjemi-deadline-20270105@caritas-calendar
-DTSTAMP:20261225T123044Z
+DTSTAMP:20261225T164057Z
 DTSTART;VALUE=DATE:20270105
 DTEND;VALUE=DATE:20270106
-SUMMARY:Deadline: Immunhistokjemi
-DESCRIPTION:Oslo University Hospital is hiring a biomedical laboratory scie
- ntist or engineer for its immunohistochemistry lab\, which helps diagnose 
- cancer. You cut and stain tissue and do quality work. It is a full-time te
- mporary job to early 2028 and may be extended. For the engineer title\, a 
- degree in laboratory or life sciences is accepted. Experience from a patho
- logy lab helps. You need good Norwegian and English. Deadline Tue 5 Jan: h
- ttps://arbeidsplassen.nav.no/stillinger/stilling/107d1fcc-43d9-4ef6-b7b6-0
- 6389f086c83
+SUMMARY:Deadline: Lab scientist or engineer in immunohistochemistry\, Oslo 
+ University Hospital
+DESCRIPTION:Lab scientist or engineer in immunohistochemistry\, Oslo Univer
+ sity Hospital. Oslo University Hospital is hiring a biomedical laboratory 
+ scientist or engineer for its immunohistochemistry lab\, which helps diagn
+ ose cancer. You cut and stain tissue and do quality work. It is a full-tim
+ e temporary job to early 2028 and may be extended. For the engineer title\
+ , a degree in laboratory or life sciences is accepted. Experience from a p
+ athology lab helps. You need good Norwegian and English. Deadline Tue 5 Ja
+ n: https://arbeidsplassen.nav.no/stillinger/stilling/107d1fcc-43d9-4ef6-b7
+ b6-06389f086c83
 URL:https://arbeidsplassen.nav.no/stillinger/stilling/107d1fcc-43d9-4ef6-b7
  b6-06389f086c83
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:20261225-markedstilsyn-deadline-20270117@caritas-calendar
-DTSTAMP:20261225T123044Z
+DTSTAMP:20261225T164057Z
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
-SUMMARY:Deadline: Markedstilsyn
-DESCRIPTION:The Norwegian Medical Products Agency (DMP\, Helsfyr in Oslo) i
- s hiring two advisers to supervise medical devices on the market\, mainly 
- digital products and AI. You do inspections and guide companies. The jobs 
- are permanent and full-time. You need a relevant master's\, some relevant 
- work experience\, and good Norwegian and English. Deadline Sun 17 Jan: htt
- ps://arbeidsplassen.nav.no/stillinger/stilling/b8d0031c-8285-4846-86ef-255
- 0aa4f6ca8
+SUMMARY:Deadline: Two medical device supervisors\, DMP
+DESCRIPTION:Two medical device supervisors\, DMP. The Norwegian Medical Pro
+ ducts Agency (DMP\, Helsfyr in Oslo) is hiring two advisers to supervise m
+ edical devices on the market\, mainly digital products and AI. You do insp
+ ections and guide companies. The jobs are permanent and full-time. You nee
+ d a relevant master's\, some relevant work experience\, and good Norwegian
+  and English. Deadline Sun 17 Jan: https://arbeidsplassen.nav.no/stillinge
+ r/stilling/b8d0031c-8285-4846-86ef-2550aa4f6ca8
 URL:https://arbeidsplassen.nav.no/stillinger/stilling/b8d0031c-8285-4846-86
  ef-2550aa4f6ca8
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:20261225-myelomatose-deadline-20270108@caritas-calendar
-DTSTAMP:20261225T123044Z
+DTSTAMP:20261225T164057Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
-SUMMARY:Deadline: Myelomatose
-DESCRIPTION:Oslo University Hospital's myeloma centre (Oslo Myelomatosesent
- er) is hiring a lab engineer. You take blood samples\, work in the biobank
-  and process research samples. It is a full-time temporary job for 13 mont
- hs from February and may be extended. You need a degree in biomedical labo
- ratory science or other relevant lab education\, and good Norwegian and En
- glish. Biobank experience helps. Deadline Fri 8 Jan: https://arbeidsplasse
- n.nav.no/stillinger/stilling/35047f77-72ef-41fd-81c6-95bf4ed3fceb
+SUMMARY:Deadline: Lab engineer at the myeloma centre\, Oslo University Hosp
+ ital
+DESCRIPTION:Lab engineer at the myeloma centre\, Oslo University Hospital. 
+ Oslo University Hospital's myeloma centre (Oslo Myelomatosesenter) is hiri
+ ng a lab engineer. You take blood samples\, work in the biobank and proces
+ s research samples. It is a full-time temporary job for 13 months from Feb
+ ruary and may be extended. You need a degree in biomedical laboratory scie
+ nce or other relevant lab education\, and good Norwegian and English. Biob
+ ank experience helps. Deadline Fri 8 Jan: https://arbeidsplassen.nav.no/st
+ illinger/stilling/35047f77-72ef-41fd-81c6-95bf4ed3fceb
 URL:https://arbeidsplassen.nav.no/stillinger/stilling/35047f77-72ef-41fd-81
  c6-95bf4ed3fceb
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:20261225-virus-deadline-20270111@caritas-calendar
-DTSTAMP:20261225T123045Z
+DTSTAMP:20261225T164057Z
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270112
-SUMMARY:Deadline: Virus
-DESCRIPTION:UiO has a 3-year PhD fellowship on how viruses reshape cell mem
- branes when they copy themselves. You build mathematical models and run co
- mputer simulations. You need a master's in mechanics\, fluid mechanics\, b
- iophysics\, physics or applied mathematics. The job is in English\, at Bli
- ndern in Oslo. Deadline Mon 11 Jan: https://arbeidsplassen.nav.no/stilling
- er/stilling/9f1c34c8-6189-463a-989b-a35cc4f52e7e
+SUMMARY:Deadline: PhD on models of virus replication\, UiO
+DESCRIPTION:PhD on models of virus replication\, UiO. UiO has a 3-year PhD 
+ fellowship on how viruses reshape cell membranes when they copy themselves
+ . You build mathematical models and run computer simulations. You need a m
+ aster's in mechanics\, fluid mechanics\, biophysics\, physics or applied m
+ athematics. The job is in English\, at Blindern in Oslo. Deadline Mon 11 J
+ an: https://arbeidsplassen.nav.no/stillinger/stilling/9f1c34c8-6189-463a-9
+ 89b-a35cc4f52e7e
 URL:https://arbeidsplassen.nav.no/stillinger/stilling/9f1c34c8-6189-463a-98
  9b-a35cc4f52e7e
 TRANSP:TRANSPARENT
@@ -1514,40 +1533,6 @@ URL:https://www.uio.no/english/research/domus-bibliotheca/events/2027/suppo
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:20261225-allmennsykepleie-event-20270211@caritas-calendar
-DTSTAMP:20261225T123043Z
-DTSTART;VALUE=DATE:20270211
-DTEND;VALUE=DATE:20270213
-SUMMARY:National conference on advanced general nursing
-DESCRIPTION:National conference on advanced general nursing. The Norwegian 
- Nurses Organisation's group for the field covers new nursing roles\, task 
- sharing\, geriatrics and patients who use many medicines. It is for nurses
- \, leaders\, educators and researchers. The dates are Thu 11 Feb and Fri 1
- 2 Feb at Quality Hotel Hasle Linie in Oslo. Non-members pay NOK 6442 with 
- lunch\, or NOK 5162 for one day. Sign up by 7 Jan: https://www.nsf.no/fg/a
- llmennsykepleierne-nsf/nyheter/nasjonal-konferanse-2027
-URL:https://www.nsf.no/fg/allmennsykepleierne-nsf/nyheter/nasjonal-konferan
- se-2027
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:20261225-allmennsykepleie-signup-20270107@caritas-calendar
-DTSTAMP:20261225T123043Z
-DTSTART;VALUE=DATE:20270107
-DTEND;VALUE=DATE:20270108
-SUMMARY:Sign up by today: National conference on advanced general nursing
-DESCRIPTION:National conference on advanced general nursing. The Norwegian 
- Nurses Organisation's group for the field covers new nursing roles\, task 
- sharing\, geriatrics and patients who use many medicines. It is for nurses
- \, leaders\, educators and researchers. The dates are Thu 11 Feb and Fri 1
- 2 Feb at Quality Hotel Hasle Linie in Oslo. Non-members pay NOK 6442 with 
- lunch\, or NOK 5162 for one day. Sign up by 7 Jan: https://www.nsf.no/fg/a
- llmennsykepleierne-nsf/nyheter/nasjonal-konferanse-2027
-URL:https://www.nsf.no/fg/allmennsykepleierne-nsf/nyheter/nasjonal-konferan
- se-2027
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:20261225-barnemedisin-event-20270211@caritas-calendar
 DTSTAMP:20261225T123044Z
 DTSTART;VALUE=DATE:20270211
@@ -1605,38 +1590,6 @@ URL:https://luma.com/iiq1de46
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:20261225-cellegift-event-20270309@caritas-calendar
-DTSTAMP:20261225T123044Z
-DTSTART;VALUE=DATE:20270309
-DTEND;VALUE=DATE:20270311
-SUMMARY:Giving cancer drugs
-DESCRIPTION:Giving cancer drugs. Oslo University Hospital runs a two-day co
- urse with a written test\, for nurses with some cancer care experience and
-  others who handle these drugs. The dates are Tue 9 Mar and Wed 10 Mar 8:3
- 0–16 at Radiumhospitalet in Oslo. The price is NOK 4950 with lunch. Sign
-  up by 23 Feb: https://www.kompetansebroen.no/kurs/kompetansegivende-kurs-
- for-medikamentell-kreftbehandling-sykepleiere-4
-URL:https://www.kompetansebroen.no/kurs/kompetansegivende-kurs-for-medikame
- ntell-kreftbehandling-sykepleiere-4
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:20261225-cellegift-signup-20270223@caritas-calendar
-DTSTAMP:20261225T123044Z
-DTSTART;VALUE=DATE:20270223
-DTEND;VALUE=DATE:20270224
-SUMMARY:Sign up by today: Giving cancer drugs
-DESCRIPTION:Giving cancer drugs. Oslo University Hospital runs a two-day co
- urse with a written test\, for nurses with some cancer care experience and
-  others who handle these drugs. The dates are Tue 9 Mar and Wed 10 Mar 8:3
- 0–16 at Radiumhospitalet in Oslo. The price is NOK 4950 with lunch. Sign
-  up by 23 Feb: https://www.kompetansebroen.no/kurs/kompetansegivende-kurs-
- for-medikamentell-kreftbehandling-sykepleiere-4
-URL:https://www.kompetansebroen.no/kurs/kompetansegivende-kurs-for-medikame
- ntell-kreftbehandling-sykepleiere-4
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:20261225-datavalidering-event-20270301@caritas-calendar
 DTSTAMP:20261225T123044Z
 DTSTART;VALUE=DATE:20270301
@@ -1664,76 +1617,6 @@ DESCRIPTION:Validating IT systems in medicine production. The Norwegian Pha
  e is NOK 16500\, and there are 20 places. Sign up by 15 Jan: https://www.n
  fs.no/kurs-aktiviteter/validering-av-it-systemer/
 URL:https://www.nfs.no/kurs-aktiviteter/validering-av-it-systemer/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:20261225-demensteam-event-20270316@caritas-calendar
-DTSTAMP:20261225T123044Z
-DTSTART;VALUE=DATE:20270316
-DTEND;VALUE=DATE:20270318
-SUMMARY:Conference for memory teams
-DESCRIPTION:Conference for memory teams. The Norwegian National Centre for 
- Ageing and Health covers how to assess and follow up people with dementia 
- who live at home. It is for memory teams\, doctors and others in dementia 
- care. The dates are Tue 16 Mar and Wed 17 Mar 9–16 at Radisson Blu Scand
- inavia Hotel in Oslo (also streamed). The price is NOK 5900\, or NOK 4900 
- if you sign up in the first days of January. Sign up by 26 Feb: https://bu
- tikk.aldringoghelse.no/vaar-2027/hukommelsesteamkonferansen-2027
-URL:https://butikk.aldringoghelse.no/vaar-2027/hukommelsesteamkonferansen-2
- 027
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:20261225-demensteam-signup-20270226@caritas-calendar
-DTSTAMP:20261225T123044Z
-DTSTART;VALUE=DATE:20270226
-DTEND;VALUE=DATE:20270227
-SUMMARY:Sign up by today: Conference for memory teams
-DESCRIPTION:Conference for memory teams. The Norwegian National Centre for 
- Ageing and Health covers how to assess and follow up people with dementia 
- who live at home. It is for memory teams\, doctors and others in dementia 
- care. The dates are Tue 16 Mar and Wed 17 Mar 9–16 at Radisson Blu Scand
- inavia Hotel in Oslo (also streamed). The price is NOK 5900\, or NOK 4900 
- if you sign up in the first days of January. Sign up by 26 Feb: https://bu
- tikk.aldringoghelse.no/vaar-2027/hukommelsesteamkonferansen-2027
-URL:https://butikk.aldringoghelse.no/vaar-2027/hukommelsesteamkonferansen-2
- 027
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:20261225-eldrehelse-event-20270217@caritas-calendar
-DTSTAMP:20261225T123044Z
-DTSTART;VALUE=DATE:20270217
-DTEND;VALUE=DATE:20270218
-SUMMARY:Møteplass Oslo on frailty in older people
-DESCRIPTION:Møteplass Oslo on frailty in older people. This evening course
-  covers the clinical frailty scale\, fracture risk and osteoporosis treatm
- ent. It is for doctors and other health workers in hospitals and the munic
- ipality. It is on Wed 17 Feb 16:30–20 at Ullevål hospital in Oslo. It i
- s free\, with food. Sign up by 10 Feb: https://www.kompetansebroen.no/kurs
- /gratis-kurs-moteplass-oslo-eldre-med-skropelighet-klinisk-skropelighetssk
- ala-cfs-frax-og-zoledronsyrepoliklinikk-zol-pol-i-oslo
-URL:https://www.kompetansebroen.no/kurs/gratis-kurs-moteplass-oslo-eldre-me
- d-skropelighet-klinisk-skropelighetsskala-cfs-frax-og-zoledronsyrepoliklin
- ikk-zol-pol-i-oslo
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:20261225-eldrehelse-signup-20270210@caritas-calendar
-DTSTAMP:20261225T123044Z
-DTSTART;VALUE=DATE:20270210
-DTEND;VALUE=DATE:20270211
-SUMMARY:Sign up by today: Møteplass Oslo on frailty in older people
-DESCRIPTION:Møteplass Oslo on frailty in older people. This evening course
-  covers the clinical frailty scale\, fracture risk and osteoporosis treatm
- ent. It is for doctors and other health workers in hospitals and the munic
- ipality. It is on Wed 17 Feb 16:30–20 at Ullevål hospital in Oslo. It i
- s free\, with food. Sign up by 10 Feb: https://www.kompetansebroen.no/kurs
- /gratis-kurs-moteplass-oslo-eldre-med-skropelighet-klinisk-skropelighetssk
- ala-cfs-frax-og-zoledronsyrepoliklinikk-zol-pol-i-oslo
-URL:https://www.kompetansebroen.no/kurs/gratis-kurs-moteplass-oslo-eldre-me
- d-skropelighet-klinisk-skropelighetsskala-cfs-frax-og-zoledronsyrepoliklin
- ikk-zol-pol-i-oslo
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -1882,21 +1765,6 @@ URL:https://hjertetoghjernen.no/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:20261225-kvinnehelse-event-20270206@caritas-calendar
-DTSTAMP:20261225T123044Z
-DTSTART;VALUE=DATE:20270206
-DTEND;VALUE=DATE:20270208
-SUMMARY:Kvinnehelsekonferansen
-DESCRIPTION:Kvinnehelsekonferansen. This women's health conference covers h
- ormones\, menopause\, migraine\, concussion and exercise. It is for doctor
- s\, physiotherapists and others who treat women. The dates are Sat 6 Feb a
- nd Sun 7 Feb at Thon Hotel Storo in Oslo. The price is NOK 5995 for both d
- ays or NOK 3495 for one\, and less for full-time students. Sign up in adva
- nce: https://www.kongresspartner.no/no/kvinnehelsekonferansen-2027
-URL:https://www.kongresspartner.no/no/kvinnehelsekonferansen-2027
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:20261225-legemiddeldistribusjon-event-20270317@caritas-calendar
 DTSTAMP:20261225T123044Z
 DTSTART;VALUE=DATE:20270317
@@ -1974,23 +1842,6 @@ URL:https://www.dagensmedisin.no/dmarena/dm-arena-lungekreft/785819
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:20261225-mentalisering-event-20270128@caritas-calendar
-DTSTAMP:20261225T123044Z
-DTSTART;VALUE=DATE:20270128
-DTEND;VALUE=DATE:20270131
-SUMMARY:Introduction to mentalization-based therapy (MBT)
-DESCRIPTION:Introduction to mentalization-based therapy (MBT). Institutt fo
- r mentalisering runs a three-day course for people who work in mental heal
- th care. The dates are Thu 28 Jan\, Fri 29 Jan and Sat 30 Jan at Holbergs 
- Terrasse in Oslo. The price is NOK 8250 with lunch\, or NOK 7500 if you si
- gn up before January. There are 60 places. Sign up in advance: https://www
- .mentalisering.no/vare-kurs-/introduksjonskurs-i-mentalisering-og-mentalis
- eringsbasert-terapi-mbt
-URL:https://www.mentalisering.no/vare-kurs-/introduksjonskurs-i-mentaliseri
- ng-og-mentaliseringsbasert-terapi-mbt
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:20261225-metabolsk-event-20270318@caritas-calendar
 DTSTAMP:20261225T123044Z
 DTSTART;VALUE=DATE:20270318
@@ -2021,51 +1872,6 @@ DESCRIPTION:Top pick: DM Arena on headache and migraine. Dagens Medisin hol
  rena-hodepine-og-migrene/790211
 URL:https://www.dagensmedisin.no/dmarena/dm-arena-hodepine-og-migrene/79021
  1
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:20261225-nakkesmerter-event-20270121@caritas-calendar
-DTSTAMP:20261225T123044Z
-DTSTART;VALUE=DATE:20270121
-DTEND;VALUE=DATE:20270123
-SUMMARY:Neck pain conference
-DESCRIPTION:Neck pain conference. Volvat Nimi holds two days on neck pain\,
-  headache\, dizziness and recovery after trauma. It is for doctors\, physi
- otherapists\, chiropractors and other health personnel. The dates are Thu 
- 21 Jan and Fri 22 Jan at Meet Ullevaal in Oslo (also streamed). The price 
- is NOK 5950. Sign up by 17 Jan: https://www.nimi.no/tjenester/kurs/nakke20
- 27/
-URL:https://www.nimi.no/tjenester/kurs/nakke2027/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:20261225-nakkesmerter-signup-20270117@caritas-calendar
-DTSTAMP:20261225T123044Z
-DTSTART;VALUE=DATE:20270117
-DTEND;VALUE=DATE:20270118
-SUMMARY:Sign up by today: Neck pain conference
-DESCRIPTION:Neck pain conference. Volvat Nimi holds two days on neck pain\,
-  headache\, dizziness and recovery after trauma. It is for doctors\, physi
- otherapists\, chiropractors and other health personnel. The dates are Thu 
- 21 Jan and Fri 22 Jan at Meet Ullevaal in Oslo (also streamed). The price 
- is NOK 5950. Sign up by 17 Jan: https://www.nimi.no/tjenester/kurs/nakke20
- 27/
-URL:https://www.nimi.no/tjenester/kurs/nakke2027/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:20261225-nav-samhandling-event-20270421@caritas-calendar
-DTSTAMP:20261225T123045Z
-DTSTART;VALUE=DATE:20270421
-DTEND;VALUE=DATE:20270422
-SUMMARY:Møteplass Oslo on working with NAV
-DESCRIPTION:Møteplass Oslo on working with NAV. This evening course is abo
- ut how health services and NAV work together. It is for doctors\, NAV staf
- f and other health workers in hospitals and the municipality. It is on Wed
-  21 Apr 16:30–20 at Ullevål hospital in Oslo. It is free\, with food. S
- ign up by 21 Apr: https://www.kompetansebroen.no/kurs/moteplass-oslo-samha
- ndling-med-nav
-URL:https://www.kompetansebroen.no/kurs/moteplass-oslo-samhandling-med-nav
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -2136,118 +1942,6 @@ URL:https://www.med.uio.no/hth/english/news-and-events/events/2027/nor-mps-
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:20261225-osteoporose-event-20270119@caritas-calendar
-DTSTAMP:20261225T123045Z
-DTSTART;VALUE=DATE:20270119
-DTEND;VALUE=DATE:20270120
-SUMMARY:Osteoporosis course (1 of 2)
-DESCRIPTION:Osteoporosis course. Diakonhjemmet hospital teaches diagnosis\,
-  risk factors and treatment to GPs\, nurses\, physiotherapists and occupat
- ional therapists. The dates are Tue 19 Jan and Tue 26 Jan 8:30–15:30 at 
- Diakonhjemmet Sykehus in Oslo\, in Norwegian. It is free\, but bring your 
- own lunch. Sign up by 5 Jan: https://www.kompetansebroen.no/kurs/gratis-os
- teoporosekurs-for-fastleger-og-annet-helsepersonell
-URL:https://www.kompetansebroen.no/kurs/gratis-osteoporosekurs-for-fastlege
- r-og-annet-helsepersonell
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:20261225-osteoporose-event-20270126@caritas-calendar
-DTSTAMP:20261225T123045Z
-DTSTART;VALUE=DATE:20270126
-DTEND;VALUE=DATE:20270127
-SUMMARY:Osteoporosis course (2 of 2)
-DESCRIPTION:Osteoporosis course. Diakonhjemmet hospital teaches diagnosis\,
-  risk factors and treatment to GPs\, nurses\, physiotherapists and occupat
- ional therapists. The dates are Tue 19 Jan and Tue 26 Jan 8:30–15:30 at 
- Diakonhjemmet Sykehus in Oslo\, in Norwegian. It is free\, but bring your 
- own lunch. Sign up by 5 Jan: https://www.kompetansebroen.no/kurs/gratis-os
- teoporosekurs-for-fastleger-og-annet-helsepersonell
-URL:https://www.kompetansebroen.no/kurs/gratis-osteoporosekurs-for-fastlege
- r-og-annet-helsepersonell
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:20261225-osteoporose-signup-20270105@caritas-calendar
-DTSTAMP:20261225T123045Z
-DTSTART;VALUE=DATE:20270105
-DTEND;VALUE=DATE:20270106
-SUMMARY:Sign up by today: Osteoporosis course
-DESCRIPTION:Osteoporosis course. Diakonhjemmet hospital teaches diagnosis\,
-  risk factors and treatment to GPs\, nurses\, physiotherapists and occupat
- ional therapists. The dates are Tue 19 Jan and Tue 26 Jan 8:30–15:30 at 
- Diakonhjemmet Sykehus in Oslo\, in Norwegian. It is free\, but bring your 
- own lunch. Sign up by 5 Jan: https://www.kompetansebroen.no/kurs/gratis-os
- teoporosekurs-for-fastleger-og-annet-helsepersonell
-URL:https://www.kompetansebroen.no/kurs/gratis-osteoporosekurs-for-fastlege
- r-og-annet-helsepersonell
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:20261225-pasientkommunikasjon-event-20270216@caritas-calendar
-DTSTAMP:20261225T123045Z
-DTSTART;VALUE=DATE:20270216
-DTEND;VALUE=DATE:20270218
-SUMMARY:Clinical communication
-DESCRIPTION:Clinical communication. Diakonhjemmet hospital runs a two-day c
- ourse on better conversations with patients\, with theory and practice. It
-  is for health personnel who meet patients. The dates are Tue 16 Feb and W
- ed 17 Feb 9–16 at Diakonhjemmet Sykehus in Oslo. The price is NOK 2800 w
- ith lunch. Sign up by 8 Feb: https://www.kompetansebroen.no/kurs/tverrfagl
- ig-kurs-i-klinisk-kommunikasjon-2
-URL:https://www.kompetansebroen.no/kurs/tverrfaglig-kurs-i-klinisk-kommunik
- asjon-2
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:20261225-pasientkommunikasjon-signup-20270208@caritas-calendar
-DTSTAMP:20261225T123045Z
-DTSTART;VALUE=DATE:20270208
-DTEND;VALUE=DATE:20270209
-SUMMARY:Sign up by today: Clinical communication
-DESCRIPTION:Clinical communication. Diakonhjemmet hospital runs a two-day c
- ourse on better conversations with patients\, with theory and practice. It
-  is for health personnel who meet patients. The dates are Tue 16 Feb and W
- ed 17 Feb 9–16 at Diakonhjemmet Sykehus in Oslo. The price is NOK 2800 w
- ith lunch. Sign up by 8 Feb: https://www.kompetansebroen.no/kurs/tverrfagl
- ig-kurs-i-klinisk-kommunikasjon-2
-URL:https://www.kompetansebroen.no/kurs/tverrfaglig-kurs-i-klinisk-kommunik
- asjon-2
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:20261225-personsentrert-event-20270216@caritas-calendar
-DTSTAMP:20261225T123045Z
-DTSTART;VALUE=DATE:20270216
-DTEND;VALUE=DATE:20270218
-SUMMARY:Learn to teach the VIPS practice model
-DESCRIPTION:Learn to teach the VIPS practice model. The Norwegian National 
- Centre for Ageing and Health trains course leaders in this method for pers
- on-centred care in municipal health services. The dates are Tue 16 Feb and
-  Wed 17 Feb 8:30–15:30 in Oslo\, but the venue is not stated. The price 
- is NOK 4800. Sign up by 6 Jan: https://butikk.aldringoghelse.no/vaar-2027/
- vpm-vips-praksismodell-kursholderkurs
-URL:https://butikk.aldringoghelse.no/vaar-2027/vpm-vips-praksismodell-kursh
- olderkurs
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:20261225-personsentrert-signup-20270106@caritas-calendar
-DTSTAMP:20261225T123045Z
-DTSTART;VALUE=DATE:20270106
-DTEND;VALUE=DATE:20270107
-SUMMARY:Sign up by today: Learn to teach the VIPS practice model
-DESCRIPTION:Learn to teach the VIPS practice model. The Norwegian National 
- Centre for Ageing and Health trains course leaders in this method for pers
- on-centred care in municipal health services. The dates are Tue 16 Feb and
-  Wed 17 Feb 8:30–15:30 in Oslo\, but the venue is not stated. The price 
- is NOK 4800. Sign up by 6 Jan: https://butikk.aldringoghelse.no/vaar-2027/
- vpm-vips-praksismodell-kursholderkurs
-URL:https://butikk.aldringoghelse.no/vaar-2027/vpm-vips-praksismodell-kursh
- olderkurs
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:20261225-publisering-event-20270201@caritas-calendar
 DTSTAMP:20261225T123045Z
 DTSTART;VALUE=DATE:20270201
@@ -2282,61 +1976,6 @@ URL:https://www.nsh.no/rehabiliteringskonferansen-2027-hvordan-bygger-vi-en
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:20261225-saarbehandling-event-20270204@caritas-calendar
-DTSTAMP:20261225T123045Z
-DTSTART;VALUE=DATE:20270204
-DTEND;VALUE=DATE:20270206
-SUMMARY:NIFS wound care congress
-DESCRIPTION:NIFS wound care congress. The association covers venous wounds 
- and wounds that need surgery\, with compression\, biopsy\, skin grafts and
-  advanced wound care. The dates are Thu 4 Feb and Fri 5 Feb at Clarion Hot
- el The Hub in Oslo\, in Norwegian. The price is NOK 5000\, and from NOK 40
- 00 for members. Sign up in advance: https://www.nifs-saar.no/oslo-2027
-URL:https://www.nifs-saar.no/oslo-2027
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:20261225-simulering-event-20270209@caritas-calendar
-DTSTAMP:20261225T123045Z
-DTSTART;VALUE=DATE:20270209
-DTEND;VALUE=DATE:20270212
-SUMMARY:Train-the-Trainer in simulation\, February
-DESCRIPTION:Train-the-Trainer in simulation\, February. Oslo University Hos
- pital runs a three-day basic course for health personnel who want to lead 
- simulation training\, and you practise the facilitator role yourself. The 
- dates are Tue 9 Feb\, Wed 10 Feb and Thu 11 Feb 8–16 at Oslo University 
- Hospital in Oslo\, with 12–24 places. The organiser has not stated a pri
- ce. Sign up in advance by email: https://www.oslo-universitetssykehus.no/f
- ag-og-forskning/nasjonale-og-regionale-tjenester/koordinerende-enhet-for-m
- edisinsk-simulering-i-helse-sor-ost-regsim-sor-ost/train-the-trainer-i-hel
- sefaglig-simulering-9-februar27/
-URL:https://www.oslo-universitetssykehus.no/fag-og-forskning/nasjonale-og-r
- egionale-tjenester/koordinerende-enhet-for-medisinsk-simulering-i-helse-so
- r-ost-regsim-sor-ost/train-the-trainer-i-helsefaglig-simulering-9-februar2
- 7/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:20261225-simuleringskurs-event-20270420@caritas-calendar
-DTSTAMP:20261225T123045Z
-DTSTART;VALUE=DATE:20270420
-DTEND;VALUE=DATE:20270423
-SUMMARY:Train-the-Trainer in simulation\, April
-DESCRIPTION:Train-the-Trainer in simulation\, April. Oslo University Hospit
- al runs a three-day basic course for health personnel who want to lead sim
- ulation training. The dates are Tue 20 Apr\, Wed 21 Apr and Thu 22 Apr 8
- –16 at Oslo University Hospital in Oslo\, with 12–24 places. The organ
- iser has not stated a price. Sign up in advance by email: https://www.oslo
- -universitetssykehus.no/fag-og-forskning/nasjonale-og-regionale-tjenester/
- koordinerende-enhet-for-medisinsk-simulering-i-helse-sor-ost-regsim-sor-os
- t/train-the-trainer-i-helsefaglig-simulering-20-april27/
-URL:https://www.oslo-universitetssykehus.no/fag-og-forskning/nasjonale-og-r
- egionale-tjenester/koordinerende-enhet-for-medisinsk-simulering-i-helse-so
- r-ost-regsim-sor-ost/train-the-trainer-i-helsefaglig-simulering-20-april27
- /
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:20261225-skrivekveld-event-20270308@caritas-calendar
 DTSTAMP:20261225T123045Z
 DTSTART;VALUE=DATE:20270308
@@ -2368,100 +2007,6 @@ DESCRIPTION:Life Science Writing Club\, February. UiO Library invites resea
  b/2027/lswc-2027-02-08.html
 URL:https://www.ub.uio.no/english/courses-guidance/courses/life-science-wri
  ting-club/2027/lswc-2027-02-08.html
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:20261225-smertebehandling-event-20270218@caritas-calendar
-DTSTAMP:20261225T123045Z
-DTSTART;VALUE=DATE:20270218
-DTEND;VALUE=DATE:20270220
-SUMMARY:Teamwork in pain treatment
-DESCRIPTION:Teamwork in pain treatment. Oslo University Hospital runs a two
- -day course for doctors\, psychologists\, nurses and physiotherapists. The
-  dates are Thu 18 Feb and Fri 19 Feb 9–16 at the pain clinic at Ullevål
-  hospital in Oslo. The price is NOK 5300 with food. Sign up by 4 Feb: http
- s://www.kompetansebroen.no/kurs/tverrprofesjonell-samhandling-i-smertebeha
- ndling-klinisk-emnekurs-2
-URL:https://www.kompetansebroen.no/kurs/tverrprofesjonell-samhandling-i-sme
- rtebehandling-klinisk-emnekurs-2
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:20261225-smertebehandling-signup-20270204@caritas-calendar
-DTSTAMP:20261225T123045Z
-DTSTART;VALUE=DATE:20270204
-DTEND;VALUE=DATE:20270205
-SUMMARY:Sign up by today: Teamwork in pain treatment
-DESCRIPTION:Teamwork in pain treatment. Oslo University Hospital runs a two
- -day course for doctors\, psychologists\, nurses and physiotherapists. The
-  dates are Thu 18 Feb and Fri 19 Feb 9–16 at the pain clinic at Ullevål
-  hospital in Oslo. The price is NOK 5300 with food. Sign up by 4 Feb: http
- s://www.kompetansebroen.no/kurs/tverrprofesjonell-samhandling-i-smertebeha
- ndling-klinisk-emnekurs-2
-URL:https://www.kompetansebroen.no/kurs/tverrprofesjonell-samhandling-i-sme
- rtebehandling-klinisk-emnekurs-2
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:20261225-spiseforstyrrelser-event-20270414@caritas-calendar
-DTSTAMP:20261225T123045Z
-DTSTART;VALUE=DATE:20270414
-DTEND;VALUE=DATE:20270415
-SUMMARY:Treating eating disorders
-DESCRIPTION:Treating eating disorders. Lovisenberg hospital runs a morning 
- course on the main principles\, for health staff of all professions who wo
- rk with these patients. It is on Wed 14 Apr 8:30–11:30 at Lovisenberggat
- a 21 in Oslo. The price is NOK 100. Sign up by 7 Apr: https://www.kompetan
- sebroen.no/kurs/behandling-av-spiseforstyrrelser-viktige-prinsipper
-URL:https://www.kompetansebroen.no/kurs/behandling-av-spiseforstyrrelser-vi
- ktige-prinsipper
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:20261225-spiseforstyrrelser-signup-20270407@caritas-calendar
-DTSTAMP:20261225T123045Z
-DTSTART;VALUE=DATE:20270407
-DTEND;VALUE=DATE:20270408
-SUMMARY:Sign up by today: Treating eating disorders
-DESCRIPTION:Treating eating disorders. Lovisenberg hospital runs a morning 
- course on the main principles\, for health staff of all professions who wo
- rk with these patients. It is on Wed 14 Apr 8:30–11:30 at Lovisenberggat
- a 21 in Oslo. The price is NOK 100. Sign up by 7 Apr: https://www.kompetan
- sebroen.no/kurs/behandling-av-spiseforstyrrelser-viktige-prinsipper
-URL:https://www.kompetansebroen.no/kurs/behandling-av-spiseforstyrrelser-vi
- ktige-prinsipper
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:20261225-sykehusledelse-event-20270204@caritas-calendar
-DTSTAMP:20261225T123045Z
-DTSTART;VALUE=DATE:20270204
-DTEND;VALUE=DATE:20270206
-SUMMARY:Lederkonferansen 2027
-DESCRIPTION:Lederkonferansen 2027. The Norwegian Hospital and Health Servic
- e Association (NSH) holds two days on change\, politics and AI for leaders
-  in the health services. The dates are Thu 4 Feb and Fri 5 Feb at Oslo Kon
- gressenter in Oslo\, mostly in Norwegian. The price is NOK 9500\, or NOK 8
- 500 for members. Sign up by 4 Feb: https://www.nsh.no/lederkonferansen-202
- 7-fremtidens-ledelse.6752331-375023.html
-URL:https://www.nsh.no/lederkonferansen-2027-fremtidens-ledelse.6752331-375
- 023.html
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:20261225-sykepleieteknologi-event-20270217@caritas-calendar
-DTSTAMP:20261225T123045Z
-DTSTART;VALUE=DATE:20270217
-DTEND;VALUE=DATE:20270219
-SUMMARY:National e-health conference for nurses
-DESCRIPTION:National e-health conference for nurses. The Norwegian Nurses O
- rganisation (NSF) covers how technology changes nursing and health service
- s. The dates are Wed 17 Feb and Thu 18 Feb at Thon Hotel Storo in Oslo. No
- n-members can come and pay NOK 2800\, and NSF members pay NOK 800. The hot
- el day package is NOK 1910 on top. Sign up in advance: https://www.nsf.no/
- fg/e-helse-nsf/nyheter/na-kan-du-melde-deg-pa-nsfs-e-helsekonferanse-2027
-URL:https://www.nsf.no/fg/e-helse-nsf/nyheter/na-kan-du-melde-deg-pa-nsfs-e
- -helsekonferanse-2027
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
