@@ -960,4 +960,38 @@ DESCRIPTION:Save the Children Norway (Redd Barna\, Oslo) is hiring a senior
 URL:https://www.finn.no/job/ad/483029326
 TRANSP:TRANSPARENT
 END:VEVENT
+BEGIN:VEVENT
+UID:20261225-immunhistokjemi-deadline-20270105@caritas-calendar
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:Deadline: Immunhistokjemi
+DESCRIPTION:Oslo University Hospital is hiring a biomedical laboratory scie
+ ntist or engineer for its immunohistochemistry lab\, which helps diagnose 
+ cancer (tissue sectioning\, staining\, quality work)\, full-time temp to e
+ arly 2028 with possible extension\, degree in laboratory or life sciences 
+ accepted for the engineer title\, pathology lab experience a plus\, good N
+ orwegian and English\, deadline Tue 5 Jan: https://arbeidsplassen.nav.no/s
+ tillinger/stilling/107d1fcc-43d9-4ef6-b7b6-06389f086c83
+URL:https://arbeidsplassen.nav.no/stillinger/stilling/107d1fcc-43d9-4ef6-b7
+ b6-06389f086c83
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261225-myelomatose-deadline-20270108@caritas-calendar
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:Deadline: Myelomatose
+DESCRIPTION:Oslo University Hospital's myeloma centre (Oslo Myelomatosesent
+ er) is hiring a lab engineer for blood sampling\, biobank work and process
+ ing of research samples\, full-time temp for 13 months from February with 
+ possible extension\, biomedical laboratory science or other relevant lab e
+ ducation\, biobank experience a plus\, good Norwegian and English\, deadli
+ ne Fri 8 Jan: https://arbeidsplassen.nav.no/stillinger/stilling/35047f77-7
+ 2ef-41fd-81c6-95bf4ed3fceb
+URL:https://arbeidsplassen.nav.no/stillinger/stilling/35047f77-72ef-41fd-81
+ c6-95bf4ed3fceb
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR
