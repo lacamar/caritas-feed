@@ -1581,6 +1581,42 @@ URL:https://www.nfs.no/kurs-aktiviteter/validering-av-it-systemer/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:20261225-eldrehelse-event-20270217@caritas-calendar
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270217
+DTEND;VALUE=DATE:20270218
+SUMMARY:Event: Eldrehelse
+DESCRIPTION:Møteplass Oslo is an evening course on frailty in older people
+  (clinical frailty scale\, fracture risk\, osteoporosis treatment)\, for d
+ octors and health workers of all professions in hospitals and the municipa
+ lity\, at Ullevål hospital in Oslo\, Wed 17 Feb 16:30–20\, free with fo
+ od\, sign up by 10 Feb: https://www.kompetansebroen.no/kurs/gratis-kurs-mo
+ teplass-oslo-eldre-med-skropelighet-klinisk-skropelighetsskala-cfs-frax-og
+ -zoledronsyrepoliklinikk-zol-pol-i-oslo
+URL:https://www.kompetansebroen.no/kurs/gratis-kurs-moteplass-oslo-eldre-me
+ d-skropelighet-klinisk-skropelighetsskala-cfs-frax-og-zoledronsyrepoliklin
+ ikk-zol-pol-i-oslo
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261225-eldrehelse-signup-20270210@caritas-calendar
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270210
+DTEND;VALUE=DATE:20270211
+SUMMARY:Sign up by: Eldrehelse
+DESCRIPTION:Møteplass Oslo is an evening course on frailty in older people
+  (clinical frailty scale\, fracture risk\, osteoporosis treatment)\, for d
+ octors and health workers of all professions in hospitals and the municipa
+ lity\, at Ullevål hospital in Oslo\, Wed 17 Feb 16:30–20\, free with fo
+ od\, sign up by 10 Feb: https://www.kompetansebroen.no/kurs/gratis-kurs-mo
+ teplass-oslo-eldre-med-skropelighet-klinisk-skropelighetsskala-cfs-frax-og
+ -zoledronsyrepoliklinikk-zol-pol-i-oslo
+URL:https://www.kompetansebroen.no/kurs/gratis-kurs-moteplass-oslo-eldre-me
+ d-skropelighet-klinisk-skropelighetsskala-cfs-frax-og-zoledronsyrepoliklin
+ ikk-zol-pol-i-oslo
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:20261225-embryo-deadline-20270107@caritas-calendar
 DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20270107
@@ -2320,6 +2356,102 @@ URL:https://www.kompetansebroen.no/kurs/gratis-osteoporosekurs-for-fastlege
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:20261225-pasientkommunikasjon-event-20270216@caritas-calendar
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270216
+DTEND;VALUE=DATE:20270217
+SUMMARY:Event: Pasientkommunikasjon
+DESCRIPTION:Diakonhjemmet hospital is running a two-day course in clinical 
+ communication for health personnel with direct patient contact (better pat
+ ient conversations\, theory and skills practice)\, at Diakonhjemmet Sykehu
+ s in Oslo\, Tue 16 Feb and Wed 17 Feb 9–16\, NOK 2800 with lunch\, sign 
+ up by 8 Feb: https://www.kompetansebroen.no/kurs/tverrfaglig-kurs-i-klinis
+ k-kommunikasjon-2
+URL:https://www.kompetansebroen.no/kurs/tverrfaglig-kurs-i-klinisk-kommunik
+ asjon-2
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261225-pasientkommunikasjon-event-20270217@caritas-calendar
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270217
+DTEND;VALUE=DATE:20270218
+SUMMARY:Event: Pasientkommunikasjon
+DESCRIPTION:Diakonhjemmet hospital is running a two-day course in clinical 
+ communication for health personnel with direct patient contact (better pat
+ ient conversations\, theory and skills practice)\, at Diakonhjemmet Sykehu
+ s in Oslo\, Tue 16 Feb and Wed 17 Feb 9–16\, NOK 2800 with lunch\, sign 
+ up by 8 Feb: https://www.kompetansebroen.no/kurs/tverrfaglig-kurs-i-klinis
+ k-kommunikasjon-2
+URL:https://www.kompetansebroen.no/kurs/tverrfaglig-kurs-i-klinisk-kommunik
+ asjon-2
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261225-pasientkommunikasjon-signup-20270208@caritas-calendar
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270208
+DTEND;VALUE=DATE:20270209
+SUMMARY:Sign up by: Pasientkommunikasjon
+DESCRIPTION:Diakonhjemmet hospital is running a two-day course in clinical 
+ communication for health personnel with direct patient contact (better pat
+ ient conversations\, theory and skills practice)\, at Diakonhjemmet Sykehu
+ s in Oslo\, Tue 16 Feb and Wed 17 Feb 9–16\, NOK 2800 with lunch\, sign 
+ up by 8 Feb: https://www.kompetansebroen.no/kurs/tverrfaglig-kurs-i-klinis
+ k-kommunikasjon-2
+URL:https://www.kompetansebroen.no/kurs/tverrfaglig-kurs-i-klinisk-kommunik
+ asjon-2
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261225-personsentrert-event-20270216@caritas-calendar
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270216
+DTEND;VALUE=DATE:20270217
+SUMMARY:Event: Personsentrert
+DESCRIPTION:The Norwegian National Centre for Ageing and Health is running 
+ a two-day course that trains people to teach the VIPS practice model\, a m
+ ethod for person-centred care in municipal health services\, in Oslo (venu
+ e not stated)\, Tue 16 Feb and Wed 17 Feb 8:30–15:30\, NOK 4800\, sign u
+ p by 6 Jan: https://butikk.aldringoghelse.no/vaar-2027/vpm-vips-praksismod
+ ell-kursholderkurs
+URL:https://butikk.aldringoghelse.no/vaar-2027/vpm-vips-praksismodell-kursh
+ olderkurs
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261225-personsentrert-event-20270217@caritas-calendar
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270217
+DTEND;VALUE=DATE:20270218
+SUMMARY:Event: Personsentrert
+DESCRIPTION:The Norwegian National Centre for Ageing and Health is running 
+ a two-day course that trains people to teach the VIPS practice model\, a m
+ ethod for person-centred care in municipal health services\, in Oslo (venu
+ e not stated)\, Tue 16 Feb and Wed 17 Feb 8:30–15:30\, NOK 4800\, sign u
+ p by 6 Jan: https://butikk.aldringoghelse.no/vaar-2027/vpm-vips-praksismod
+ ell-kursholderkurs
+URL:https://butikk.aldringoghelse.no/vaar-2027/vpm-vips-praksismodell-kursh
+ olderkurs
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261225-personsentrert-signup-20270106@caritas-calendar
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+SUMMARY:Sign up by: Personsentrert
+DESCRIPTION:The Norwegian National Centre for Ageing and Health is running 
+ a two-day course that trains people to teach the VIPS practice model\, a m
+ ethod for person-centred care in municipal health services\, in Oslo (venu
+ e not stated)\, Tue 16 Feb and Wed 17 Feb 8:30–15:30\, NOK 4800\, sign u
+ p by 6 Jan: https://butikk.aldringoghelse.no/vaar-2027/vpm-vips-praksismod
+ ell-kursholderkurs
+URL:https://butikk.aldringoghelse.no/vaar-2027/vpm-vips-praksismodell-kursh
+ olderkurs
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:20261225-publisering-event-20270201@caritas-calendar
 DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20270201
@@ -2439,6 +2571,66 @@ URL:https://www.oslo-universitetssykehus.no/fag-og-forskning/nasjonale-og-r
  egionale-tjenester/koordinerende-enhet-for-medisinsk-simulering-i-helse-so
  r-ost-regsim-sor-ost/train-the-trainer-i-helsefaglig-simulering-9-februar2
  7/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261225-simuleringskurs-event-20270420@caritas-calendar
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270420
+DTEND;VALUE=DATE:20270421
+SUMMARY:Event: Simuleringskurs
+DESCRIPTION:Oslo University Hospital is repeating Train-the-Trainer in Apri
+ l\, a three-day basic course for health personnel who want to lead simulat
+ ion training\, 12–24 places\, at Oslo University Hospital in Oslo\, Tue 
+ 20 Apr\, Wed 21 Apr and Thu 22 Apr 8–16\, price not stated\, sign up in 
+ advance by email: https://www.oslo-universitetssykehus.no/fag-og-forskning
+ /nasjonale-og-regionale-tjenester/koordinerende-enhet-for-medisinsk-simule
+ ring-i-helse-sor-ost-regsim-sor-ost/train-the-trainer-i-helsefaglig-simule
+ ring-20-april27/
+URL:https://www.oslo-universitetssykehus.no/fag-og-forskning/nasjonale-og-r
+ egionale-tjenester/koordinerende-enhet-for-medisinsk-simulering-i-helse-so
+ r-ost-regsim-sor-ost/train-the-trainer-i-helsefaglig-simulering-20-april27
+ /
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261225-simuleringskurs-event-20270421@caritas-calendar
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270421
+DTEND;VALUE=DATE:20270422
+SUMMARY:Event: Simuleringskurs
+DESCRIPTION:Oslo University Hospital is repeating Train-the-Trainer in Apri
+ l\, a three-day basic course for health personnel who want to lead simulat
+ ion training\, 12–24 places\, at Oslo University Hospital in Oslo\, Tue 
+ 20 Apr\, Wed 21 Apr and Thu 22 Apr 8–16\, price not stated\, sign up in 
+ advance by email: https://www.oslo-universitetssykehus.no/fag-og-forskning
+ /nasjonale-og-regionale-tjenester/koordinerende-enhet-for-medisinsk-simule
+ ring-i-helse-sor-ost-regsim-sor-ost/train-the-trainer-i-helsefaglig-simule
+ ring-20-april27/
+URL:https://www.oslo-universitetssykehus.no/fag-og-forskning/nasjonale-og-r
+ egionale-tjenester/koordinerende-enhet-for-medisinsk-simulering-i-helse-so
+ r-ost-regsim-sor-ost/train-the-trainer-i-helsefaglig-simulering-20-april27
+ /
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261225-simuleringskurs-event-20270422@caritas-calendar
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270422
+DTEND;VALUE=DATE:20270423
+SUMMARY:Event: Simuleringskurs
+DESCRIPTION:Oslo University Hospital is repeating Train-the-Trainer in Apri
+ l\, a three-day basic course for health personnel who want to lead simulat
+ ion training\, 12–24 places\, at Oslo University Hospital in Oslo\, Tue 
+ 20 Apr\, Wed 21 Apr and Thu 22 Apr 8–16\, price not stated\, sign up in 
+ advance by email: https://www.oslo-universitetssykehus.no/fag-og-forskning
+ /nasjonale-og-regionale-tjenester/koordinerende-enhet-for-medisinsk-simule
+ ring-i-helse-sor-ost-regsim-sor-ost/train-the-trainer-i-helsefaglig-simule
+ ring-20-april27/
+URL:https://www.oslo-universitetssykehus.no/fag-og-forskning/nasjonale-og-r
+ egionale-tjenester/koordinerende-enhet-for-medisinsk-simulering-i-helse-so
+ r-ost-regsim-sor-ost/train-the-trainer-i-helsefaglig-simulering-20-april27
+ /
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
