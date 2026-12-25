@@ -946,6 +946,22 @@ URL:https://www.finn.no/job/ad/482545859
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:20261225-embryo-deadline-20270107@caritas-calendar
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:Deadline: Embryo
+DESCRIPTION:UiO is hiring a 3-year postdoc to develop RNA tests that assess
+  human embryos without touching them (RNA extraction\, sequencing\, biomar
+ kers for fertility treatment)\, PhD in molecular biology\, cell biology\, 
+ biotechnology or similar plus hands-on RNA lab experience\, in English\, d
+ eadline Thu 7 Jan: https://arbeidsplassen.nav.no/stillinger/stilling/37f1a
+ ef1-57a2-464d-a1d9-e16477199912
+URL:https://arbeidsplassen.nav.no/stillinger/stilling/37f1aef1-57a2-464d-a1
+ d9-e16477199912
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:20261225-globalhelse-deadline-20270111@caritas-calendar
 DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20270111
