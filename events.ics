@@ -455,40 +455,6 @@ URL:https://www.uio.no/english/research/domus-bibliotheca/events/2027/suppo
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:20261225-allmennsykepleie-event-20270211@caritas-calendar
-DTSTAMP:20261225T123043Z
-DTSTART;VALUE=DATE:20270211
-DTEND;VALUE=DATE:20270213
-SUMMARY:National conference on advanced general nursing
-DESCRIPTION:National conference on advanced general nursing. The Norwegian 
- Nurses Organisation's group for the field covers new nursing roles\, task 
- sharing\, geriatrics and patients who use many medicines. It is for nurses
- \, leaders\, educators and researchers. The dates are Thu 11 Feb and Fri 1
- 2 Feb at Quality Hotel Hasle Linie in Oslo. Non-members pay NOK 6442 with 
- lunch\, or NOK 5162 for one day. Sign up by 7 Jan: https://www.nsf.no/fg/a
- llmennsykepleierne-nsf/nyheter/nasjonal-konferanse-2027
-URL:https://www.nsf.no/fg/allmennsykepleierne-nsf/nyheter/nasjonal-konferan
- se-2027
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:20261225-allmennsykepleie-signup-20270107@caritas-calendar
-DTSTAMP:20261225T123043Z
-DTSTART;VALUE=DATE:20270107
-DTEND;VALUE=DATE:20270108
-SUMMARY:Sign up by today: National conference on advanced general nursing
-DESCRIPTION:National conference on advanced general nursing. The Norwegian 
- Nurses Organisation's group for the field covers new nursing roles\, task 
- sharing\, geriatrics and patients who use many medicines. It is for nurses
- \, leaders\, educators and researchers. The dates are Thu 11 Feb and Fri 1
- 2 Feb at Quality Hotel Hasle Linie in Oslo. Non-members pay NOK 6442 with 
- lunch\, or NOK 5162 for one day. Sign up by 7 Jan: https://www.nsf.no/fg/a
- llmennsykepleierne-nsf/nyheter/nasjonal-konferanse-2027
-URL:https://www.nsf.no/fg/allmennsykepleierne-nsf/nyheter/nasjonal-konferan
- se-2027
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:20261225-barnemedisin-event-20270211@caritas-calendar
 DTSTAMP:20261225T123044Z
 DTSTART;VALUE=DATE:20270211
@@ -546,38 +512,6 @@ URL:https://luma.com/iiq1de46
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:20261225-cellegift-event-20270309@caritas-calendar
-DTSTAMP:20261225T123044Z
-DTSTART;VALUE=DATE:20270309
-DTEND;VALUE=DATE:20270311
-SUMMARY:Giving cancer drugs
-DESCRIPTION:Giving cancer drugs. Oslo University Hospital runs a two-day co
- urse with a written test\, for nurses with some cancer care experience and
-  others who handle these drugs. The dates are Tue 9 Mar and Wed 10 Mar 8:3
- 0–16 at Radiumhospitalet in Oslo. The price is NOK 4950 with lunch. Sign
-  up by 23 Feb: https://www.kompetansebroen.no/kurs/kompetansegivende-kurs-
- for-medikamentell-kreftbehandling-sykepleiere-4
-URL:https://www.kompetansebroen.no/kurs/kompetansegivende-kurs-for-medikame
- ntell-kreftbehandling-sykepleiere-4
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:20261225-cellegift-signup-20270223@caritas-calendar
-DTSTAMP:20261225T123044Z
-DTSTART;VALUE=DATE:20270223
-DTEND;VALUE=DATE:20270224
-SUMMARY:Sign up by today: Giving cancer drugs
-DESCRIPTION:Giving cancer drugs. Oslo University Hospital runs a two-day co
- urse with a written test\, for nurses with some cancer care experience and
-  others who handle these drugs. The dates are Tue 9 Mar and Wed 10 Mar 8:3
- 0–16 at Radiumhospitalet in Oslo. The price is NOK 4950 with lunch. Sign
-  up by 23 Feb: https://www.kompetansebroen.no/kurs/kompetansegivende-kurs-
- for-medikamentell-kreftbehandling-sykepleiere-4
-URL:https://www.kompetansebroen.no/kurs/kompetansegivende-kurs-for-medikame
- ntell-kreftbehandling-sykepleiere-4
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:20261225-datavalidering-event-20270301@caritas-calendar
 DTSTAMP:20261225T123044Z
 DTSTART;VALUE=DATE:20270301
@@ -605,76 +539,6 @@ DESCRIPTION:Validating IT systems in medicine production. The Norwegian Pha
  e is NOK 16500\, and there are 20 places. Sign up by 15 Jan: https://www.n
  fs.no/kurs-aktiviteter/validering-av-it-systemer/
 URL:https://www.nfs.no/kurs-aktiviteter/validering-av-it-systemer/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:20261225-demensteam-event-20270316@caritas-calendar
-DTSTAMP:20261225T123044Z
-DTSTART;VALUE=DATE:20270316
-DTEND;VALUE=DATE:20270318
-SUMMARY:Conference for memory teams
-DESCRIPTION:Conference for memory teams. The Norwegian National Centre for 
- Ageing and Health covers how to assess and follow up people with dementia 
- who live at home. It is for memory teams\, doctors and others in dementia 
- care. The dates are Tue 16 Mar and Wed 17 Mar 9–16 at Radisson Blu Scand
- inavia Hotel in Oslo (also streamed). The price is NOK 5900\, or NOK 4900 
- if you sign up in the first days of January. Sign up by 26 Feb: https://bu
- tikk.aldringoghelse.no/vaar-2027/hukommelsesteamkonferansen-2027
-URL:https://butikk.aldringoghelse.no/vaar-2027/hukommelsesteamkonferansen-2
- 027
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:20261225-demensteam-signup-20270226@caritas-calendar
-DTSTAMP:20261225T123044Z
-DTSTART;VALUE=DATE:20270226
-DTEND;VALUE=DATE:20270227
-SUMMARY:Sign up by today: Conference for memory teams
-DESCRIPTION:Conference for memory teams. The Norwegian National Centre for 
- Ageing and Health covers how to assess and follow up people with dementia 
- who live at home. It is for memory teams\, doctors and others in dementia 
- care. The dates are Tue 16 Mar and Wed 17 Mar 9–16 at Radisson Blu Scand
- inavia Hotel in Oslo (also streamed). The price is NOK 5900\, or NOK 4900 
- if you sign up in the first days of January. Sign up by 26 Feb: https://bu
- tikk.aldringoghelse.no/vaar-2027/hukommelsesteamkonferansen-2027
-URL:https://butikk.aldringoghelse.no/vaar-2027/hukommelsesteamkonferansen-2
- 027
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:20261225-eldrehelse-event-20270217@caritas-calendar
-DTSTAMP:20261225T123044Z
-DTSTART;VALUE=DATE:20270217
-DTEND;VALUE=DATE:20270218
-SUMMARY:Møteplass Oslo on frailty in older people
-DESCRIPTION:Møteplass Oslo on frailty in older people. This evening course
-  covers the clinical frailty scale\, fracture risk and osteoporosis treatm
- ent. It is for doctors and other health workers in hospitals and the munic
- ipality. It is on Wed 17 Feb 16:30–20 at Ullevål hospital in Oslo. It i
- s free\, with food. Sign up by 10 Feb: https://www.kompetansebroen.no/kurs
- /gratis-kurs-moteplass-oslo-eldre-med-skropelighet-klinisk-skropelighetssk
- ala-cfs-frax-og-zoledronsyrepoliklinikk-zol-pol-i-oslo
-URL:https://www.kompetansebroen.no/kurs/gratis-kurs-moteplass-oslo-eldre-me
- d-skropelighet-klinisk-skropelighetsskala-cfs-frax-og-zoledronsyrepoliklin
- ikk-zol-pol-i-oslo
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:20261225-eldrehelse-signup-20270210@caritas-calendar
-DTSTAMP:20261225T123044Z
-DTSTART;VALUE=DATE:20270210
-DTEND;VALUE=DATE:20270211
-SUMMARY:Sign up by today: Møteplass Oslo on frailty in older people
-DESCRIPTION:Møteplass Oslo on frailty in older people. This evening course
-  covers the clinical frailty scale\, fracture risk and osteoporosis treatm
- ent. It is for doctors and other health workers in hospitals and the munic
- ipality. It is on Wed 17 Feb 16:30–20 at Ullevål hospital in Oslo. It i
- s free\, with food. Sign up by 10 Feb: https://www.kompetansebroen.no/kurs
- /gratis-kurs-moteplass-oslo-eldre-med-skropelighet-klinisk-skropelighetssk
- ala-cfs-frax-og-zoledronsyrepoliklinikk-zol-pol-i-oslo
-URL:https://www.kompetansebroen.no/kurs/gratis-kurs-moteplass-oslo-eldre-me
- d-skropelighet-klinisk-skropelighetsskala-cfs-frax-og-zoledronsyrepoliklin
- ikk-zol-pol-i-oslo
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -823,21 +687,6 @@ URL:https://hjertetoghjernen.no/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:20261225-kvinnehelse-event-20270206@caritas-calendar
-DTSTAMP:20261225T123044Z
-DTSTART;VALUE=DATE:20270206
-DTEND;VALUE=DATE:20270208
-SUMMARY:Kvinnehelsekonferansen
-DESCRIPTION:Kvinnehelsekonferansen. This women's health conference covers h
- ormones\, menopause\, migraine\, concussion and exercise. It is for doctor
- s\, physiotherapists and others who treat women. The dates are Sat 6 Feb a
- nd Sun 7 Feb at Thon Hotel Storo in Oslo. The price is NOK 5995 for both d
- ays or NOK 3495 for one\, and less for full-time students. Sign up in adva
- nce: https://www.kongresspartner.no/no/kvinnehelsekonferansen-2027
-URL:https://www.kongresspartner.no/no/kvinnehelsekonferansen-2027
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:20261225-legemiddeldistribusjon-event-20270317@caritas-calendar
 DTSTAMP:20261225T123044Z
 DTSTART;VALUE=DATE:20270317
@@ -915,23 +764,6 @@ URL:https://www.dagensmedisin.no/dmarena/dm-arena-lungekreft/785819
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:20261225-mentalisering-event-20270128@caritas-calendar
-DTSTAMP:20261225T123044Z
-DTSTART;VALUE=DATE:20270128
-DTEND;VALUE=DATE:20270131
-SUMMARY:Introduction to mentalization-based therapy (MBT)
-DESCRIPTION:Introduction to mentalization-based therapy (MBT). Institutt fo
- r mentalisering runs a three-day course for people who work in mental heal
- th care. The dates are Thu 28 Jan\, Fri 29 Jan and Sat 30 Jan at Holbergs 
- Terrasse in Oslo. The price is NOK 8250 with lunch\, or NOK 7500 if you si
- gn up before January. There are 60 places. Sign up in advance: https://www
- .mentalisering.no/vare-kurs-/introduksjonskurs-i-mentalisering-og-mentalis
- eringsbasert-terapi-mbt
-URL:https://www.mentalisering.no/vare-kurs-/introduksjonskurs-i-mentaliseri
- ng-og-mentaliseringsbasert-terapi-mbt
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:20261225-metabolsk-event-20270318@caritas-calendar
 DTSTAMP:20261225T123044Z
 DTSTART;VALUE=DATE:20270318
@@ -962,51 +794,6 @@ DESCRIPTION:Top pick: DM Arena on headache and migraine. Dagens Medisin hol
  rena-hodepine-og-migrene/790211
 URL:https://www.dagensmedisin.no/dmarena/dm-arena-hodepine-og-migrene/79021
  1
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:20261225-nakkesmerter-event-20270121@caritas-calendar
-DTSTAMP:20261225T123044Z
-DTSTART;VALUE=DATE:20270121
-DTEND;VALUE=DATE:20270123
-SUMMARY:Neck pain conference
-DESCRIPTION:Neck pain conference. Volvat Nimi holds two days on neck pain\,
-  headache\, dizziness and recovery after trauma. It is for doctors\, physi
- otherapists\, chiropractors and other health personnel. The dates are Thu 
- 21 Jan and Fri 22 Jan at Meet Ullevaal in Oslo (also streamed). The price 
- is NOK 5950. Sign up by 17 Jan: https://www.nimi.no/tjenester/kurs/nakke20
- 27/
-URL:https://www.nimi.no/tjenester/kurs/nakke2027/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:20261225-nakkesmerter-signup-20270117@caritas-calendar
-DTSTAMP:20261225T123044Z
-DTSTART;VALUE=DATE:20270117
-DTEND;VALUE=DATE:20270118
-SUMMARY:Sign up by today: Neck pain conference
-DESCRIPTION:Neck pain conference. Volvat Nimi holds two days on neck pain\,
-  headache\, dizziness and recovery after trauma. It is for doctors\, physi
- otherapists\, chiropractors and other health personnel. The dates are Thu 
- 21 Jan and Fri 22 Jan at Meet Ullevaal in Oslo (also streamed). The price 
- is NOK 5950. Sign up by 17 Jan: https://www.nimi.no/tjenester/kurs/nakke20
- 27/
-URL:https://www.nimi.no/tjenester/kurs/nakke2027/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:20261225-nav-samhandling-event-20270421@caritas-calendar
-DTSTAMP:20261225T123045Z
-DTSTART;VALUE=DATE:20270421
-DTEND;VALUE=DATE:20270422
-SUMMARY:Møteplass Oslo on working with NAV
-DESCRIPTION:Møteplass Oslo on working with NAV. This evening course is abo
- ut how health services and NAV work together. It is for doctors\, NAV staf
- f and other health workers in hospitals and the municipality. It is on Wed
-  21 Apr 16:30–20 at Ullevål hospital in Oslo. It is free\, with food. S
- ign up by 21 Apr: https://www.kompetansebroen.no/kurs/moteplass-oslo-samha
- ndling-med-nav
-URL:https://www.kompetansebroen.no/kurs/moteplass-oslo-samhandling-med-nav
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -1077,118 +864,6 @@ URL:https://www.med.uio.no/hth/english/news-and-events/events/2027/nor-mps-
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:20261225-osteoporose-event-20270119@caritas-calendar
-DTSTAMP:20261225T123045Z
-DTSTART;VALUE=DATE:20270119
-DTEND;VALUE=DATE:20270120
-SUMMARY:Osteoporosis course (1 of 2)
-DESCRIPTION:Osteoporosis course. Diakonhjemmet hospital teaches diagnosis\,
-  risk factors and treatment to GPs\, nurses\, physiotherapists and occupat
- ional therapists. The dates are Tue 19 Jan and Tue 26 Jan 8:30–15:30 at 
- Diakonhjemmet Sykehus in Oslo\, in Norwegian. It is free\, but bring your 
- own lunch. Sign up by 5 Jan: https://www.kompetansebroen.no/kurs/gratis-os
- teoporosekurs-for-fastleger-og-annet-helsepersonell
-URL:https://www.kompetansebroen.no/kurs/gratis-osteoporosekurs-for-fastlege
- r-og-annet-helsepersonell
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:20261225-osteoporose-event-20270126@caritas-calendar
-DTSTAMP:20261225T123045Z
-DTSTART;VALUE=DATE:20270126
-DTEND;VALUE=DATE:20270127
-SUMMARY:Osteoporosis course (2 of 2)
-DESCRIPTION:Osteoporosis course. Diakonhjemmet hospital teaches diagnosis\,
-  risk factors and treatment to GPs\, nurses\, physiotherapists and occupat
- ional therapists. The dates are Tue 19 Jan and Tue 26 Jan 8:30–15:30 at 
- Diakonhjemmet Sykehus in Oslo\, in Norwegian. It is free\, but bring your 
- own lunch. Sign up by 5 Jan: https://www.kompetansebroen.no/kurs/gratis-os
- teoporosekurs-for-fastleger-og-annet-helsepersonell
-URL:https://www.kompetansebroen.no/kurs/gratis-osteoporosekurs-for-fastlege
- r-og-annet-helsepersonell
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:20261225-osteoporose-signup-20270105@caritas-calendar
-DTSTAMP:20261225T123045Z
-DTSTART;VALUE=DATE:20270105
-DTEND;VALUE=DATE:20270106
-SUMMARY:Sign up by today: Osteoporosis course
-DESCRIPTION:Osteoporosis course. Diakonhjemmet hospital teaches diagnosis\,
-  risk factors and treatment to GPs\, nurses\, physiotherapists and occupat
- ional therapists. The dates are Tue 19 Jan and Tue 26 Jan 8:30–15:30 at 
- Diakonhjemmet Sykehus in Oslo\, in Norwegian. It is free\, but bring your 
- own lunch. Sign up by 5 Jan: https://www.kompetansebroen.no/kurs/gratis-os
- teoporosekurs-for-fastleger-og-annet-helsepersonell
-URL:https://www.kompetansebroen.no/kurs/gratis-osteoporosekurs-for-fastlege
- r-og-annet-helsepersonell
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:20261225-pasientkommunikasjon-event-20270216@caritas-calendar
-DTSTAMP:20261225T123045Z
-DTSTART;VALUE=DATE:20270216
-DTEND;VALUE=DATE:20270218
-SUMMARY:Clinical communication
-DESCRIPTION:Clinical communication. Diakonhjemmet hospital runs a two-day c
- ourse on better conversations with patients\, with theory and practice. It
-  is for health personnel who meet patients. The dates are Tue 16 Feb and W
- ed 17 Feb 9–16 at Diakonhjemmet Sykehus in Oslo. The price is NOK 2800 w
- ith lunch. Sign up by 8 Feb: https://www.kompetansebroen.no/kurs/tverrfagl
- ig-kurs-i-klinisk-kommunikasjon-2
-URL:https://www.kompetansebroen.no/kurs/tverrfaglig-kurs-i-klinisk-kommunik
- asjon-2
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:20261225-pasientkommunikasjon-signup-20270208@caritas-calendar
-DTSTAMP:20261225T123045Z
-DTSTART;VALUE=DATE:20270208
-DTEND;VALUE=DATE:20270209
-SUMMARY:Sign up by today: Clinical communication
-DESCRIPTION:Clinical communication. Diakonhjemmet hospital runs a two-day c
- ourse on better conversations with patients\, with theory and practice. It
-  is for health personnel who meet patients. The dates are Tue 16 Feb and W
- ed 17 Feb 9–16 at Diakonhjemmet Sykehus in Oslo. The price is NOK 2800 w
- ith lunch. Sign up by 8 Feb: https://www.kompetansebroen.no/kurs/tverrfagl
- ig-kurs-i-klinisk-kommunikasjon-2
-URL:https://www.kompetansebroen.no/kurs/tverrfaglig-kurs-i-klinisk-kommunik
- asjon-2
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:20261225-personsentrert-event-20270216@caritas-calendar
-DTSTAMP:20261225T123045Z
-DTSTART;VALUE=DATE:20270216
-DTEND;VALUE=DATE:20270218
-SUMMARY:Learn to teach the VIPS practice model
-DESCRIPTION:Learn to teach the VIPS practice model. The Norwegian National 
- Centre for Ageing and Health trains course leaders in this method for pers
- on-centred care in municipal health services. The dates are Tue 16 Feb and
-  Wed 17 Feb 8:30–15:30 in Oslo\, but the venue is not stated. The price 
- is NOK 4800. Sign up by 6 Jan: https://butikk.aldringoghelse.no/vaar-2027/
- vpm-vips-praksismodell-kursholderkurs
-URL:https://butikk.aldringoghelse.no/vaar-2027/vpm-vips-praksismodell-kursh
- olderkurs
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:20261225-personsentrert-signup-20270106@caritas-calendar
-DTSTAMP:20261225T123045Z
-DTSTART;VALUE=DATE:20270106
-DTEND;VALUE=DATE:20270107
-SUMMARY:Sign up by today: Learn to teach the VIPS practice model
-DESCRIPTION:Learn to teach the VIPS practice model. The Norwegian National 
- Centre for Ageing and Health trains course leaders in this method for pers
- on-centred care in municipal health services. The dates are Tue 16 Feb and
-  Wed 17 Feb 8:30–15:30 in Oslo\, but the venue is not stated. The price 
- is NOK 4800. Sign up by 6 Jan: https://butikk.aldringoghelse.no/vaar-2027/
- vpm-vips-praksismodell-kursholderkurs
-URL:https://butikk.aldringoghelse.no/vaar-2027/vpm-vips-praksismodell-kursh
- olderkurs
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:20261225-publisering-event-20270201@caritas-calendar
 DTSTAMP:20261225T123045Z
 DTSTART;VALUE=DATE:20270201
@@ -1223,61 +898,6 @@ URL:https://www.nsh.no/rehabiliteringskonferansen-2027-hvordan-bygger-vi-en
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:20261225-saarbehandling-event-20270204@caritas-calendar
-DTSTAMP:20261225T123045Z
-DTSTART;VALUE=DATE:20270204
-DTEND;VALUE=DATE:20270206
-SUMMARY:NIFS wound care congress
-DESCRIPTION:NIFS wound care congress. The association covers venous wounds 
- and wounds that need surgery\, with compression\, biopsy\, skin grafts and
-  advanced wound care. The dates are Thu 4 Feb and Fri 5 Feb at Clarion Hot
- el The Hub in Oslo\, in Norwegian. The price is NOK 5000\, and from NOK 40
- 00 for members. Sign up in advance: https://www.nifs-saar.no/oslo-2027
-URL:https://www.nifs-saar.no/oslo-2027
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:20261225-simulering-event-20270209@caritas-calendar
-DTSTAMP:20261225T123045Z
-DTSTART;VALUE=DATE:20270209
-DTEND;VALUE=DATE:20270212
-SUMMARY:Train-the-Trainer in simulation\, February
-DESCRIPTION:Train-the-Trainer in simulation\, February. Oslo University Hos
- pital runs a three-day basic course for health personnel who want to lead 
- simulation training\, and you practise the facilitator role yourself. The 
- dates are Tue 9 Feb\, Wed 10 Feb and Thu 11 Feb 8–16 at Oslo University 
- Hospital in Oslo\, with 12–24 places. The organiser has not stated a pri
- ce. Sign up in advance by email: https://www.oslo-universitetssykehus.no/f
- ag-og-forskning/nasjonale-og-regionale-tjenester/koordinerende-enhet-for-m
- edisinsk-simulering-i-helse-sor-ost-regsim-sor-ost/train-the-trainer-i-hel
- sefaglig-simulering-9-februar27/
-URL:https://www.oslo-universitetssykehus.no/fag-og-forskning/nasjonale-og-r
- egionale-tjenester/koordinerende-enhet-for-medisinsk-simulering-i-helse-so
- r-ost-regsim-sor-ost/train-the-trainer-i-helsefaglig-simulering-9-februar2
- 7/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:20261225-simuleringskurs-event-20270420@caritas-calendar
-DTSTAMP:20261225T123045Z
-DTSTART;VALUE=DATE:20270420
-DTEND;VALUE=DATE:20270423
-SUMMARY:Train-the-Trainer in simulation\, April
-DESCRIPTION:Train-the-Trainer in simulation\, April. Oslo University Hospit
- al runs a three-day basic course for health personnel who want to lead sim
- ulation training. The dates are Tue 20 Apr\, Wed 21 Apr and Thu 22 Apr 8
- –16 at Oslo University Hospital in Oslo\, with 12–24 places. The organ
- iser has not stated a price. Sign up in advance by email: https://www.oslo
- -universitetssykehus.no/fag-og-forskning/nasjonale-og-regionale-tjenester/
- koordinerende-enhet-for-medisinsk-simulering-i-helse-sor-ost-regsim-sor-os
- t/train-the-trainer-i-helsefaglig-simulering-20-april27/
-URL:https://www.oslo-universitetssykehus.no/fag-og-forskning/nasjonale-og-r
- egionale-tjenester/koordinerende-enhet-for-medisinsk-simulering-i-helse-so
- r-ost-regsim-sor-ost/train-the-trainer-i-helsefaglig-simulering-20-april27
- /
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:20261225-skrivekveld-event-20270308@caritas-calendar
 DTSTAMP:20261225T123045Z
 DTSTART;VALUE=DATE:20270308
@@ -1309,100 +929,6 @@ DESCRIPTION:Life Science Writing Club\, February. UiO Library invites resea
  b/2027/lswc-2027-02-08.html
 URL:https://www.ub.uio.no/english/courses-guidance/courses/life-science-wri
  ting-club/2027/lswc-2027-02-08.html
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:20261225-smertebehandling-event-20270218@caritas-calendar
-DTSTAMP:20261225T123045Z
-DTSTART;VALUE=DATE:20270218
-DTEND;VALUE=DATE:20270220
-SUMMARY:Teamwork in pain treatment
-DESCRIPTION:Teamwork in pain treatment. Oslo University Hospital runs a two
- -day course for doctors\, psychologists\, nurses and physiotherapists. The
-  dates are Thu 18 Feb and Fri 19 Feb 9–16 at the pain clinic at Ullevål
-  hospital in Oslo. The price is NOK 5300 with food. Sign up by 4 Feb: http
- s://www.kompetansebroen.no/kurs/tverrprofesjonell-samhandling-i-smertebeha
- ndling-klinisk-emnekurs-2
-URL:https://www.kompetansebroen.no/kurs/tverrprofesjonell-samhandling-i-sme
- rtebehandling-klinisk-emnekurs-2
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:20261225-smertebehandling-signup-20270204@caritas-calendar
-DTSTAMP:20261225T123045Z
-DTSTART;VALUE=DATE:20270204
-DTEND;VALUE=DATE:20270205
-SUMMARY:Sign up by today: Teamwork in pain treatment
-DESCRIPTION:Teamwork in pain treatment. Oslo University Hospital runs a two
- -day course for doctors\, psychologists\, nurses and physiotherapists. The
-  dates are Thu 18 Feb and Fri 19 Feb 9–16 at the pain clinic at Ullevål
-  hospital in Oslo. The price is NOK 5300 with food. Sign up by 4 Feb: http
- s://www.kompetansebroen.no/kurs/tverrprofesjonell-samhandling-i-smertebeha
- ndling-klinisk-emnekurs-2
-URL:https://www.kompetansebroen.no/kurs/tverrprofesjonell-samhandling-i-sme
- rtebehandling-klinisk-emnekurs-2
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:20261225-spiseforstyrrelser-event-20270414@caritas-calendar
-DTSTAMP:20261225T123045Z
-DTSTART;VALUE=DATE:20270414
-DTEND;VALUE=DATE:20270415
-SUMMARY:Treating eating disorders
-DESCRIPTION:Treating eating disorders. Lovisenberg hospital runs a morning 
- course on the main principles\, for health staff of all professions who wo
- rk with these patients. It is on Wed 14 Apr 8:30–11:30 at Lovisenberggat
- a 21 in Oslo. The price is NOK 100. Sign up by 7 Apr: https://www.kompetan
- sebroen.no/kurs/behandling-av-spiseforstyrrelser-viktige-prinsipper
-URL:https://www.kompetansebroen.no/kurs/behandling-av-spiseforstyrrelser-vi
- ktige-prinsipper
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:20261225-spiseforstyrrelser-signup-20270407@caritas-calendar
-DTSTAMP:20261225T123045Z
-DTSTART;VALUE=DATE:20270407
-DTEND;VALUE=DATE:20270408
-SUMMARY:Sign up by today: Treating eating disorders
-DESCRIPTION:Treating eating disorders. Lovisenberg hospital runs a morning 
- course on the main principles\, for health staff of all professions who wo
- rk with these patients. It is on Wed 14 Apr 8:30–11:30 at Lovisenberggat
- a 21 in Oslo. The price is NOK 100. Sign up by 7 Apr: https://www.kompetan
- sebroen.no/kurs/behandling-av-spiseforstyrrelser-viktige-prinsipper
-URL:https://www.kompetansebroen.no/kurs/behandling-av-spiseforstyrrelser-vi
- ktige-prinsipper
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:20261225-sykehusledelse-event-20270204@caritas-calendar
-DTSTAMP:20261225T123045Z
-DTSTART;VALUE=DATE:20270204
-DTEND;VALUE=DATE:20270206
-SUMMARY:Lederkonferansen 2027
-DESCRIPTION:Lederkonferansen 2027. The Norwegian Hospital and Health Servic
- e Association (NSH) holds two days on change\, politics and AI for leaders
-  in the health services. The dates are Thu 4 Feb and Fri 5 Feb at Oslo Kon
- gressenter in Oslo\, mostly in Norwegian. The price is NOK 9500\, or NOK 8
- 500 for members. Sign up by 4 Feb: https://www.nsh.no/lederkonferansen-202
- 7-fremtidens-ledelse.6752331-375023.html
-URL:https://www.nsh.no/lederkonferansen-2027-fremtidens-ledelse.6752331-375
- 023.html
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:20261225-sykepleieteknologi-event-20270217@caritas-calendar
-DTSTAMP:20261225T123045Z
-DTSTART;VALUE=DATE:20270217
-DTEND;VALUE=DATE:20270219
-SUMMARY:National e-health conference for nurses
-DESCRIPTION:National e-health conference for nurses. The Norwegian Nurses O
- rganisation (NSF) covers how technology changes nursing and health service
- s. The dates are Wed 17 Feb and Thu 18 Feb at Thon Hotel Storo in Oslo. No
- n-members can come and pay NOK 2800\, and NSF members pay NOK 800. The hot
- el day package is NOK 1910 on top. Sign up in advance: https://www.nsf.no/
- fg/e-helse-nsf/nyheter/na-kan-du-melde-deg-pa-nsfs-e-helsekonferanse-2027
-URL:https://www.nsf.no/fg/e-helse-nsf/nyheter/na-kan-du-melde-deg-pa-nsfs-e
- -helsekonferanse-2027
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
