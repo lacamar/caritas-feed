@@ -1986,7 +1986,7 @@ UID:20261225-embryomodeller-event-20270208@caritas-calendar
 DTSTAMP:20261225T123044Z
 DTSTART;VALUE=DATE:20270208
 DTEND;VALUE=DATE:20270211
-SUMMARY:SUMO symposium on embryo models
+SUMMARY:SUMO symposium on embryo models\, NOK 2300
 DESCRIPTION:SUMO symposium on embryo models. UiO's Hybrid Technology Hub ho
  lds three days of talks\, posters and a round table on stem-cell models of
   early embryo development. The dates are Mon 8 Feb\, Tue 9 Feb and Wed 10 
@@ -2003,7 +2003,7 @@ UID:20261225-embryomodeller-signup-20261231@caritas-calendar
 DTSTAMP:20261225T123044Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
-SUMMARY:Sign up by today: SUMO symposium on embryo models
+SUMMARY:Sign up by today: SUMO symposium on embryo models\, NOK 2300
 DESCRIPTION:SUMO symposium on embryo models. UiO's Hybrid Technology Hub ho
  lds three days of talks\, posters and a round table on stem-cell models of
   early embryo development. The dates are Mon 8 Feb\, Tue 9 Feb and Wed 10 
@@ -2084,7 +2084,7 @@ UID:20261225-hjerneslag-event-20270218@caritas-calendar
 DTSTAMP:20261225T123044Z
 DTSTART;VALUE=DATE:20270218
 DTEND;VALUE=DATE:20270220
-SUMMARY:Hjertet og Hjernen 2027
+SUMMARY:Hjertet og Hjernen 2027\, NOK 2900
 DESCRIPTION:Hjertet og Hjernen 2027. This national conference on heart and 
  brain disease covers stroke care\, heart failure\, rehabilitation\, migrai
  ne and AI in the clinic. The dates are Thu 18 Feb and Fri 19 Feb at Oslo K
@@ -2147,7 +2147,7 @@ UID:20261225-organchip-event-20270215@caritas-calendar
 DTSTAMP:20261225T123045Z
 DTSTART;VALUE=DATE:20270215
 DTEND;VALUE=DATE:20270217
-SUMMARY:★ NOR-MPS symposium on organoids and organ-on-chip
+SUMMARY:★ NOR-MPS symposium on organoids and organ-on-chip\, NOK 2000
 DESCRIPTION:Top pick: NOR-MPS symposium on organoids and organ-on-chip. UiO
  's Hybrid Technology Hub gathers academia and industry for two days of key
  notes\, posters\, and sessions on AI and technology. The dates are Mon 15 
@@ -2165,7 +2165,7 @@ DTSTAMP:20261225T123045Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:★ Sign up by today: NOR-MPS symposium on organoids and organ-on-c
- hip
+ hip\, NOK 2000
 DESCRIPTION:Top pick: NOR-MPS symposium on organoids and organ-on-chip. UiO
  's Hybrid Technology Hub gathers academia and industry for two days of key
  notes\, posters\, and sessions on AI and technology. The dates are Mon 15 
@@ -2207,40 +2207,6 @@ DESCRIPTION:NOR-MPS lab workshop. Researchers\, students and lab profession
  s/events/2027/nor-mps-2027/2027_NOR_MPS_workshop
 URL:https://www.med.uio.no/hth/english/news-and-events/events/2027/nor-mps-
  2027/2027_NOR_MPS_workshop
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:20261225-publisering-event-20270201@caritas-calendar
-DTSTAMP:20261225T123045Z
-DTSTART;VALUE=DATE:20270201
-DTEND;VALUE=DATE:20270203
-SUMMARY:Scientific writing in medicine
-DESCRIPTION:Scientific writing in medicine. UiO and Oslo University Hospita
- l run a two-day course where you get feedback on your own abstract. The te
- achers come from the New England Journal of Medicine and Annals of Interna
- l Medicine. The dates are Mon 1 Feb and Tue 2 Feb 8:30–16 at Legenes hus
-  in Oslo\, in English. The price is NOK 7300 with lunch\, and places are l
- imited. Sign up in advance: https://www.med.uio.no/helsam/english/research
- /groups/clinical-effectiveness/events/2025/course-medical-publishing.html
-URL:https://www.med.uio.no/helsam/english/research/groups/clinical-effectiv
- eness/events/2025/course-medical-publishing.html
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:20261225-rehabilitering-event-20270405@caritas-calendar
-DTSTAMP:20261225T123045Z
-DTSTART;VALUE=DATE:20270405
-DTEND;VALUE=DATE:20270407
-SUMMARY:Rehabiliteringskonferansen 2027
-DESCRIPTION:Rehabiliteringskonferansen 2027. The Norwegian Hospital and Hea
- lth Service Association (NSH) covers public health\, rehabilitation at hom
- e\, how to measure results\, and preparedness with lessons from Ukraine. T
- he dates are Mon 5 Apr and Tue 6 Apr at Oslo Kongressenter in Oslo\, in No
- rwegian. The price is NOK 8750\, or NOK 7750 for members. Sign up by 5 Apr
- : https://www.nsh.no/rehabiliteringskonferansen-2027-hvordan-bygger-vi-en-
- hverdagssterk-tjeneste.6739780-372304.html
-URL:https://www.nsh.no/rehabiliteringskonferansen-2027-hvordan-bygger-vi-en
- -hverdagssterk-tjeneste.6739780-372304.html
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
