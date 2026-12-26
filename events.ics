@@ -512,36 +512,6 @@ URL:https://luma.com/iiq1de46
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:20261225-datavalidering-event-20270301@caritas-calendar
-DTSTAMP:20261225T123044Z
-DTSTART;VALUE=DATE:20270301
-DTEND;VALUE=DATE:20270303
-SUMMARY:Validating IT systems in medicine production
-DESCRIPTION:Validating IT systems in medicine production. The Norwegian Pha
- rmaceutical Society (NFS) runs a two-day course with case workshops on GAM
- P 5\, Annex 11\, data integrity and cybersecurity. The dates are Mon 1 Mar
-  and Tue 2 Mar 9–16 at Thon Hotel Opera in Oslo\, in Norwegian. The pric
- e is NOK 16500\, and there are 20 places. Sign up by 15 Jan: https://www.n
- fs.no/kurs-aktiviteter/validering-av-it-systemer/
-URL:https://www.nfs.no/kurs-aktiviteter/validering-av-it-systemer/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:20261225-datavalidering-signup-20270115@caritas-calendar
-DTSTAMP:20261225T123044Z
-DTSTART;VALUE=DATE:20270115
-DTEND;VALUE=DATE:20270116
-SUMMARY:Sign up by today: Validating IT systems in medicine production
-DESCRIPTION:Validating IT systems in medicine production. The Norwegian Pha
- rmaceutical Society (NFS) runs a two-day course with case workshops on GAM
- P 5\, Annex 11\, data integrity and cybersecurity. The dates are Mon 1 Mar
-  and Tue 2 Mar 9–16 at Thon Hotel Opera in Oslo\, in Norwegian. The pric
- e is NOK 16500\, and there are 20 places. Sign up by 15 Jan: https://www.n
- fs.no/kurs-aktiviteter/validering-av-it-systemer/
-URL:https://www.nfs.no/kurs-aktiviteter/validering-av-it-systemer/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:20261225-embryomodeller-event-20270208@caritas-calendar
 DTSTAMP:20261225T123044Z
 DTSTART;VALUE=DATE:20270208
@@ -640,38 +610,6 @@ URL:https://www.forskningsradet.no/arrangementer/2026/vet-nok-a-prioritere-
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:20261225-helseokonomi-event-20270118@caritas-calendar
-DTSTAMP:20261225T123044Z
-DTSTART;VALUE=DATE:20270118
-DTEND;VALUE=DATE:20270121
-SUMMARY:Health economics course
-DESCRIPTION:Health economics course. UiO teaches how Norway decides which m
- edicines and health technologies to fund\, with decision models and exerci
- ses. You do not need to know the subject. The dates are Mon 18 Jan\, Tue 1
- 9 Jan and Wed 20 Jan 9–16 at UiO in Oslo. The price is NOK 12000. Sign u
- p by 4 Jan: https://www.med.uio.no/helsam/studier/evu/evu-helseokonomi-og-
- okonomisk-evaluering/evu-helseokonomi-og-okonomisk-evaluering.html
-URL:https://www.med.uio.no/helsam/studier/evu/evu-helseokonomi-og-okonomisk
- -evaluering/evu-helseokonomi-og-okonomisk-evaluering.html
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:20261225-helseokonomi-signup-20270104@caritas-calendar
-DTSTAMP:20261225T123044Z
-DTSTART;VALUE=DATE:20270104
-DTEND;VALUE=DATE:20270105
-SUMMARY:Sign up by today: Health economics course
-DESCRIPTION:Health economics course. UiO teaches how Norway decides which m
- edicines and health technologies to fund\, with decision models and exerci
- ses. You do not need to know the subject. The dates are Mon 18 Jan\, Tue 1
- 9 Jan and Wed 20 Jan 9–16 at UiO in Oslo. The price is NOK 12000. Sign u
- p by 4 Jan: https://www.med.uio.no/helsam/studier/evu/evu-helseokonomi-og-
- okonomisk-evaluering/evu-helseokonomi-og-okonomisk-evaluering.html
-URL:https://www.med.uio.no/helsam/studier/evu/evu-helseokonomi-og-okonomisk
- -evaluering/evu-helseokonomi-og-okonomisk-evaluering.html
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:20261225-hjerneslag-event-20270218@caritas-calendar
 DTSTAMP:20261225T123044Z
 DTSTART;VALUE=DATE:20270218
@@ -684,68 +622,6 @@ DESCRIPTION:Hjertet og Hjernen 2027. This national conference on heart and
  ry\, then NOK 3600. Students pay NOK 2100. Meals cost NOK 825 per day on t
  op. Sign up in advance: https://hjertetoghjernen.no/
 URL:https://hjertetoghjernen.no/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:20261225-legemiddeldistribusjon-event-20270317@caritas-calendar
-DTSTAMP:20261225T123044Z
-DTSTART;VALUE=DATE:20270317
-DTEND;VALUE=DATE:20270319
-SUMMARY:GDP basic course
-DESCRIPTION:GDP basic course. The Norwegian Pharmaceutical Society (NFS) te
- aches the rules for storing and transporting medicines\, with quality syst
- ems\, recalls and falsified medicines. The dates are Wed 17 Mar and Thu 18
-  Mar at Thon Hotel Opera in Oslo\, in Norwegian. The price is NOK 17000\, 
- and there are 30 places. Sign up by 1 Feb: https://www.nfs.no/kurs-aktivit
- eter/gdp-i-basis-2/
-URL:https://www.nfs.no/kurs-aktiviteter/gdp-i-basis-2/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:20261225-legemiddeldistribusjon-signup-20270201@caritas-calendar
-DTSTAMP:20261225T123044Z
-DTSTART;VALUE=DATE:20270201
-DTEND;VALUE=DATE:20270202
-SUMMARY:Sign up by today: GDP basic course
-DESCRIPTION:GDP basic course. The Norwegian Pharmaceutical Society (NFS) te
- aches the rules for storing and transporting medicines\, with quality syst
- ems\, recalls and falsified medicines. The dates are Wed 17 Mar and Thu 18
-  Mar at Thon Hotel Opera in Oslo\, in Norwegian. The price is NOK 17000\, 
- and there are 30 places. Sign up by 1 Feb: https://www.nfs.no/kurs-aktivit
- eter/gdp-i-basis-2/
-URL:https://www.nfs.no/kurs-aktiviteter/gdp-i-basis-2/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:20261225-legemiddeltransport-event-20270315@caritas-calendar
-DTSTAMP:20261225T123044Z
-DTSTART;VALUE=DATE:20270315
-DTEND;VALUE=DATE:20270317
-SUMMARY:GDP advanced course
-DESCRIPTION:GDP advanced course. The Norwegian Pharmaceutical Society (NFS)
-  goes deeper into the rules for storing and transporting medicines\, with 
- risk assessment\, supplier approval and temperature mapping. It is for peo
- ple who know the basic rules. The dates are Mon 15 Mar and Tue 16 Mar at T
- hon Hotel Opera in Oslo. The price is NOK 16000\, and there are 30 places.
-  Sign up by 1 Feb: https://www.nfs.no/kurs-aktiviteter/gdp-ii-for-videreko
- mmende-2/
-URL:https://www.nfs.no/kurs-aktiviteter/gdp-ii-for-viderekommende-2/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:20261225-legemiddeltransport-signup-20270201@caritas-calendar
-DTSTAMP:20261225T123044Z
-DTSTART;VALUE=DATE:20270201
-DTEND;VALUE=DATE:20270202
-SUMMARY:Sign up by today: GDP advanced course
-DESCRIPTION:GDP advanced course. The Norwegian Pharmaceutical Society (NFS)
-  goes deeper into the rules for storing and transporting medicines\, with 
- risk assessment\, supplier approval and temperature mapping. It is for peo
- ple who know the basic rules. The dates are Mon 15 Mar and Tue 16 Mar at T
- hon Hotel Opera in Oslo. The price is NOK 16000\, and there are 30 places.
-  Sign up by 1 Feb: https://www.nfs.no/kurs-aktiviteter/gdp-ii-for-videreko
- mmende-2/
-URL:https://www.nfs.no/kurs-aktiviteter/gdp-ii-for-viderekommende-2/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
