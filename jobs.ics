@@ -1474,4 +1474,20 @@ URL:https://arbeidsplassen.nav.no/stillinger/stilling/9f1c34c8-6189-463a-98
  9b-a35cc4f52e7e
 TRANSP:TRANSPARENT
 END:VEVENT
+BEGIN:VEVENT
+UID:20261227-forskningsstotte-deadline-20270117@caritas-calendar
+DTSTAMP:20261227T083707Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:Deadline: Senior adviser in research administration\, Lovisenberg d
+ iakonale høgskole
+DESCRIPTION:Senior adviser in research administration\, Lovisenberg diakona
+ le høgskole. The university college in Oslo is hiring for a permanent\, f
+ ull-time job. You work with research administration in the shared staff un
+ it. It is for a structured person who likes to develop how things are done
+ . The requirements are in the job advert. Deadline Sun 17 Jan: https://www
+ .jobbnorge.no/ledige-stillinger/stilling/313437
+URL:https://www.jobbnorge.no/ledige-stillinger/stilling/313437
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR
