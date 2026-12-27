@@ -610,21 +610,6 @@ URL:https://www.forskningsradet.no/arrangementer/2026/vet-nok-a-prioritere-
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:20261225-hjerneslag-event-20270218@caritas-calendar
-DTSTAMP:20261225T123044Z
-DTSTART;VALUE=DATE:20270218
-DTEND;VALUE=DATE:20270220
-SUMMARY:Hjertet og Hjernen 2027\, NOK 2900
-DESCRIPTION:Hjertet og Hjernen 2027. This national conference on heart and 
- brain disease covers stroke care\, heart failure\, rehabilitation\, migrai
- ne and AI in the clinic. The dates are Thu 18 Feb and Fri 19 Feb at Oslo K
- ongressenter in Oslo\, in Norwegian. The price is NOK 2900 until mid-Janua
- ry\, then NOK 3600. Students pay NOK 2100. Meals cost NOK 825 per day on t
- op. Sign up in advance: https://hjertetoghjernen.no/
-URL:https://hjertetoghjernen.no/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:20261225-lungekreft-event-20270218@caritas-calendar
 DTSTAMP:20261225T123044Z
 DTSTART;VALUE=DATE:20270218
