@@ -793,4 +793,61 @@ URL:https://www.sv.uio.no/psi/english/research/news-and-events/events/guest
  ope
 TRANSP:TRANSPARENT
 END:VEVENT
+BEGIN:VEVENT
+UID:20261229-anatomihistorie-event-20270318@caritas-calendar
+DTSTAMP:20261229T081432Z
+DTSTART;VALUE=DATE:20270318
+DTEND;VALUE=DATE:20270319
+SUMMARY:Helsehistorie på Karl Johan – gjensyn med auditorium 13
+DESCRIPTION:Helsehistorie på Karl Johan – gjensyn med auditorium 13. Hel
+ sehistorisk forum holds a seminar in the old lecture hall for medical stud
+ ents. The talks cover the university buildings\, the lecture hall and the 
+ first collections for teaching medicine. One speaker is a retired professo
+ r of anatomy. The seminar is open to everyone. The programme is in Norwegi
+ an. It is on Thu 18 Mar 15:30–17:30 at Domus Media\, Karl Johans gate 47
+ \, in Oslo. It is free. There is no sign-up needed: https://helsehistorisk
+ forum.no/aktiviteter/post-jVPPQ-helsehistorie-pa-karl-johan--gjensyn-med-a
+ uditorium-13
+URL:https://helsehistoriskforum.no/aktiviteter/post-jVPPQ-helsehistorie-pa-
+ karl-johan--gjensyn-med-auditorium-13
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261229-kvinneligeleger-event-20270218@caritas-calendar
+DTSTAMP:20261229T081431Z
+DTSTART;VALUE=DATE:20270218
+DTEND;VALUE=DATE:20270219
+SUMMARY:Kvinnelige leger – kamp\, rettigheter og innflytelse
+DESCRIPTION:Kvinnelige leger – kamp\, rettigheter og innflytelse. Helsehi
+ storisk forum holds a seminar on the history of women doctors in Norway. T
+ he talks cover the first women doctors\, their fight for equal rights and 
+ the situation today. One speaker is the president of the Norwegian Medical
+  Association. Everyone is welcome. The programme is in Norwegian. It is on
+  Thu 18 Feb 15:30–17:30 at Legenes hus\, Christiania Torv 5\, in Oslo. T
+ he organiser has not stated a price. The page gives no way to sign up in a
+ dvance: https://helsehistoriskforum.no/aktiviteter/post-PVPPQ-kvinnelige-l
+ eger--kamp-rettigheter-og-innflytelse
+URL:https://helsehistoriskforum.no/aktiviteter/post-PVPPQ-kvinnelige-leger-
+ -kamp-rettigheter-og-innflytelse
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261229-medisinhistorie-event-20270408@caritas-calendar
+DTSTAMP:20261229T081435Z
+DTSTART;VALUE=DATE:20270408
+DTEND;VALUE=DATE:20270409
+SUMMARY:Fremveksten av moderne medisin
+DESCRIPTION:Fremveksten av moderne medisin. Helsehistorisk forum holds a se
+ minar on how modern medicine developed. The talks cover the microscope and
+  medical imaging\, from the discovery of X-rays to CT\, ultrasound and MR.
+  Everyone is welcome. The programme is in Norwegian. It is on Thu 8 Apr 15
+ :30–17:30 in the large auditorium\, building 6\, at Ullevål hospital in
+  Oslo. The price is NOK 150\, and you pay with Vipps. Friends of the forum
+  enter without a fee. The page gives no way to sign up in advance: https:/
+ /helsehistoriskforum.no/aktiviteter/post-mNPPQ-fremveksten-av-moderne-medi
+ sin
+URL:https://helsehistoriskforum.no/aktiviteter/post-mNPPQ-fremveksten-av-mo
+ derne-medisin
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR
