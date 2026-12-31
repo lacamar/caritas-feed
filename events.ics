@@ -850,4 +850,42 @@ URL:https://helsehistoriskforum.no/aktiviteter/post-mNPPQ-fremveksten-av-mo
  derne-medisin
 TRANSP:TRANSPARENT
 END:VEVENT
+BEGIN:VEVENT
+UID:20261231-traumebehandling-event-20270428@caritas-calendar
+DTSTAMP:20261231T103616Z
+DTSTART;VALUE=DATE:20270428
+DTEND;VALUE=DATE:20270501
+SUMMARY:Traumebehandlingskonferansen 2027\, NOK 3000
+DESCRIPTION:Traumebehandlingskonferansen 2027. NKVTS and RVTS Øst hold a y
+ early conference on research-based trauma treatment for children and adult
+ s. The theme this year is shame and self-esteem. It is mainly useful for p
+ eople who work with mental health\, but anyone interested in the topic can
+  join. The conference days are Wed 28 Apr and Thu 29 Apr at Thon Hotel Sto
+ ro in Oslo (also streamed). Workshops follow on Fri 30 Apr. You can book o
+ ne\, two or all three days. Tickets cost up to NOK 3000\, and the cheapest
+  type is NOK 1300. Sign up by 21 Apr: https://www.nkvts.no/seminar-og-arra
+ ngement/traumebehandlingskonferansen-2027/
+URL:https://www.nkvts.no/seminar-og-arrangement/traumebehandlingskonferanse
+ n-2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:20261231-traumebehandling-signup-20270421@caritas-calendar
+DTSTAMP:20261231T103616Z
+DTSTART;VALUE=DATE:20270421
+DTEND;VALUE=DATE:20270422
+SUMMARY:Sign up by today: Traumebehandlingskonferansen 2027\, NOK 3000
+DESCRIPTION:Traumebehandlingskonferansen 2027. NKVTS and RVTS Øst hold a y
+ early conference on research-based trauma treatment for children and adult
+ s. The theme this year is shame and self-esteem. It is mainly useful for p
+ eople who work with mental health\, but anyone interested in the topic can
+  join. The conference days are Wed 28 Apr and Thu 29 Apr at Thon Hotel Sto
+ ro in Oslo (also streamed). Workshops follow on Fri 30 Apr. You can book o
+ ne\, two or all three days. Tickets cost up to NOK 3000\, and the cheapest
+  type is NOK 1300. Sign up by 21 Apr: https://www.nkvts.no/seminar-og-arra
+ ngement/traumebehandlingskonferansen-2027/
+URL:https://www.nkvts.no/seminar-og-arrangement/traumebehandlingskonferanse
+ n-2027/
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR
